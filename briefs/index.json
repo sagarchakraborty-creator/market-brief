@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-02",
+                       "edition":  "Morning",
+                       "headline":  "Oil near 95 dollars drags markets as RBI rate hike looms on Friday"
+                   },
+                   {
                        "date":  "2026-11-28",
                        "edition":  "Morning",
                        "headline":  "Rally snaps as oil climbs; GDP and RBI rate call loom next week"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-15",
                        "edition":  "Morning",
                        "headline":  "Inflation breaks 6 percent as foreign money floods back"
-                   },
-                   {
-                       "date":  "2026-11-14",
-                       "edition":  "Morning",
-                       "headline":  "Inflation breaks 6 percent, yet markets log a third weekly gain"
                    }
                ]
 }
