@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-04",
+                       "edition":  "Morning",
+                       "headline":  "RBI set to hike again at 10; foreign investors snap buying streak"
+                   },
+                   {
                        "date":  "2026-12-02",
                        "edition":  "Morning",
                        "headline":  "Oil near 95 dollars drags markets as RBI rate hike looms on Friday"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-16",
                        "edition":  "Morning",
                        "headline":  "Foreign money pours back as Mahanadi Coalfields prices its big IPO"
-                   },
-                   {
-                       "date":  "2026-11-15",
-                       "edition":  "Morning",
-                       "headline":  "Inflation breaks 6 percent as foreign money floods back"
                    }
                ]
 }

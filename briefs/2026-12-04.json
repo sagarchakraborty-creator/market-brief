@@ -1,0 +1,315 @@
+{
+    "date":  "2026-12-04",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-04T09:00:00+05:30",
+    "headline":  "RBI set to hike again at 10; foreign investors snap buying streak",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning, and welcome to your Market Brief for Friday, the fourth of December.\n\nThree things matter most today. First, the Reserve Bank announces its policy decision at ten this morning, and almost everyone expects a second straight rate hike. The only real question is whether it is a quarter of a percentage point or a half.\n\nSecond, foreign investors finally blinked. After a long run of buying, they turned sellers on Thursday, just as banks slipped and the market fell for a third straight session.\n\nAnd third, a storm in crypto. Bitcoin has hit a two-year low after warnings that powerful new artificial intelligence models could one day threaten the encryption that protects it. The whole crypto market has slipped below two trillion dollars.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI set for a second consecutive interest-rate hike",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-set-for-a-second-consecutive-interest-rate-hike-14094471.html"
+                                         },
+                                         {
+                                             "title":  "FPIs turn cautious ahead of RBI MPC policy decision",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html"
+                                         },
+                                         {
+                                             "title":  "Crypto market value plunges below $2 trillion after big tech encryption warning",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning-11796325827068.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Thursday was a nervous session. The Nifty dipped sharply during the day but clawed back from its lows to hold the 25,600 mark. Banks did the damage, with the Nifty Bank index down about 1 percent. It was the third losing day in a row for Indian shares.\n\nThe bigger signal came from the flows. Foreign institutional investors sold shares worth nearly 1,100 crore rupees, ending a buying streak that had run for well over two weeks. Mint reports they also raised their hedges in the derivatives market, though some market experts call the worry an overreaction. Domestic institutional investors were small buyers, at just 18 crore rupees.\n\nNow to the levels traders are watching. Analysts quoted by Moneycontrol see the 25,500 to 25,600 zone as the key support for the Nifty. A clear break below it could open the way to 25,300. On the upside, 25,800 is the first hurdle, then 26,000. For the Nifty Bank, the line in the sand is around 62,900.\n\nThis morning, GIFT Nifty is pointing to a flat, cautious start, even as Asian markets trade higher on a rally in chip stocks.\n\nOne bright note from the brokers. Jefferies analyst Abhinav Sinha says Indian companies are seeing earnings upgrades for this financial year, only the third time in two decades. And Morgan Stanley has raised its price target on the National Stock Exchange by 20 percent, to 2,785 rupees, citing a faster recovery in trading activity.",
+                         "stories":  [
+                                         {
+                                             "title":  "Live: 25 bps rate hike expected | Cybersecurity scare rattles global markets | US Dollar surges",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-25-bps-rate-hike-expected-cybersecurity-scare-rattles-global-markets-us-dollar-surges-14095551.html"
+                                         },
+                                         {
+                                             "title":  "First Tick: Top global cues to watch in today\u0027s trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/first-tick-top-global-cues-to-watch-in-today-s-trade-49-14094943.html"
+                                         },
+                                         {
+                                             "title":  "FPIs turn cautious ahead of RBI MPC policy decision",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/fpis-turn-cautious-ahead-of-rbi-mpc-policy-decision-11796312250192.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 4: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-4-top-15-things-to-know-before-the-opening-bell-14095443.html"
+                                         },
+                                         {
+                                             "title":  "Trading Plan: Can Nifty 50 hold 25,600, Bank Nifty defend 62,900 amid RBI policy-led caution?",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-hold-25-600-bank-nifty-defend-62-900-amid-rbi-policy-led-caution-14095537.html"
+                                         },
+                                         {
+                                             "title":  "GIFT Nifty flat, signals cautious start for Sensex, Nifty ahead of RBI policy decision; Asian markets rally",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gift-nifty-flat-signals-cautious-start-for-sensex-nifty-ahead-of-rbi-policy-decision-asian-markets-rally-14095582.html"
+                                         },
+                                         {
+                                             "title":  "Indian firms see FY27 earnings upgrades—only the third in two decades: Jefferies\u0027 Abhinav Sinha",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/mark-to-market/indian-firms-see-fy27-earnings-upgrades-only-the-third-in-two-decades-11796290065629.html"
+                                         },
+                                         {
+                                             "title":  "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "A busy day on the primary market, with two issues opening this morning, both closing on Monday, the eighth.\n\nIntegris Medtech, a laboratory solutions company, opens its 1,112.6 crore rupee issue today, in a price band of 450 to 473 rupees a share. It has already raised 501 crore rupees from anchor investors.\n\nTravelstack Tech also opens today, with a 662.65 crore rupee issue priced at 166 to 175 rupees a share. Its anchor book raised 298 crore rupees, led by HDFC Mutual Fund and Aditya Birla Sun Life.\n\nThen there is TMC Transformers, which raised 247 crore rupees from anchors for its 550 crore rupee issue, all of it fresh shares. Mutual funds took 58 percent of that anchor book. And further down the pipeline, Gemini Edibles and Madhur Iron have received SEBI\u0027s nod for their public issues.\n\nOn the deals side, the Abu Dhabi Investment Authority bought shares in Inventurus Knowledge worth 114 crore rupees, while OrbiMed sold its entire stake in Suraksha Diagnostic for nearly 192 crore rupees. And BEML won a 767 crore rupee defence order to build India\u0027s first indigenous self-propelled mine burier, its second big order in under a week.\n\nFrom the regulator, SEBI has made it easier for privately listed infrastructure investment trusts to convert into public ones. The 75 percent approval now counts only the votes actually cast. SEBI has also tightened disaster recovery rules for exchanges, with mandatory four-hour drills. And V-Marc India and ten others paid 7 crore rupees to settle a case over alleged manipulation of its IPO subscription.",
+                         "stories":  [
+                                         {
+                                             "title":  "Integris Medtech IPO: Laboratory solutions company raises Rs 501 crore from anchor investors ahead of public issue",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-laboratory-solutions-company-raises-rs-501-crore-from-anchor-investors-ahead-of-public-issue-14095474.html"
+                                         },
+                                         {
+                                             "title":  "Travelstack Tech raises Rs 298 crore from anchor investors ahead of IPO; HDFC MF, Aditya Birla Sun Life lead",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/travelstack-tech-raises-rs-298-crore-from-anchor-investors-ahead-of-ipo-hdfc-mf-aditya-birla-sun-life-lead-14095344.html"
+                                         },
+                                         {
+                                             "title":  "TMC Transformers IPO: Company raises Rs 247 crore via anchor book; mutual funds account for 58% share",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/tmc-transformers-ipo-company-raises-rs-247-crore-via-anchor-book-mutual-funds-account-for-58-share-14095364.html"
+                                         },
+                                         {
+                                             "title":  "Upcoming IPOs: Gemini Edibles, Madhur Iron get Sebi nod for public issues",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/upcoming-ipos-gemini-edibles-madhur-iron-get-sebi-nod-for-public-issues-fundraising-offer-for-sale-other-deta-11796314467803.html"
+                                         },
+                                         {
+                                             "title":  "ADIA buys Rs 114 crore Inventurus Knowledge shares; OrbiMed exits Suraksha Diagnostic",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/adia-buys-rs-114-crore-inventurus-knowledge-shares-orbimed-exits-suraksha-diagnostic-14095403.html"
+                                         },
+                                         {
+                                             "title":  "BEML bags ₹767 crore order for indigenous mine burier; stock up 75% from March lows",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html"
+                                         },
+                                         {
+                                             "title":  "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms"
+                                         },
+                                         {
+                                             "title":  "SEBI tightens disaster recovery norms for exchanges, mandates data recovery mechanism from clearing corporations",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sebi-tightens-disaster-recovery-norms-for-exchanges-mandates-data-recovery-mechanism-from-clearing-corporations-14095386.html"
+                                         },
+                                         {
+                                             "title":  "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the main event. The repo rate stands at 5.5 percent. Of 40 economists surveyed by Bloomberg, 31 expect Governor Sanjay Malhotra to take it to 5.75 percent this morning. A CNBC-TV18 poll found 80 percent expecting a quarter-point hike and the rest a half-point. The case for acting is clear. Inflation has breached the upper end of the Reserve Bank\u0027s 2 to 6 percent band, while growth in the first half of this financial year ran at a strong 7.9 percent. Some economists writing in Moneycontrol argue for a bold half-point move now, while growth can take it. Others expect a measured step, and say the real surprise may lie in the commentary.\n\nThe inflation worry is mostly about food. Economists expect inflation to stay near 6 percent until about July, as weak rains and a lower harvest bite. One report warns a prolonged El Niño could keep milk, pulses, eggs and meat expensive, with pulses at the greatest risk because buffer stocks are thin.\n\nOn the other side, activity is strong. The services purchasing managers\u0027 index rose to 56 in November, a five-month high, although hiring stalled. Factory activity hit a nine-month high, and GST collections grew at double digits.\n\nOn trade, Commerce Minister Piyush Goyal says India is aiming for one trillion dollars of exports this financial year, growth of 16 percent. But a dispute over bulk Scotch whisky, now facing much higher duties, is testing the new India-UK trade pact.\n\nOn energy, liquefied natural gas imports fell 36 percent in November as supplies from Qatar were disrupted. Iraq has overtaken Saudi Arabia as India\u0027s second-largest oil supplier, and Russian imports fell 15 percent.\n\nAnd one story close to home for you. The UK is seeking a government-level deal that would let Indian chartered accountants register for audit work there, to ease its auditor shortage. A UK delegation met the corporate affairs ministry and the National Financial Reporting Authority in November.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI set for a second consecutive interest-rate hike",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-set-for-a-second-consecutive-interest-rate-hike-14094471.html"
+                                         },
+                                         {
+                                             "title":  "RBI MPC Meeting Live Updates: Will RBI go for a jumbo 50 bps rate hike?",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/rbi-mpc-meting-live-updates-rbi-monetry-policy-december-repo-rate-hike-interest-rates-sanjay-malhotra-speech-liveblog-14095506.html"
+                                         },
+                                         {
+                                             "title":  "A hike for certain – we favour a 50 bps in December policy with no change in stance",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/opinion/a-hike-for-certain-we-favour-a-50-bps-in-december-policy-with-no-change-in-stance-14095248.html"
+                                         },
+                                         {
+                                             "title":  "RBI\u0027s December gambit: A measured 25 bps move likely, real surprise may come from commentary",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/opinion/rbi-s-december-gambit-a-measured-25-bps-move-likely-real-surprise-may-come-from-commentary-14094349.html"
+                                         },
+                                         {
+                                             "title":  "Food prices to stay elevated into 2027; inflation seen near 6% till July on weak crop outlook",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/food-prices-to-stay-elevated-into-2027-inflation-seen-near-6-till-july-on-weak-crop-outlook-14094007.html"
+                                         },
+                                         {
+                                             "title":  "Prolonged El Nino may keep milk, pulses, eggs and meat inflation elevated in India: Report",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/agriculture/prolonged-el-nino-may-keep-milk-pulses-eggs-and-meat-inflation-elevated-in-india-report/articleshow/136412462.cms"
+                                         },
+                                         {
+                                             "title":  "India\u0027s services PMI hits 5-month high in November as domestic and export demand rebound",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/indicators/indias-services-pmi-hits-5-month-high-in-november-as-domestic-and-export-demand-rebound-pmi-shows/articleshow/136402572.cms"
+                                         },
+                                         {
+                                             "title":  "GST growth surges, factory activity hits nine-month high in November, but hiring and two-wheeler sales lag",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/gst-growth-surges-factory-activity-hits-nine-month-high-in-november-but-hiring-and-two-wheeler-sales-lag-14093177.html"
+                                         },
+                                         {
+                                             "title":  "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms"
+                                         },
+                                         {
+                                             "title":  "How a Scotch whisky dispute is clouding India\u0027s UK trade deal",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-uk-trade-pact-bulk-scotch-whisky-imports-162-percent-duty-pernod-diageo-dispute-how-a-scotch-whisky-dispute-is-clouding-indias-uk-trade-deal/articleshow/136403739.cms"
+                                         },
+                                         {
+                                             "title":  "India\u0027s LNG imports plunge 36% in November as Qatar supply disruption reshapes sourcing",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-lng-imports-plunge-36-in-november-as-qatar-supply-disruption-reshapes-sourcing-14094964.html"
+                                         },
+                                         {
+                                             "title":  "Iraq overtakes Saudi Arabia as India\u0027s second-largest oil supplier in November; Russian imports fall 15%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/iraq-overtakes-saudi-arabia-as-india-s-second-largest-oil-supplier-in-november-russian-imports-fall-15-14093030.html"
+                                         },
+                                         {
+                                             "title":  "UK seeks govt-level deal to allow Indian CAs to register for audit work, address auditor shortage",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/uk-seeks-govt-level-deal-to-allow-indian-cas-to-register-for-audit-work-address-auditor-shortage-14094381.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Overseas, the big story is crypto. Bitcoin has fallen about 32 percent in a month and touched a two-year low. The trigger this week was a warning about the threat that frontier artificial intelligence models may pose to encryption. Roughly a third of all Bitcoin could be vulnerable if computers ever become powerful enough to break today\u0027s cryptography. Coinbase shares fell 12 percent, while cybersecurity stocks like Fortinet and CrowdStrike rallied.\n\nOn Wall Street, the Nasdaq 100 gained 0.9 percent on a chip rally, while the S\u0026P 500 ended flat. That chip strength is lifting Asia this morning, and Korea\u0027s market has jumped 20 percent in seven sessions.\n\nThe US dollar is at a 21-month high and heading for a sixth weekly gain, as strong data feeds bets on more Federal Reserve hikes. The crucial US jobs report comes out later today.\n\nOil has steadied. Brent is around 93 dollars a barrel after a 2.5 percent fall, with US-Iran tensions keeping a floor under prices. And from the sixth of December, Nasdaq and NYSE Arca plan to trade 23 hours a day on weekdays, which could let Indian investors trade some US shares during local business hours.",
+                         "stories":  [
+                                         {
+                                             "title":  "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms"
+                                         },
+                                         {
+                                             "title":  "Bitcoin\u0027s Quantum Reckoning Poses Risk to a Third of Its Supply",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/bitcoins-quantum-reckoning-poses-risk-to-a-third-of-its-supply-11796333111550.html"
+                                         },
+                                         {
+                                             "title":  "Coinbase shares plunge 12% as Bitcoin hits 2-year low",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/coinbase-shares-plunge-12-as-bitcoin-hits-2-year-low-how-are-insider-selling-and-ai-fears-hurting-sentiment-11796316382705.html"
+                                         },
+                                         {
+                                             "title":  "Cyber stocks soar as encryption fears sink crypto, bank shares",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/cyber-stocks-soar-as-encryption-fears-sink-crypto-bank-shares-14095448.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks to track US chip rally, Bitcoin sinks",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-to-track-us-chip-rally-bitcoin-sinks-14095503.html"
+                                         },
+                                         {
+                                             "title":  "Korean stocks rise 20% in seven sessions as chipmakers climb",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb-14095517.html"
+                                         },
+                                         {
+                                             "title":  "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-14095561.html"
+                                         },
+                                         {
+                                             "title":  "Commodity Corner: Oil steadies on US-Iran tensions; gold holds gains on safe-haven demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-steadies-on-us-iran-tensions-gold-holds-gains-on-safe-haven-demand-14095538.html"
+                                         },
+                                         {
+                                             "title":  "US stock market to trade 23 hours a day from December 6: Will longer trading hours benefit Indian investors?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-stock-market-to-trade-23-hours-a-day-from-december-6-will-longer-trading-hours-benefit-indian-investors-key-details-11796302990802.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. US chief negotiator Brendan Lynch wrapped up three days of talks in New Delhi on Wednesday, aimed at an interim deal. Piyush Goyal now says the two countries are nearing an agreement, and that a preferential duty and better market access matter more to India than the headline tariff rate. All eyes are on the G20 meeting in mid-December.",
+                         "stories":  [
+                                         {
+                                             "title":  "India, US hold fresh talks on bilateral trade pact as negotiators seek interim deal",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-hold-fresh-talks-on-bilateral-trade-pact-as-negotiators-seek-interim-deal/articleshow/136406132.cms"
+                                         },
+                                         {
+                                             "title":  "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money. A useful one for income investors. The Central Board of Direct Taxes has exempted eligible dividends from REITs and infrastructure investment trusts from tax deducted at source from this financial year. That means more cash in your account up front, though the income itself may still be taxable.\n\nA tax ruling worth noting. The Delhi bench of the Income Tax Appellate Tribunal upheld an addition of 38.6 lakh rupees against a taxpayer who could not explain about 771 grams of jewellery found in a search. The lesson is simple: keep records for gold you buy or inherit.\n\nOn gold itself, prices have fallen nearly 31 percent from their January peak, and that is causing stress for gold loan borrowers. Some banks are now auctioning pledged jewellery as loan-to-value limits are breached. Gold did rise nearly 3 percent over the past week, though.\n\nFor debt fund investors, Vaibhav Porwal of Dezerv expects the 10-year government bond yield to test 7.5 percent, and favours short-duration funds. HDFC Asset Management\u0027s Praveen Jain says to match your debt fund to your time horizon.\n\nTwo smaller rule changes. From the first of April 2027, new post office savings accounts will need two separate forms instead of the common account opening form. Existing investments are not affected. And the finance ministry is pushing Central KYC 2.0, part of the One Nation, One KYC plan.\n\nThat\u0027s the brief. Today, watch the Reserve Bank at ten for the size of the hike and, just as important, the tone of the Governor\u0027s commentary. Watch whether the Nifty holds the 25,500 to 25,600 zone, and whether foreign investors keep selling. Integris Medtech and Travelstack Tech open for subscription. And tonight, the US jobs report could move the dollar and set the mood for Monday. Have a good Friday.",
+                         "stories":  [
+                                         {
+                                             "title":  "Invest in REITs or InvITs? CBDT\u0027s new TDS exemption could mean more money in your account",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/invest-in-reits-or-invits-cbdts-new-tds-exemption-could-mean-more-money-in-your-account-check-eligibility-11796296350425.html"
+                                         },
+                                         {
+                                             "title":  "Why a woman faced a ₹38.6 lakh tax bill over 770 grams of gold jewellery despite wealth-tax records and CBDT rules",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/why-a-woman-faced-a-38-6-lakh-tax-bill-over-770-grams-of-gold-jewellery-despite-wealth-tax-records-and-cbdt-rules-11796298694963.html"
+                                         },
+                                         {
+                                             "title":  "Gold falls nearly 31% from January peak: What past bear markets tell investors about buying now",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-falls-nearly-31-from-january-peak-what-past-bear-markets-tell-investors-about-buying-now-11796302640442.html"
+                                         },
+                                         {
+                                             "title":  "Gold loan borrowers: Why are banks auctioning pledged jewellery after gold prices fall",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-why-are-banks-auctioning-pledged-jewellery-after-gold-prices-fall-and-what-can-you-do-to-avoid-it-11796309802793.html"
+                                         },
+                                         {
+                                             "title":  "Gold price forecast: Up nearly 3% in week, expert sees yellow metal breaking above ₹1.30 lakh",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-price-forecast-up-nearly-3-in-week-expert-sees-yellow-metal-breaking-above-1-30-lakh-whats-driving-the-rally-11796285195646.html"
+                                         },
+                                         {
+                                             "title":  "RBI policy meeting tomorrow: What lies ahead for interest rates, bond yields and debt mutual fund investors?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-policy-meeting-tomorrow-what-lies-ahead-for-interest-rates-bond-yields-and-debt-mutual-fund-investors-11796308982543.html"
+                                         },
+                                         {
+                                             "title":  "Debt mutual funds: Align your fund choice with your time horizon as RBI rate hike looms, says Praveen Jain of HDFC AMC",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/debt-mutual-funds-align-your-fund-choice-with-your-time-horizon-as-rbi-rate-hike-looms-says-praveen-jain-of-hdfc-amc-11796297262143.html"
+                                         },
+                                         {
+                                             "title":  "Post Office savings account rules to change from April 1, 2027; two new forms to replace common AOF",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/post-office-savings-account-rules-to-change-from-april-1-2027-two-new-forms-to-replace-common-aof-11796299032470.html"
+                                         },
+                                         {
+                                             "title":  "One Nation One KYC: Finance Ministry pushes CKYC 2.0 rollout",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/one-nation-one-kyc-finance-ministry-pushes-ckyc-2-0-rollout-what-bank-customers-and-investors-should-know-11796294331241.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
