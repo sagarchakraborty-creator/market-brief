@@ -1,6 +1,41 @@
 {
     "stories":  [
                     {
+                        "slug":  "jio-ipo",
+                        "title":  "The Jio IPO",
+                        "started":  "2019-08-12",
+                        "updatedAt":  "2026-12-05T09:25:00+05:30",
+                        "lastDate":  "2026-12-04",
+                        "latest":  "Wall Street banks start coverage with buy calls",
+                        "entries":  24,
+                        "keys":  [
+                                     "2019-08-12|Ambani first promises a Jio listing",
+                                     "2020-04-22|Facebook buys nearly 10 percent of Jio",
+                                     "2020-07-15|Google takes a 7.73 percent stake",
+                                     "2025-07-09|Reuters: no Jio IPO in 2025",
+                                     "2025-08-29|Ambani targets a listing by mid 2026",
+                                     "2026-01-09|Jio weighs selling a 2.5 percent stake",
+                                     "2026-04-29|War in West Asia clouds the timeline",
+                                     "2026-05-21|Jio switches to an all new share issue",
+                                     "2026-06-19|Draft prospectus filed at the annual meeting",
+                                     "2026-08-28|Market regulator clears the IPO",
+                                     "2026-10-03|Reports point to an October 21 opening",
+                                     "2026-10-14|Price band set for a record offer",
+                                     "2026-10-19|Anchor investors put in 8,110 crore rupees",
+                                     "2026-10-20|Brokerages weigh in on the eve of the IPO",
+                                     "2026-10-21|The offer opens to the public",
+                                     "2026-10-22|Retail quota filled on day two",
+                                     "2026-10-23|Bidding closes at 22 times, a string of records",
+                                     "2026-10-25|Grey market points to a listing gain",
+                                     "2026-10-26|Allotment done, and a modest bankers\u0027 fee",
+                                     "2026-10-28|Listing day: a 27 percent jump",
+                                     "2026-10-29|Second session: gains stretch to 33 percent",
+                                     "2026-10-30|First results as a listed company",
+                                     "2026-11-02|Reliance soars, Jio stake valued at 8.37 lakh crore",
+                                     "2026-12-04|Wall Street banks start coverage with buy calls"
+                                 ]
+                    },
+                    {
                         "slug":  "india-us-trade-deal",
                         "title":  "The India–US trade deal",
                         "started":  "2025-02-13",
@@ -39,40 +74,6 @@
                                      "2026-11-27|Goyal says the deal is close to culmination",
                                      "2026-12-01|MEA says advanced stage; G20 announcement eyed",
                                      "2026-12-03|Delhi round ends; Goyal says deal is near"
-                                 ]
-                    },
-                    {
-                        "slug":  "jio-ipo",
-                        "title":  "The Jio IPO",
-                        "started":  "2019-08-12",
-                        "updatedAt":  "2026-11-03T09:15:00+05:30",
-                        "lastDate":  "2026-11-02",
-                        "latest":  "Reliance soars, Jio stake valued at 8.37 lakh crore",
-                        "entries":  23,
-                        "keys":  [
-                                     "2019-08-12|Ambani first promises a Jio listing",
-                                     "2020-04-22|Facebook buys nearly 10 percent of Jio",
-                                     "2020-07-15|Google takes a 7.73 percent stake",
-                                     "2025-07-09|Reuters: no Jio IPO in 2025",
-                                     "2025-08-29|Ambani targets a listing by mid 2026",
-                                     "2026-01-09|Jio weighs selling a 2.5 percent stake",
-                                     "2026-04-29|War in West Asia clouds the timeline",
-                                     "2026-05-21|Jio switches to an all new share issue",
-                                     "2026-06-19|Draft prospectus filed at the annual meeting",
-                                     "2026-08-28|Market regulator clears the IPO",
-                                     "2026-10-03|Reports point to an October 21 opening",
-                                     "2026-10-14|Price band set for a record offer",
-                                     "2026-10-19|Anchor investors put in 8,110 crore rupees",
-                                     "2026-10-20|Brokerages weigh in on the eve of the IPO",
-                                     "2026-10-21|The offer opens to the public",
-                                     "2026-10-22|Retail quota filled on day two",
-                                     "2026-10-23|Bidding closes at 22 times, a string of records",
-                                     "2026-10-25|Grey market points to a listing gain",
-                                     "2026-10-26|Allotment done, and a modest bankers\u0027 fee",
-                                     "2026-10-28|Listing day: a 27 percent jump",
-                                     "2026-10-29|Second session: gains stretch to 33 percent",
-                                     "2026-10-30|First results as a listed company",
-                                     "2026-11-02|Reliance soars, Jio stake valued at 8.37 lakh crore"
                                  ]
                     }
                 ]
