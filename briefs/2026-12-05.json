@@ -1,0 +1,315 @@
+{
+    "date":  "2026-12-05",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-05T09:30:00+05:30",
+    "headline":  "Markets shrug off RBI\u0027s half-point hike; AI chip stocks and Bitcoin tumble",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Saturday, the fifth of December, and this is your Market Brief.\n\nThree things matter most this morning. First, the Reserve Bank raised its repo rate by half a percentage point to 6 percent, and lifted its growth forecast for this financial year to 7.5 percent. Second, Dalal Street took the bigger hike in its stride, with banks leading the Sensex and Nifty to a weekly gain. And third, overnight on Wall Street, chip makers Nvidia, Broadcom and AMD fell about 14 percent each on fresh worries over artificial intelligence spending, while Bitcoin sank to a two-year low.\n\nLet\u0027s take them one by one.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
+                                         },
+                                         {
+                                             "title":  "Pulse of the Street: Stocks shrug off RBI\u0027s sharp 50-bps hike, post weekly gains",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+                                         },
+                                         {
+                                             "title":  "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed on Friday.\n\nThe Sensex rose about 430 points, or half a percent, to 83,796. The Nifty gained 0.2 percent to close at 25,698. That snapped a three-day losing streak. For the week, the Sensex was up a little over half a percent and the Nifty about a third of a percent.\n\nIt wasn\u0027t a straight line. The Sensex gave up about 400 points from the day\u0027s high, as analysts read the unchanged tightening stance as hawkish.\n\nBanks did the heavy lifting, with Bank Nifty closing more than 1 percent higher. Information technology stocks rose up to 4 percent, and experts quoted by Mint said a rate hike could strengthen the rupee, a plus for the sector. FMCG stocks also helped. On the other side, consumer durables, realty and autos stayed under pressure, and the broader market lagged, with more stocks falling than rising.\n\nA few individual moves. City Union Bank fell about 6 percent on worries over deposit costs and slower gold lending. Cybersecurity names Quick Heal and Saksoft jumped as much as 20 percent. And Tata Chemicals rose up to 7.5 percent on a report that Tata Sons has set up a task force for a possible listing.\n\nOn flows, foreign portfolio investors put about 83,300 crore rupees into financial stocks in November. But across all sectors, foreign investors are still net sellers this calendar year, with outflows of about 1.39 lakh crore rupees from January to November.\n\nThe level to watch: analysts told Moneycontrol the Nifty needs to hold above 25,800 to turn decisively bullish.",
+                         "stories":  [
+                                         {
+                                             "title":  "Taking Stock: Market welcomes RBI\u0027s 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/taking-stock-market-welcomes-rbi-s-50-bps-rate-hike-nifty-rises-to-25-700-sensex-jumps-430-pts-14096015.html"
+                                         },
+                                         {
+                                             "title":  "Pulse of the Street: Stocks shrug off RBI\u0027s sharp 50-bps hike, post weekly gains",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/pulse-of-the-street-dalal-street-shrugs-off-rbi-s-surprise-50-bps-hike-to-end-week-higher-11796387873960.html"
+                                         },
+                                         {
+                                             "title":  "Sensex falls 400 pts from day\u0027s high, Nifty below 25,700: Key reasons behind market paring gains",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sensex-falls-400-pts-from-day-s-high-nifty-below-25-700-key-reasons-behind-market-decline-14095877.html"
+                                         },
+                                         {
+                                             "title":  "Live: Sensex, Nifty log weekly gain; rate-sensitive stocks in focus after RBI hike | Closing Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-sensex-nifty-log-weekly-gain-rate-sensitive-stocks-in-focus-after-rbi-hike-closing-bell-14096080.html"
+                                         },
+                                         {
+                                             "title":  "RBI repo rate hike: TCS, Wipro, HCL Tech to TechM — IT stocks rise up to 4%",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/rbi-repo-rate-hike-tcs-wipro-hcl-tech-to-wipro-it-stocks-rise-up-to-4-which-one-to-buy-target-prices-stoploss-11796366666225.html"
+                                         },
+                                         {
+                                             "title":  "City Union Bank shares crash 6% despite Bank Nifty\u0027s big fly after RBI repo rate hike",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/city-union-bank-shares-crash-6-despite-bank-niftys-big-fly-after-rbi-repo-rate-hike-what-went-wrong-for-the-psu-bank-11796375008503.html"
+                                         },
+                                         {
+                                             "title":  "Quick Heal, Saksoft shares rise up to 20% amid global cybersecurity concerns",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/quick-heal-saksoft-shares-rise-up-to-20-amid-global-cybersecurity-concerns-14095990.html"
+                                         },
+                                         {
+                                             "title":  "FPIs pump Rs 83,318 crore into financials in November, but still remain net sellers in CY26",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/fpis-pump-rs-83-318-crore-into-financials-in-november-but-still-remain-net-sellers-in-cy26-14095919.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Sustaining above 25,800 crucial for Nifty to turn decisively bullish, say analysts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-sustaining-above-25-800-crucial-for-nifty-to-turn-decisively-bullish-say-analysts-14096209.html"
+                                         },
+                                         {
+                                             "title":  "Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/tata-chemicals-shares-rise-up-to-7-5-as-report-says-tata-sons-creates-ipo-taskforce-14096105.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to IPOs and deals.\n\nThree issues opened on Friday to a slow start. TMC Transformers, a Gujarat-based transformer maker, was booked 14 percent on day one, with retail investors leading. Travelstack Tech, the company behind the corporate travel platform TravelPlus, was booked 15 percent, led by big institutions. And Integris Medtech, a medical products company, was booked 8 percent overall, with its retail portion at 31 percent.\n\nOne date for your calendar. Gujarat Victory Forgings opens on Monday, the seventh, after raising about 84 crore rupees from anchor investors. The issue has 1.85 crore shares, mixing 65 lakh new shares with an offer for sale of 1.2 crore shares. Moneycontrol says at least five new IPOs open next week.\n\nLooking further ahead, Mint reports that Razorpay is heading to the market with a 2,700 crore rupee issue, with 63 percent of the money going to technology and operating costs.\n\nOn deals, the board of the Indian Renewable Energy Development Agency approved raising 2,994 crore rupees through a qualified institutional placement. Shalimar Paints got in-principle exchange approval for its share swap with Infra.Market shareholders. And Mint reports that Walmart will let eligible Flipkart employees cash out 5 to 8 percent of their vested stock options at 713 rupees 40 paise each, with payments expected by the thirty-first of January.",
+                         "stories":  [
+                                         {
+                                             "title":  "TMC Transformers IPO subscribed 14% on Day 1; retail investors drive demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/tmc-transformers-ipo-subscribed-7-so-far-on-day-1-retail-investors-drive-demand-14095868.html"
+                                         },
+                                         {
+                                             "title":  "Travelstack Tech IPO subscribed 15% on Day 1; QIBs lead demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/travelstack-tech-ipo-subscribed-9-so-far-on-day-1-qibs-lead-demand-14096048.html"
+                                         },
+                                         {
+                                             "title":  "Integris Medtech IPO subscribed 8% on opening day; retail portion booked 31%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-subscription-status-and-listing-expectations-should-you-apply-14096001.html"
+                                         },
+                                         {
+                                             "title":  "Gujarat Victory Forgings raises Rs 84.36 crore from anchor investors; IPO to open on December 7",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-raises-rs-84-36-crore-from-anchor-investors-ipo-to-open-on-december-7-14096492.html"
+                                         },
+                                         {
+                                             "title":  "Business in the Week Ahead: December 7-11, 2026",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/business-in-the-week-ahead-december-7-11-2026-14096037.html"
+                                         },
+                                         {
+                                             "title":  "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/razorpay-heads-to-ipo-with-a-profitable-core-and-costly-new-bets-to-fund-11796378553896.html"
+                                         },
+                                         {
+                                             "title":  "IREDA board approves Rs 2,994 cr fundraise via QIP",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms"
+                                         },
+                                         {
+                                             "title":  "Shalimar Paints moves closer to Infra.Market merger as exchanges approve share-swap arrangement",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/shalimar-paints-moves-closer-to-infra-market-merger-as-exchanges-approve-share-swap-arrangement-how-will-the-deal-work-11796388300420.html"
+                                         },
+                                         {
+                                             "title":  "Flipkart ESOP liquidity: Walmart allows employees to cash out 5-8% of vested options at ₹713.40, says report",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/flipkart-esop-liquidity-walmart-allows-employees-to-cash-out-5-8-of-vested-options-at-rs-713-40-says-report-11796400007788.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and the main event, the Reserve Bank\u0027s policy.\n\nGovernor Sanjay Malhotra\u0027s monetary policy committee raised the repo rate by 50 basis points, that is half a percentage point, to 6 percent. It kept its stance at calibrated tightening. It raised its growth forecast for this financial year to 7.5 percent, citing strong private consumption and external demand, and pencilled in 7.2 percent for the April to June quarter of next year. It also raised its inflation estimate to 5.3 percent. The risks it flagged were drawn-out geopolitical tensions, volatile crude and tighter global financial conditions.\n\nAlongside the hike came market reforms. Foreign portfolio investors get a single access route into corporate bonds. Banks get a new general purpose bond framework to raise funds. And non-resident Indians and overseas citizens of India can now invest in corporate bonds without limits.\n\nHow far will rates go? Rishabh Nahar of Qode Advisors told Moneycontrol the repo rate is nearing a cycle peak of 6.25 to 6.5 percent, and that a pause is unlikely before mid-2027. Separately, the OECD also raised India\u0027s growth forecast for this year to 7.5 percent. It expects more rate hikes in the near term, and sees the Centre\u0027s fiscal deficit widening to 4.7 percent of GDP.\n\nSome relief on prices. Wholesale onion prices fell 41 percent in a month as the fresh kharif crop arrived, the government said.\n\nOn tax, the Income Tax Department notified a uniform procedure, the new Rule 75, for non-residents claiming tax treaty benefits. Investments made before April 2017 stay protected, and residency claims can be questioned only in specific cases, with approval.\n\nAnd on trade, Pernod Ricard has accused India of breaching the trade pact with Britain over duties on bulk Scotch concentrates, and British officials have also voiced their unhappiness.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
+                                         },
+                                         {
+                                             "title":  "RBI MPC raises FY27 growth forecast to 7.5% on robust private consumption, external demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-mpc-raises-fy27-growth-forecast-to-7-5-on-robust-private-consumption-external-demand-14096017.html"
+                                         },
+                                         {
+                                             "title":  "RBI MPC Meeting 2026: FY27 GDP growth forecast raised to 7.5%, Q1 FY28 projection at 7.2%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-mpc-meeting-2026-fy27-gdp-growth-forecast-raised-to-7-5-14095684.html"
+                                         },
+                                         {
+                                             "title":  "OPINION | RBI\u0027s rate hike to boost banks\u0027 margins; twin market reforms broaden funding options",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/opinion/rbi-s-rate-hike-to-boost-banks-margins-twin-market-reforms-broaden-funding-options-14096125.html"
+                                         },
+                                         {
+                                             "title":  "RBI allows NRIs and OCIs to invest in corporate bonds without limits",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-allows-nris-and-ocis-to-invest-in-corporate-bonds-without-limits-what-overseas-indian-investors-should-know-11796383761924.html"
+                                         },
+                                         {
+                                             "title":  "Daily Voice: Repo rate nearing cycle peak of 6.25-6.50%; fund manager sees double-digit returns in 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/daily-voice-repo-rate-nearing-cycle-peak-of-6-25-6-50-fund-manager-sees-double-digit-returns-in-2027-14096503.html"
+                                         },
+                                         {
+                                             "title":  "OECD raises India\u0027s FY27 GDP growth to 7.5%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/oecd-raises-india-s-fy27-gdp-growth-to-7-5-14096271.html"
+                                         },
+                                         {
+                                             "title":  "Onion mandi prices fall 41% in a month as fresh kharif arrivals boost supplies, says govt",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/onion-mandi-prices-fall-41-in-a-month-as-fresh-kharif-arrivals-boost-supplies-says-govt-14096176.html"
+                                         },
+                                         {
+                                             "title":  "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
+                                         },
+                                         {
+                                             "title":  "Pernod Ricard accuses India of breaching UK trade pact as Britain criticises Scotch tariffs",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/pernod-ricard-accuses-india-of-breaching-uk-trade-pact-as-britain-criticises-scotch-tariffs/articleshow/136448579.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, it was a rough Friday for technology.\n\nNvidia, Broadcom and AMD each fell about 14 percent, after reports that OpenAI was missing its revenue targets revived worries about the returns on heavy AI spending. The Nasdaq 100 was down nearly 2 percent by midday in New York.\n\nCrypto had an even harder day. Bitcoin fell below 52,000 dollars, touching a two-year low near 50,000 at one point, and the whole crypto market slipped below 2 trillion dollars in value. The trigger was a US government warning on digital security, and fears that AI advances could one day break crypto encryption, though officials see no immediate widespread risk.\n\nUS jobs data came in weaker than expected. The dollar, which had touched a 21-month high, dropped after the report but is still set for a weekly gain. Oil fell too, after hovering around 91 dollars a barrel. And gold is headed for a second weekly gain, as the weak data eased worries about higher US rates.\n\nNext week, the central banks of the United States, Canada and Australia all decide on interest rates.",
+                         "stories":  [
+                                         {
+                                             "title":  "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+                                         },
+                                         {
+                                             "title":  "US stocks fall on tech-driven slide as Nvidia shares tumble",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-fall-on-tech-driven-slide-as-nvidia-shares-tumble-14096490.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin falls below $52,000 as crypto market value slips under $2 trillion: Quantum fears explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/cryptocurrency/bitcoin-falls-below-52-000-as-crypto-market-value-slips-under-2-trillion-quantum-fears-explained-11796401958967.html"
+                                         },
+                                         {
+                                             "title":  "Crypto market cap slips below $2 trillion mark, Bitcoin sinks over 10% to $50,000 level",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/cryptocurrency/crypto-market-cap-slips-below-2-trillion-mark-bitcoin-sinks-over-10-pc-50000-level-investors-know-impact-ai-tech-stocks-11796356279506.html"
+                                         },
+                                         {
+                                             "title":  "Dollar drops after jobs report but set for weekly gain",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html"
+                                         },
+                                         {
+                                             "title":  "Oil falls after US employment declines, crude inventories build",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html"
+                                         },
+                                         {
+                                             "title":  "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/gold-heads-for-second-weekly-gain-as-weak-us-jobs-data-eases-higher-rate-worries-11796412291381.html"
+                                         },
+                                         {
+                                             "title":  "Business in the Week Ahead: December 7-11, 2026",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/business-in-the-week-ahead-december-7-11-2026-14096037.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the Jio story you\u0027re following. The Economic Times reports that at least eight Wall Street banks, including Goldman Sachs and JPMorgan, have started coverage of Jio Platforms with buy ratings. They point to its lead in wireless, strong cash flow and possible tariff hikes, while flagging valuation and the risk of investors selling. Separately, Morgan Stanley rated parent Reliance overweight, and sees up to 28 percent upside.",
+                         "stories":  [
+                                         {
+                                             "title":  "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-jpmorgan-and-other-wall-street-banks-see-more-upside-in-jio-platforms-after-its-bumper-ipo/articleshow/136442012.cms"
+                                         },
+                                         {
+                                             "title":  "RIL gets \u0027overweight\u0027 rating from Morgan Stanley, brokerage sees up to 28% upside",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/ril-gets-overweight-rating-from-morgan-stanley-brokerage-sees-up-to-28-upside-14095986.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money.\n\nFirst, your loans. Mint explains that if your home loan is linked to the repo rate, your rate is likely to rise at the next reset. Loans linked to a bank\u0027s marginal cost of funds will feel it more slowly. Fixed-rate car and personal loans are unlikely to change.\n\nNow to gold, and a warning for gold loan borrowers. Gold has fallen nearly 29 percent from its January peak. On Friday, MCX gold dropped more than 3,500 rupees to around 1 lakh 26,250 rupees per 10 grams, before recovering about 3,300 rupees from the day\u0027s low after the US jobs data. With pledged jewellery worth less, some gold loans have crossed loan-to-value limits even where borrowers paid on time, and lenders may ask for part repayment or more collateral. Bajaj Finance has issued auction notices covering about 8,000 defaulting borrowers, and DCB Bank and Fedbank have done the same. The Governor urged lenders to take an empathetic view and use auctions only as a last resort, and said there is no system-level stress.\n\nIf you hold the 2021-22 Series Eight Sovereign Gold Bonds, Monday, the seventh, is the premature redemption date, with gains of up to 166 percent, according to Mint.\n\nA tax ruling worth knowing. The Mumbai bench of the Income Tax Appellate Tribunal quashed a reassessment where the department used the full 93.5 lakh rupee sale value of an inherited property to reopen one co-owner\u0027s case. The tribunal said only that person\u0027s one-third share counts against the 50 lakh rupee threshold.\n\nIf you send money abroad, new Reserve Bank rules require banks to disclose forex charges, documents and timelines upfront. And one investor caution: the International Financial Services Centres Authority says several smaller platforms offering overseas market access still operate without registering with it, and plans to push them to register after the Stockal incident.\n\nSo, what to watch. Monday\u0027s open will have to digest Friday\u0027s sell-off in US chip stocks and the slide in Bitcoin. Keep an eye on whether the Nifty can get above 25,800, on Gujarat Victory Forgings and the rest of the IPO queue, and on the US Federal Reserve\u0027s decision next week. And if you have a floating-rate home loan, check when your next reset is due. That\u0027s all for today. Have a lovely Saturday.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI MPC hikes rate by 50 bps: When will your home, car \u0026 personal loan EMIs increase?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-mpc-hikes-rate-by-50-bps-when-will-your-home-car-personal-loan-emis-actually-increase-what-borrowers-should-11796395641912.html"
+                                         },
+                                         {
+                                             "title":  "Gold, silver rates today 4 Dec 2026: MCX gold falls ₹3500, silver crashes ₹9500 ahead of US Fed meeting",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-silver-rates-today-4-dec-2026-mcx-gold-falls-rs-3500-silver-crashes-rs-9000-ahead-of-us-fed-meeting-key-levels-11796376553816.html"
+                                         },
+                                         {
+                                             "title":  "MCX gold recovers ₹3,300 from day\u0027s low, silver pares losses",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/mcx-gold-recovers-rs-3-300-from-days-low-silver-pares-losses-what-changed-after-us-jobs-data-ahead-of-us-fed-meet-11796397375310.html"
+                                         },
+                                         {
+                                             "title":  "Gold prices fall nearly 29% from January peak: What happens to your pledged jewellery and gold loan?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-prices-fall-nearly-29-from-january-peak-what-happens-to-your-pledged-jewellery-and-gold-loan-if-values-decline-11796378243729.html"
+                                         },
+                                         {
+                                             "title":  "Bajaj Finance to auction gold pledged by 8,000 loan defaulters",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bajaj-finance-to-auction-gold-pledged-by-8-000-loan-defaulters-how-yellow-metal-price-fall-adds-pressure-on-borrowers-11796399731842.html"
+                                         },
+                                         {
+                                             "title":  "DCB Bank joins Bajaj Finance, Fedbank in gold jewellery auctions",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/dcb-bank-joins-bajaj-finance-fedbank-in-gold-jewellery-auctions-why-borrowers-may-need-more-money-to-renew-loans-11796367566066.html"
+                                         },
+                                         {
+                                             "title":  "Gold loans: RBI urges lenders to take \u0027empathetic view\u0027 of borrowers, says auction should only be used as \u0027last resort\u0027",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/gold-loans-rbi-sanjay-malhotra-urges-lenders-empathetic-view-borrowers-use-auction-pledged-gold-should-only-last-resort-11796376304058.html"
+                                         },
+                                         {
+                                             "title":  "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sgb-2021-22-series-viii-rbi-sets-7-december-premature-redemption-date-sovereign-gold-bond-investors-to-gain-up-to-166-11796431786583.html"
+                                         },
+                                         {
+                                             "title":  "Sold jointly inherited property with siblings? ITAT clarifies the ₹50 lakh reassessment threshold for co-owners",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sold-jointly-inherited-property-with-siblings-itat-clarifies-the-50-lakh-reassessment-threshold-for-coowners-11796405173117.html"
+                                         },
+                                         {
+                                             "title":  "Sending money abroad from India? New RBI rules require banks to disclose forex charges, documents and timelines",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sending-money-abroad-from-india-new-rbi-rules-require-banks-to-disclose-forex-charges-documents-and-timelines-11796403246825.html"
+                                         },
+                                         {
+                                             "title":  "IFSCA to push global investment platforms to register with it after Stockal incident",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/ifsca-to-push-global-investment-platforms-to-register-with-it-after-stockal-incident-14095888.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}

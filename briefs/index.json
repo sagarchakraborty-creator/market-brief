@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-05",
+                       "edition":  "Morning",
+                       "headline":  "Markets shrug off RBI\u0027s half-point hike; AI chip stocks and Bitcoin tumble"
+                   },
+                   {
                        "date":  "2026-12-04",
                        "edition":  "Morning",
                        "headline":  "RBI set to hike again at 10; foreign investors snap buying streak"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-17",
                        "edition":  "Morning",
                        "headline":  "Wholesale inflation hits a record 12.29 percent as AI stocks rattle Wall Street"
-                   },
-                   {
-                       "date":  "2026-11-16",
-                       "edition":  "Morning",
-                       "headline":  "Foreign money pours back as Mahanadi Coalfields prices its big IPO"
                    }
                ]
 }
