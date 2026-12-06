@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-06",
+                       "edition":  "Morning",
+                       "headline":  "FM backs growth after rate hike; new expiry rules start Monday"
+                   },
+                   {
                        "date":  "2026-12-05",
                        "edition":  "Morning",
                        "headline":  "Markets shrug off RBI\u0027s half-point hike; AI chip stocks and Bitcoin tumble"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-18",
                        "edition":  "Morning",
                        "headline":  "Nifty back at pre-war highs on record foreign buying; Nvidia beats"
-                   },
-                   {
-                       "date":  "2026-11-17",
-                       "edition":  "Morning",
-                       "headline":  "Wholesale inflation hits a record 12.29 percent as AI stocks rattle Wall Street"
                    }
                ]
 }

@@ -1,0 +1,299 @@
+{
+    "date":  "2026-12-06",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-06T09:10:00+05:30",
+    "headline":  "FM backs growth after rate hike; new expiry rules start Monday",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Sunday, the sixth of December, and this is your Market Brief.\n\nThree things matter most this morning. First, Finance Minister Nirmala Sitharaman says the Reserve Bank\u0027s half-point rate hike will not hurt growth, and that the government will still meet its fiscal deficit target of 4.3 percent of GDP. Second, Sebi\u0027s new rules for the closing session and expiry-day settlement kick in tomorrow, at the start of a week that also brings a US Federal Reserve decision and a fresh batch of IPOs. And third, gold is clawing back from fifteen-month lows, even as Bitcoin sinks to near three-year lows on fears about quantum computing.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sustaining growth momentum to be the single-point focus of Budget 2027: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/sustaining-growth-momentum-to-be-the-single-point-focus-of-budget-2027-fm-sitharaman-14096746.html"
+                                         },
+                                         {
+                                             "title":  "SEBI shares details of revised market framework: CAS, F\u0026O trading hours, expiry-day settlement; check start date",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/sebi-shares-detail-of-revised-market-framework-cas-f-o-trading-hours-expiry-day-settlement-check-implementation-11796450997777.html"
+                                         },
+                                         {
+                                             "title":  "Gold, silver extend recovery from 15-month lows: Why the Fed\u0027s next rate decision is crucial",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to where markets stand after the week.\n\nOn Friday, the Sensex jumped about 430 points to 83,796, and the Nifty closed near 25,700, as the market welcomed the rate hike. That snapped a three-day losing streak. For the week, the Sensex added half a percent and the Nifty about 0.3 percent. Bank Nifty did better, closing more than 1 percent higher on Friday, even after briefly slipping below 63,000.\n\nForeign institutional investors extended their buying streak to a sixth straight week. Moneycontrol\u0027s data show foreign investors put 83,318 crore rupees into financial stocks in November alone. Even so, they remain net sellers for the calendar year, with outflows of about 1.4 lakh crore rupees across sectors from January to November.\n\nOn levels, analysts quoted by Moneycontrol say the Nifty needs to hold above 25,800 to turn decisively bullish. Sudeep Shah of SBI Securities says a sustained move above 26,050 to 26,100 could trigger the next leg up, while a decisive break below 25,300 would call for a more defensive approach.\n\nAnd a longer view. Goldman Sachs Research expects Indian stocks to rebound, with a Nifty target of 28,500 by 2027, as it sees corporate earnings growth reaching 15 percent in 2027 and 2028. It flags soaring oil prices and inflation as the risks.\n\nOne more mover from Friday. Cybersecurity stocks Quick Heal and Saksoft rose up to 20 percent, after US intelligence officials and big technology companies urged organisations to upgrade their encryption.",
+                         "stories":  [
+                                         {
+                                             "title":  "Taking Stock: Market welcomes RBI\u0027s 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/taking-stock-market-welcomes-rbi-s-50-bps-rate-hike-nifty-rises-to-25-700-sensex-jumps-430-pts-14096015.html"
+                                         },
+                                         {
+                                             "title":  "Markets end higher amid volatility; RBI rate hike, rupee volatility keep investors on edge",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/photos/business/markets/markets-end-higher-amid-volatility-rbi-rate-hike-rupee-volatility-keep-investors-on-edge-14096559.html"
+                                         },
+                                         {
+                                             "title":  "FPIs pump Rs 83,318 crore into financials in November, but still remain net sellers in CY26",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/fpis-pump-rs-83-318-crore-into-financials-in-november-but-still-remain-net-sellers-in-cy26-14095919.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Sustaining above 25,800 crucial for Nifty to turn decisively bullish, say analysts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-sustaining-above-25-800-crucial-for-nifty-to-turn-decisively-bullish-say-analysts-14096209.html"
+                                         },
+                                         {
+                                             "title":  "Chartist Talk: Are fresh highs more likely than a deeper correction? Sudeep Shah picks Groww, Coforge for next week",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/chartist-talk-are-fresh-highs-more-likely-than-a-deeper-correction-sudeep-shah-picks-groww-coforge-for-next-week-14096899.html"
+                                         },
+                                         {
+                                             "title":  "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms"
+                                         },
+                                         {
+                                             "title":  "Quick Heal, Saksoft shares rise up to 20% amid global cybersecurity concerns",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/quick-heal-saksoft-shares-rise-up-to-20-amid-global-cybersecurity-concerns-14095990.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to IPOs and deals.\n\nThe week ahead brings at least five new IPOs, according to Moneycontrol. First up, Gujarat Victory Forgings opens tomorrow, the seventh. It raised 84.36 crore rupees from anchor investors. The issue has 1.85 crore shares, made up of a fresh issue of 65 lakh shares and an offer for sale of 1.2 crore shares by existing holders. Two issues that opened on Friday, Travelstack Tech and Integris Medtech, were booked 15 percent and 8 percent on day one, so watch how demand builds on their later days.\n\nIn deals, private equity firm ChrysCapital sold Corona Remedies shares worth 256 crore rupees, and HDFC Mutual Fund raised its stake. The stock rallied 5 percent to close at about 2,365 rupees.\n\nState-owned IREDA\u0027s board approved raising up to 2,994 crore rupees through a qualified institutions placement, subject to approvals. The dilution of the government\u0027s holding is capped at 3.76 percent.\n\nNow to the Tata group. Tata Chemicals shares rose up to 7.5 percent on a report that Tata Sons has set up a taskforce for a listing. Tata Sons is under pressure to list because the Reserve Bank classifies it as an upper-layer non-banking finance company. Separately, the finance minister said the Tata dispute must be settled indoors and quickly, so the Tata brand is not hurt, and suggested elders of the Parsi community and corporate leaders could help.\n\nOn corporate actions this week, CKK Retail Mart has a five-for-one bonus issue, Sukhjit Starch has a buyback, Patanjali Foods has a dividend record date, and Hindware\u0027s demerger and merger is scheduled.",
+                         "stories":  [
+                                         {
+                                             "title":  "Business in the Week Ahead: December 7-11, 2026",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/business-in-the-week-ahead-december-7-11-2026-14096037.html"
+                                         },
+                                         {
+                                             "title":  "Gujarat Victory Forgings raises Rs 84.36 crore from anchor investors; IPO to open on December 7",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-raises-rs-84-36-crore-from-anchor-investors-ipo-to-open-on-december-7-14096492.html"
+                                         },
+                                         {
+                                             "title":  "Travelstack Tech IPO subscribed 15% on Day 1; QIBs lead demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/travelstack-tech-ipo-subscribed-9-so-far-on-day-1-qibs-lead-demand-14096048.html"
+                                         },
+                                         {
+                                             "title":  "Integris Medtech IPO subscribed 8% on opening day; retail portion booked 31%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-subscription-status-and-listing-expectations-should-you-apply-14096001.html"
+                                         },
+                                         {
+                                             "title":  "ChrysCapital sells Rs 256 crore worth of Corona Remedies shares; HDFC MF raises stake",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/chryscapital-sells-rs-256-crore-worth-of-corona-remedies-shares-hdfc-mf-raises-stake-14096491.html"
+                                         },
+                                         {
+                                             "title":  "IREDA board approves up to ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/ireda-board-approves-up-to-rs-2-994-crore-fundraising-through-qip-what-does-it-mean-for-psu-shares-11796447353580.html"
+                                         },
+                                         {
+                                             "title":  "Tata Chemicals shares rise up to 7.5% as report says Tata Sons creates IPO taskforce",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/tata-chemicals-shares-rise-up-to-7-5-as-report-says-tata-sons-creates-ipo-taskforce-14096105.html"
+                                         },
+                                         {
+                                             "title":  "Tata dispute must be settled indoors and at earliest, don\u0027t want Tata brand to be affected: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/tata-dispute-must-be-settled-indoors-and-at-earliest-don-t-want-tata-brand-to-be-affected-fm-sitharaman-14096727.html"
+                                         },
+                                         {
+                                             "title":  "Upcoming dividend, stock split, bonus issue record dates next week, Dec 7-11: Patanjali Foods, JOJO, CKK Retail, more",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and a long list from the finance minister.\n\nNirmala Sitharaman said the Reserve Bank\u0027s 50 basis point hike will not hurt growth, and she expects good numbers in the October to December and January to March quarters, helped by a pickup in private investment. She said the government will meet its 4.3 percent fiscal deficit target without cutting spending, despite the oil shock and higher fertiliser subsidies. Sustaining growth, she said, will be the single focus of the 2027 Budget.\n\nOn prices, she said she is not comfortable with inflation at 6 percent. The government is making food imports easier and diverting less sugar to ethanol. She flagged concern about the rupee\u0027s swings, and said the Reserve Bank steps in when volatility becomes excessive. And for investors, she said the government is examining industry suggestions on long-term capital gains tax and the securities transaction tax. That\u0027s one to watch for the Budget. On trade, she confirmed that talks with the US have resumed and said she is hopeful of a pact.\n\nNow to the forecasters. The OECD raised its growth forecast for India this financial year to 7.5 percent, matching the Reserve Bank. But it expects more rate hikes in the near term, and sees the fiscal deficit widening to 4.7 percent, above the government\u0027s target. Bank of Baroda\u0027s economists also expect two more hikes, adding 25 to 50 basis points and taking the repo rate to between 6.25 and 6.5 percent, citing El Nino and volatile commodity prices. Fund manager Rishabh Nahar of Qode Advisors told Moneycontrol the Reserve Bank would want to see core inflation fall for a sustained period before pausing, which he thinks is unlikely before the middle of 2027.\n\nSome relief on food. The government says onion prices in wholesale markets fell 41 percent in a month, as the fresh kharif crop arrives. At Lasalgaon, the benchmark market in Nashik, prices are down 26 percent, with arrivals expected to rise further after mid-December.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI\u0027s 50 bps rate hike will not hurt growth, expect good Q3, Q4: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-s-50-bps-rate-hike-will-not-hurt-growth-expect-good-q3-q4-fm-sitharaman-14096712.html"
+                                         },
+                                         {
+                                             "title":  "Govt confident of meeting 4.3% fiscal deficit target despite oil shock, higher subsidy burden",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/govt-confident-of-meeting-4-3-fiscal-deficit-target-despite-oil-shock-higher-subsidy-burden-14096777.html"
+                                         },
+                                         {
+                                             "title":  "Not comfortable with 6% inflation, taking steps to ease price pressures: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/not-comfortable-with-6-inflation-taking-steps-to-ease-price-pressures-fm-sitharaman-14096770.html"
+                                         },
+                                         {
+                                             "title":  "Sitharaman flags concern over rupee volatility, says RBI will step in when needed",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/sitharaman-flags-concern-over-rupee-volatility-says-rbi-will-step-in-when-needed-14096767.html"
+                                         },
+                                         {
+                                             "title":  "Government examining industry inputs on capital gains tax, STT: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/government-examining-industry-inputs-on-capital-gains-tax-stt-fm-sitharaman-14096728.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade negotiations have resumed, hopeful of agreement: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-negotiations-have-resumed-hopeful-of-agreement-fm-sitharaman-14096781.html"
+                                         },
+                                         {
+                                             "title":  "OECD raises India\u0027s FY27 GDP growth to 7.5%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/oecd-raises-india-s-fy27-gdp-growth-to-7-5-14096271.html"
+                                         },
+                                         {
+                                             "title":  "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/el-nino-global-inflation-risks-may-push-rbi-to-deliver-two-more-rate-hikes-bank-of-baroda-research/articleshow/136475546.cms"
+                                         },
+                                         {
+                                             "title":  "Daily Voice: Repo rate nearing cycle peak of 6.25-6.50%; fund manager sees double-digit returns in 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/daily-voice-repo-rate-nearing-cycle-peak-of-6-25-6-50-fund-manager-sees-double-digit-returns-in-2027-14096503.html"
+                                         },
+                                         {
+                                             "title":  "Onion mandi prices fall 41% in a month as fresh kharif arrivals boost supplies, says govt",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/onion-mandi-prices-fall-41-in-a-month-as-fresh-kharif-arrivals-boost-supplies-says-govt-14096176.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, Wall Street had another tough day for technology on Friday. The Nasdaq 100 was down 1.9 percent by midday in New York, and the S\u0026P 500 about 1 percent, as Nvidia slid on fresh jitters about the AI trade. Separately, Nvidia\u0027s chief Jensen Huang faced questions from US senators about chip smuggling.\n\nWeaker than expected US jobs data has put the Federal Reserve\u0027s meeting on the eighth and ninth of December firmly in focus. Central banks in Canada and Australia also decide on rates this week.\n\nOn oil, Saudi Arabia is cutting all its crude prices for Asian buyers for January, the third straight monthly cut, as Gulf producers try to hold on to market share. Crude was hovering around 91 dollars a barrel on Friday, with the dollar at a 21-month high.\n\nCrypto\u0027s slide deepened. Bitcoin is trading below 44,000 dollars, near three-year lows. Fears that quantum computers could one day break its cryptography are weighing on it, along with forced selling by leveraged borrowers. US Bitcoin exchange-traded funds are sitting on about 30 billion dollars in unrealised losses. And nearly 28,000 Bitcoin, worth 1.2 billion dollars, moved out of long-dormant wallets, including some from its earliest days.\n\nAnd a change starting today. Five US exchanges are launching trading 23 hours a day, five days a week, from Sunday evening to Friday evening, though access will depend on your broker.",
+                         "stories":  [
+                                         {
+                                             "title":  "US stocks fall on tech-driven slide as Nvidia shares tumble",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-fall-on-tech-driven-slide-as-nvidia-shares-tumble-14096490.html"
+                                         },
+                                         {
+                                             "title":  "Jensen Huang Grilled by US Senators: Confessions, Chip Smuggling \u0026 Unanswered Questions",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/jensen-huang-grilled-by-us-senators-confessions-chip-smuggling-unanswered-questions/videoshow/136479101.cms"
+                                         },
+                                         {
+                                             "title":  "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027-11796461412812.html"
+                                         },
+                                         {
+                                             "title":  "Live: Sensex, Nifty log weekly gain; rate-sensitive stocks in focus after RBI hike | Closing Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-sensex-nifty-log-weekly-gain-rate-sensitive-stocks-in-focus-after-rbi-hike-closing-bell-14096080.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin remains below $44,000 today: 5 key reasons behind the cryptocurrency crash and what investors should watch next",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bitcoin-remains-below-44-000-today-5-key-reasons-behind-the-cryptocurrency-crash-and-what-investors-should-watch-next-11796442247198.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin faces a new reckoning: Quantum computing fears, $30 billion in ETF losses and nervous investors",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/bitcoin-faces-a-new-reckoning-quantum-computing-fears-30-billion-in-etf-losses-and-nervous-investors-14096844.html"
+                                         },
+                                         {
+                                             "title":  "$1.2 billion in dormant Bitcoin suddenly moves as quantum computing fears rattle crypto market",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/1-2-billion-in-dormant-bitcoin-suddenly-moves-as-quantum-computing-fears-rattle-crypto-market-14096878.html"
+                                         },
+                                         {
+                                             "title":  "Wall Street\u0027s big change from Dec 6! How will 23/5 trading work for 5 US exchanges? Check new market timings in India",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nasdaq-nyse-arca-and-more-5-us-stock-exchanges-to-trade-23-hours-a-day-from-dec-6-how-23-5-trading-will-work-11796453831848.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money.\n\nGold first. After touching fifteen-month lows, gold has bounced. It gained 3.6 percent last week after the weak US jobs data, and is near 3,790 dollars an ounce. MCX gold is around 1 lakh 30,000 rupees per 10 grams, about 11,000 rupees above its recent low, but still more than 50,000 rupees below its record. UBS cut its average gold price forecasts for this year and next, but kept its end-2027 target at 5,000 dollars an ounce.\n\nA warning if you have a gold loan. With gold down about 35 percent since January, banks are asking some borrowers for sudden margin payments, because their loans now exceed the permitted loan-to-value limits. The Reserve Bank has asked lenders to treat borrowers sensitively and to auction pledged gold only when every other option has failed. The finance minister said borrowers should get time to reclaim their gold.\n\nOn your home loan. After the rate hike, Mint works through a 50 lakh rupee loan. You can let the tenure stretch, make a one-time prepayment of about 1.76 lakh rupees, or raise your monthly instalment to cut the interest cost. On the other side, if you hold the government\u0027s Floating Rate Bond 2031, its coupon rises by 0.91 percentage points for the December to June period.\n\nNow to tax. The Central Board of Direct Taxes has extended its new tax residency checks for treaty benefits to pending assessments for assessment year 2026 to 27 and earlier years. Non-residents claiming treaty benefits may need to file more documents to prove their foreign residency. In a useful ruling, the Chennai bench of the Income Tax Appellate Tribunal cancelled an 11 lakh rupee penalty on a property buyer who had received cash gifts from family, under sections 269ST and 271DA, finding the transactions genuine and the cause reasonable. And a reminder that even cash deposits below 10 lakh rupees can draw scrutiny if you can\u0027t show where the money came from, so keep your records.\n\nFor salaried households, Axis Bank Research expects the Eighth Pay Commission to take effect from October 2027, with a payout of about 3.8 lakh crore rupees over the two years after this one, assuming a fitment factor of 1.83. And if your provident fund account has a wrong name or date of birth, the EPFO\u0027s joint declaration facility lets you fix 11 kinds of errors online.\n\nOne date for your calendar. From tomorrow, Sebi\u0027s new market rules begin. The closing auction session shrinks to 10 minutes, regular trading in eligible stocks runs till 3:30, and expiring stock and index derivatives will settle on the volume-weighted average price between 3 and 3:30 in the afternoon, instead of closing auction prices.\n\nThat\u0027s your Market Brief. Today, watch how round-the-clock US trading gets going. Tomorrow, watch how the new expiry and closing rules settle in, the Gujarat Victory Forgings IPO, and whether foreign investors keep buying for a seventh week. Through the week, the Fed\u0027s decision on Wednesday and US inflation data will steer gold, the dollar and the rupee. Have a good Sunday.",
+                         "stories":  [
+                                         {
+                                             "title":  "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html"
+                                         },
+                                         {
+                                             "title":  "Gold price forecast: FXEmpire sees potential rally towards ₹1.45 lakh/10 grams as bullion reclaims key average",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-price-forecast-fxempire-sees-potential-rally-towards-rs-1-45-lakh-10-grams-as-bullion-reclaims-key-average-11796460865014.html"
+                                         },
+                                         {
+                                             "title":  "Gold price prediction 2027: Can MCX gold rate in India reclaim ₹1.50 lakh or fall towards ₹1 lakh? Experts\u0027 views",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-price-prediction-2027-can-mcx-gold-rate-in-india-reclaim-rs-1-50-lakh-or-fall-towards-rs-1-lakh-experts-views-11796472934281.html"
+                                         },
+                                         {
+                                             "title":  "Gold price prediction: Why UBS forecast note cut 2026 target to ₹1.27 lakh/10 gms but still bullish for long-term",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-price-prediction-ubs-cuts-2026-target-to-rs-1-27-lakh-10-gram-after-recent-fall-but-still-bullish-for-longterm-11796446363223.html"
+                                         },
+                                         {
+                                             "title":  "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+                                         },
+                                         {
+                                             "title":  "Falling gold prices no concern for economy; borrowers should get time to reclaim pledged gold: Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/commodities/gold/falling-gold-prices-no-concern-for-economy-borrowers-should-get-time-to-reclaim-pledged-gold-sitharaman-14096779.html"
+                                         },
+                                         {
+                                             "title":  "RBI 50 bps repo rate hike impact: ₹50 lakh home loan — Should you make one-time ₹1.76 lakh prepayment or increase EMI?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-50-bps-repo-rate-hike-impact-50-lakh-home-loan-should-you-make-one-time-1-76-lakh-prepayment-or-increase-emi-11796456119932.html"
+                                         },
+                                         {
+                                             "title":  "RBI raises Floating Rate Bond 2031 interest rate by 91 bps for Dec 2026–June 2027 period; check revised rate, earnings",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-raises-floating-rate-bond-2031-interest-rate-by-91-bps-for-dec-2026-june-2027-period-check-revised-rate-earnings-11796440593294.html"
+                                         },
+                                         {
+                                             "title":  "Know Income tax DTAA rules as CBDT extends new tax residency checks to pending assessments for AY 2026–27, earlier years",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/know-income-tax-dtaa-rules-as-cbdt-extends-new-tax-residency-checks-to-pending-assessments-for-ay-2026-27-earlier-years-11796460409903.html"
+                                         },
+                                         {
+                                             "title":  "ITAT cancels ₹11 lakh tax penalty on property buyer who received cash gifts from family: Key lessons for taxpayers",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/itat-cancels-11-lakh-tax-penalty-on-property-buyer-who-received-cash-gifts-from-family-key-lessons-for-taxpayers-11796444397103.html"
+                                         },
+                                         {
+                                             "title":  "Can cash deposits below ₹10 lakh trigger an income tax notice? Know rules, tax risks and records taxpayers should keep",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/can-cash-deposits-below-10-lakh-trigger-an-income-tax-notice-know-rules-tax-risks-and-records-taxpayers-should-keep-11796447387607.html"
+                                         },
+                                         {
+                                             "title":  "8th Pay Commission: Axis Bank Research estimates October 2027 rollout and ₹3.8 lakh crore payout in FY28-FY29",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/8th-pay-commission-axis-bank-research-estimates-october-2027-rollout-and-3-8-lakh-crore-payout-in-fy28fy29-11796523657222.html"
+                                         },
+                                         {
+                                             "title":  "Wrong name or date of birth in your PF account? EPFO Joint Declaration facility can help you fix these 11 errors online",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/wrong-name-or-date-of-birth-in-your-pf-account-epfo-joint-declaration-facility-can-help-you-fix-these-11-errors-online-11796453436587.html"
+                                         },
+                                         {
+                                             "title":  "Sebi\u0027s new CAS rules kick in December 7: Here\u0027s what F\u0026O traders should know",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms"
+                                         }
+                                     ]
+                     }
+                 ]
+}
