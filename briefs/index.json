@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-07",
+                       "edition":  "Morning",
+                       "headline":  "Rate hike fallout, a 9,850-crore IPO week and the Fed ahead"
+                   },
+                   {
                        "date":  "2026-12-06",
                        "edition":  "Morning",
                        "headline":  "FM backs growth after rate hike; new expiry rules start Monday"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-19",
                        "edition":  "Morning",
                        "headline":  "Record foreign buying meets a hawkish Fed; Mahanadi Coalfields IPO opens"
-                   },
-                   {
-                       "date":  "2026-11-18",
-                       "edition":  "Morning",
-                       "headline":  "Nifty back at pre-war highs on record foreign buying; Nvidia beats"
                    }
                ]
 }
