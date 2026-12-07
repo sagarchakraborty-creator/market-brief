@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-04T08:55:00+05:30",
+    "updatedAt":  "2026-12-07T09:10:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nThrough October and November, ministers on both sides called the deal close. On the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. US chief negotiator Brendan Lynch then held three days of talks in New Delhi, ending on the second of December. On the third, Piyush Goyal said the two countries are nearing an agreement, and that a preferential duty and market access matter more to India than the headline tariff rate.",
-    "watch":  "Watch the G20 meeting on the fourteenth and fifteenth of December, where a US trade adviser expects some form of announcement, possibly a short statement declaring talks concluded. The price on the table is 17 percent with a deal, up to 25 percent without. Also watch for any official read-out of the Delhi round and India\u0027s formal response to the Section 301 proposal.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. US negotiators then held three days of talks in New Delhi. On the third, Piyush Goyal said the two countries are nearing an agreement, and that a preferential duty and market access matter more to India than the headline tariff rate. On the sixth, Goyal said a good first tranche will be finalised soon, and Finance Minister Sitharaman confirmed that negotiations have resumed.",
+    "watch":  "Watch the G20 meeting on the fourteenth and fifteenth of December, where a US trade adviser expects some form of announcement, possibly a short statement declaring talks concluded. The price on the table is 17 percent with a deal, up to 25 percent without. Also watch for an official read-out on the first tranche, and for Prime Minister Modi\u0027s visit to Canada, where a separate trade deal is being negotiated.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -534,6 +534,23 @@
                                              "title":  "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
                                              "source":  "Economic Times",
                                              "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-06",
+                         "title":  "Goyal: good first tranche to be finalised soon",
+                         "text":  "On Saturday, the sixth of December, Commerce Minister Piyush Goyal said India and the US will soon finalise a good first tranche of the trade agreement. Finance Minister Nirmala Sitharaman confirmed that negotiations have resumed and said she is hopeful of a pact. Goyal added that India is also negotiating a free trade agreement with Canada, and that Prime Minister Modi will visit Canada soon.",
+                         "sources":  [
+                                         {
+                                             "title":  "Will soon finalise good, first tranche of India-US bilateral trade pact: Piyush Goyal",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
+                                         },
+                                         {
+                                             "title":  "India-US trade negotiations have resumed, hopeful of agreement: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-negotiations-have-resumed-hopeful-of-agreement-fm-sitharaman-14096781.html"
                                          }
                                      ]
                      }
