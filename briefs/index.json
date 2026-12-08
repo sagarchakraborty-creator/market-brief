@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-08",
+                       "edition":  "Morning",
+                       "headline":  "Rate-hike debate rages as inflation seen at 6.3 percent; Oyo IPO on Friday"
+                   },
+                   {
                        "date":  "2026-12-07",
                        "edition":  "Morning",
                        "headline":  "Rate hike fallout, a 9,850-crore IPO week and the Fed ahead"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-20",
                        "edition":  "Morning",
                        "headline":  "Nifty at nine-month high meets a global AI sell-off; gap-down open signalled"
-                   },
-                   {
-                       "date":  "2026-11-19",
-                       "edition":  "Morning",
-                       "headline":  "Record foreign buying meets a hawkish Fed; Mahanadi Coalfields IPO opens"
                    }
                ]
 }

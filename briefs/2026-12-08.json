@@ -1,0 +1,309 @@
+{
+    "date":  "2026-12-08",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-08T09:10:00+05:30",
+    "headline":  "Rate-hike debate rages as inflation seen at 6.3 percent; Oyo IPO on Friday",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Tuesday, the eighth of December, and here is your Market Brief.\n\nThree things matter most today. First, the argument over last week\u0027s jumbo rate hike is only getting louder. The Reserve Bank lifted the repo rate by half a percentage point to 6 percent, and now economists cannot agree on whether that\u0027s the end. Some see another hike, others a long pause. And a fresh estimate puts November\u0027s retail inflation even higher, at around 6.3 percent.\n\nSecond, the Finance Minister spoke at length over the weekend. Nirmala Sitharaman said she is not comfortable with 6 percent inflation, that the rate hike won\u0027t hurt growth, and that the government is examining industry\u0027s suggestions on capital gains tax and securities transaction tax ahead of the Budget.\n\nAnd third, the primary market is busy. Oyo\u0027s parent opens a 3,350 crore rupee IPO on Friday, and a small-cap issue opens today.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI\u0027s jumbo hike makes economists lift their India peak rate forecasts",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms"
+                                         },
+                                         {
+                                             "title":  "India retail inflation seen rising to 6.33% in November as food prices harden: UBI",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/indicators/india-retail-inflation-seen-rising-to-6-33-in-november-as-food-prices-harden-ubi/articleshow/136545740.cms"
+                                         },
+                                         {
+                                             "title":  "Not comfortable with 6% inflation, taking steps to ease price pressures: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/not-comfortable-with-6-inflation-taking-steps-to-ease-price-pressures-fm-sitharaman-14096770.html"
+                                         },
+                                         {
+                                             "title":  "Oyo\u0027s Rs 3,350 crore IPO set to hit D-Street this week. Check all key details",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/oyos-rs-3350-crore-ipo-set-to-hit-d-street-this-week-check-all-key-details/slideshow/136530276.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Monday was a good day for Dalal Street. The Sensex rose 0.81 percent and the Nifty 0.87 percent, led by IT stocks. It was also the first session under the market regulator\u0027s revised closing-auction rules, which change auction timing, how the reference price is worked out, and how derivatives settle.\n\nThe flows were supportive too. Foreign institutional investors turned net buyers, putting in 683 crore rupees. Domestic institutions bought for a fourth straight session, with 3,344 crore rupees.\n\nAmong the stocks, Divi\u0027s Laboratories, Coforge and Hindustan Aeronautics hit fresh 52-week highs. Divi\u0027s is up nearly 25 percent in a month. BEML also touched a 52-week high of 2,449 rupees during the day. Black Box jumped 15 percent on very heavy volumes, after September-quarter profit rose about 31 percent and revenue 22 percent. And Raymond hit a 52-week high of 1,390 rupees on an expansion plan at its automotive subsidiary.\n\nThere\u0027s a broader theme here as well. A Bloomberg piece in Mint argues that large-cap stocks could extend their recent outperformance, as investors favour companies that can handle higher borrowing costs. IT firms, meanwhile, are hoping for a new wave of work after a US security agency urged organisations to move faster to cryptography that can withstand quantum computers. Some are calling it a repeat of the Y2K boom.\n\nNow the levels. Technical analysts say the Nifty needs to hold 25,800, with 25,700 below that. A break could take it to the 25,500 zone. On the upside, 26,000 to 26,150, the November high, is the hurdle, and then the record of 26,373. For Bank Nifty, 64,800 is the level analysts say must be crossed to aim for a new high.\n\nThis morning, GIFT Nifty points to a flat to mildly positive start. Asian markets are lower, but crude is easing.",
+                         "stories":  [
+                                         {
+                                             "title":  "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html"
+                                         },
+                                         {
+                                             "title":  "First Tick: Top global cues to watch in today\u0027s trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/first-tick-top-global-cues-to-watch-in-today-s-trade-51-14097882.html"
+                                         },
+                                         {
+                                             "title":  "Divis Laboratories among 6 stocks hitting 52-week highs; stock rallies up to 25% in a month",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/divis-laboratories-among-6-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136528522.cms"
+                                         },
+                                         {
+                                             "title":  "Black Box stock jumps 15% on massive volume spike, 90% jump in 2026",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/black-box-stock-jumps-15-on-massive-volume-spike-90-jump-in-2026-is-another-multibagger-run-coming-11796638173013.html"
+                                         },
+                                         {
+                                             "title":  "Raymond shares hit fresh 52-week high on subsidiary\u0027s automotive business expansion plan",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/raymond-shares-hit-fresh-52-week-high-on-subsidiary-s-automotive-business-expansion-plan-14098143.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/indias-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike-11796694716180.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s IT services firms sniff Y2K redux amid cybersecurity worries",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Nifty 50 must hold 25,800 for a move towards November high",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-nifty-50-must-hold-25-800-for-a-move-towards-november-high-64-800-key-for-bank-nifty-to-target-all-time-high-14098015.html"
+                                         },
+                                         {
+                                             "title":  "GIFT Nifty marginally up, signals mildly positive start for Sensex, Nifty",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gift-nifty-marginally-up-signals-mildly-positive-start-for-sensex-nifty-crude-oil-falls-asian-markets-weak-14098356.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to the primary market, and the big one this week is Oyo. Its parent, Prism, opens a 3,350 crore rupee IPO on Friday, the eleventh, with a price band of 12 to 13 rupees a share. The anchor book could be worth around 1,000 crore rupees, and GIC, Khazanah and LIC are among the investors reported to be looking at it.\n\nOpening today is Mehta Hitech Industries, raising 153.5 crore rupees entirely through fresh shares. It has already collected 45.2 crore rupees from anchor investors. Milestone Gears also raised 292 crore rupees from 25 anchor investors at the top of its price band. And demand for small issues remains intense: Monomark Engineering\u0027s 175.7 crore rupee IPO was subscribed 140 times, with allotment finalised on Monday.\n\nFurther down the pipeline, StockGro\u0027s parent, Assetgro Fintech, has the market regulator\u0027s nod for its IPO, and IPO-bound Aragen Life Sciences plans to invest 1,500 crore rupees over three years.\n\nOn the debt side, Adani Enterprises opens a 1,000 crore rupee issue of non-convertible debentures tomorrow, offering effective yields of up to 9.25 percent.\n\nAnd the deals. ChrysCapital has fully exited Corona Remedies, selling its last 3 percent to SBI Life, after raising about 1,181 crore rupees in all. SBI Mutual Fund sold 3.3 percent of TTK Prestige. The promoters of Tips Films want to delist it, offering 400 rupees a share, an 18 percent premium to the floor price. Centum Electronics is forming a defence joint venture with Israel\u0027s Rafael, which will own 70 percent. And Dilip Buildcon won an order of about 579 crore rupees from NBCC.",
+                         "stories":  [
+                                         {
+                                             "title":  "GIC, Khazanah, LIC among investors looking at Oyo\u0027s ₹1,000 crore anchor book",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/gic-khazanah-lic-investors-oyo-1-000-crore-anchor-book-11796640754624.html"
+                                         },
+                                         {
+                                             "title":  "Mehta Hitech Industries mobilises Rs 45.2 crore from anchor investors; IPO opens on December 8",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/mehta-hitech-industries-mobilises-rs-45-2-crore-from-anchor-investors-ipo-opens-on-december-8-14098271.html"
+                                         },
+                                         {
+                                             "title":  "Milestone Gears IPO: Anchor investors invest Rs 292 crore ahead of public issue opening",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/milestone-gears-ipo-anchor-investors-invest-rs-292-crore-ahead-of-public-issue-opening-14098268.html"
+                                         },
+                                         {
+                                             "title":  "Monomark Engineering IPO Allotment Status",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/monomark-engineering-ipo-allotment-status-check-allotment-online-on-bigshare-bse-and-nse-heres-a-step-by-step-guide-11796662984038.html"
+                                         },
+                                         {
+                                             "title":  "StockGro parent Assetgro Fintech gets SEBI nod to proceed with IPO plans",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/stockgro-parent-assetgro-fintech-gets-sebi-nod-to-proceed-with-ipo-plans-14098175.html"
+                                         },
+                                         {
+                                             "title":  "IPO-bound Aragen Life Sciences plans Rs 1,500 crore investment over 3-year",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/ipo-bound-aragen-life-sciences-plans-rs-1-500-crore-investment-over-3-year-to-expand-operations-14098032.html"
+                                         },
+                                         {
+                                             "title":  "Adani Enterprises\u0027 Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/adani-enterprises-rs-1000-crore-ncd-issue-opens-tomorrow-offers-up-to-9-25-yield/articleshow/136545704.cms"
+                                         },
+                                         {
+                                             "title":  "ChrysCapital exits Corona Remedies by selling 3% stake to SBI Life; SBI Mutual Fund sells 3.3% shares in TTK Prestige",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/chryscapital-exits-corona-remedies-by-selling-3-stake-to-sbi-life-sbi-mutual-fund-sells-3-3-shares-in-ttk-prestige-14098178.html"
+                                         },
+                                         {
+                                             "title":  "Tips Films delisting: Promoters offer ₹400 per share to buy out public shareholders",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html"
+                                         },
+                                         {
+                                             "title":  "Centum Electronics shares in focus after defence JV agreement with Israel\u0027s Rafael",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/centum-electronics-shares-in-focus-after-defence-jv-agreement-with-israel-s-rafael-14098229.html"
+                                         },
+                                         {
+                                             "title":  "Dilip Buildcon shares in focus on Rs 578.60 crore order win from NBCC",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/dilip-buildcon-shares-in-focus-on-rs-578-60-crore-order-win-from-nbcc-14098224.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Back to the Reserve Bank. With last week\u0027s half-point move, the repo rate is now 6 percent, three-quarters of a point higher in this cycle. Bank of America, Capital Economics and Axis Bank have lifted their peak-rate forecasts to 6.5 percent. JPMorgan expects one more quarter-point hike. But Nomura and HSBC think the tightening is effectively over. HSBC\u0027s chief India economist, Pranjul Bhandari, says the Reserve Bank is unlikely to hike in February, and that the government should lead on food prices.\n\nAnd food is the problem. Union Bank of India estimates November retail inflation at 6.33 percent, up from 6.09 percent in October, and sees it staying around 6.3 percent for the rest of the financial year. Crisil says the cost of a vegetarian thali rose 11 percent from a year ago, to 31.4 rupees. Rabi sowing is still behind, with wheat and pulses acreage down more than 10 percent.\n\nThe Finance Minister had plenty to say. Nirmala Sitharaman said the government is easing food imports and diverting less sugar to ethanol to cool prices. She expects strong growth in the second half of the year, and said the fiscal deficit target of 4.3 percent will be met without spending cuts. She said the Reserve Bank will step in when the rupee is too volatile. And on the Budget, she said growth will be the single focus, and that inputs on capital gains tax and securities transaction tax are being examined. HSBC\u0027s Bhandari, for her part, suggested long-term capital gains tax may be cut to 10 percent.\n\nIn other news, S\u0026P Global raised its India growth forecast for next financial year to 7.2 percent. Prime Minister Modi meets Canada\u0027s Mark Carney this week, with the two sides set to finalise a trade deal. And the Asian Infrastructure Investment Bank signed 1.25 billion dollars of climate financing with seven Indian lenders.",
+                         "stories":  [
+                                         {
+                                             "title":  "Another rate hike by RBI or prolonged pause after 50-bps increase? What JPMorgan, Nomura, Citi and other brokerages expect",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/another-rate-hike-by-rbi-or-prolonged-pause-after-50-bps-increase-what-jpmorgan-nomura-citi-and-other-brokerages-expect-14098144.html"
+                                         },
+                                         {
+                                             "title":  "RBI unlikely to hike rates in February, may maintain prolonged pause: HSBC Chief India Economist Pranjul Bhandari",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms"
+                                         },
+                                         {
+                                             "title":  "Your daily meal just got more expensive: Veg, non-veg thali costs surge 11% in November",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/your-daily-meal-just-got-more-expensive-veg-non-veg-thali-costs-surge-11-in-november-14098174.html"
+                                         },
+                                         {
+                                             "title":  "Rabi sowing picks up but wheat and pulses acreage still down over 10%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rabi-sowing-picks-up-but-wheat-and-pulses-acreage-still-down-over-10-14097856.html"
+                                         },
+                                         {
+                                             "title":  "Sustaining growth momentum to be the single-point focus of Budget 2027: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/sustaining-growth-momentum-to-be-the-single-point-focus-of-budget-2027-fm-sitharaman-14096746.html"
+                                         },
+                                         {
+                                             "title":  "Government examining industry inputs on capital gains tax, STT: FM Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/government-examining-industry-inputs-on-capital-gains-tax-stt-fm-sitharaman-14096728.html"
+                                         },
+                                         {
+                                             "title":  "Sitharaman flags concern over rupee volatility, says RBI will step in when needed",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/sitharaman-flags-concern-over-rupee-volatility-says-rbi-will-step-in-when-needed-14096767.html"
+                                         },
+                                         {
+                                             "title":  "Budget should avoid major tax changes, ensure policy continuity; LTCG may be cut to 10%: HSBC\u0027s Pranjul Bhandari",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/budget-should-avoid-major-tax-changes-ensure-policy-continuity-ltcg-may-be-cut-to-10-hsbcs-pranjul-bhandari/articleshow/136522558.cms"
+                                         },
+                                         {
+                                             "title":  "S\u0026P Global raises India\u0027s FY28 growth forecast to 7.2% from 7%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/s-p-global-raises-india-s-fy28-growth-forecast-to-7-2-from-7-14097889.html"
+                                         },
+                                         {
+                                             "title":  "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms"
+                                         },
+                                         {
+                                             "title":  "AIIB signs $1.25 billion financing agreements with seven Indian lenders for climate projects",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/aiib-signs-1-25-billion-financing-agreements-with-seven-indian-lenders-for-climate-projects-14098096.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Overseas, the AI trade is wobbling. Nvidia shares fell as much as 9 percent after the company asked for five more days to file its quarterly report, citing material weaknesses in its financial reporting controls. Nvidia says the weaknesses caused no past misstatements, and it expects to file by Wednesday. Asian stocks fell for a third day.\n\nOn the other side of the tech world, Tesla shares dropped more than 10 percent after merger talks with SpaceX collapsed. The two companies could not agree on terms, including valuation. SpaceX shares slipped around 3 percent.\n\nAll eyes now turn to the US Federal Reserve\u0027s final meeting of the year this week. A New York Fed survey showed American consumers expect inflation of 3.5 percent a year from now, down from the month before. The ten-year Treasury yield eased to 4.99 percent. And US stocks have begun trading 23 hours a day.\n\nOil is helping India. Brent crude slipped to about 89.5 dollars a barrel, on course for a fourth straight day of declines. And global food prices took a breather, with the UN\u0027s food price index down 1.7 percent in November.",
+                         "stories":  [
+                                         {
+                                             "title":  "Nvidia stock plunges 9% as SEC filing delay, scrutiny over Huang mount",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nvidia-stock-plunges-9-as-sec-filing-delay-scrutiny-over-huang-mount-what-should-investors-watch-now-11796654663989.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks fall for third straight day as Nvidia turmoil deepens, AI trade falters",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-fall-for-third-straight-day-as-nvidia-turmoil-deepens-ai-trade-falters-14098298.html"
+                                         },
+                                         {
+                                             "title":  "Tesla stock registers biggest monthly loss of 10% as Elon Musk terminates merger talks with SpaceX",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/tesla-stock-registers-biggest-monthly-loss-of-10-as-elon-musk-terminates-merger-talks-with-spacex-details-here-11796697038379.html"
+                                         },
+                                         {
+                                             "title":  "Consumers\u0027 inflation expectations dip, New York fed survey finds",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/consumers-inflation-expectations-dip-new-york-fed-survey-finds-14098242.html"
+                                         },
+                                         {
+                                             "title":  "Nasdaq futures decline up to 1% as investors reassess AI trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nasdaq-futures-decline-up-to-1-as-investors-reassess-ai-trade-14098088.html"
+                                         },
+                                         {
+                                             "title":  "Indian shares seen higher as oil slides; Fed in focus",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/indian-shares-seen-higher-as-oil-slides-fed-in-focus-11796697090196.html"
+                                         },
+                                         {
+                                             "title":  "Chart of the Day | Global food inflation takes a break in November",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/opinion/chart-of-the-day-global-food-inflation-takes-a-break-in-november-14097551.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Now to your money, and the rate hike is already reaching borrowers. At least nine banks have raised their lending rates. If your home loan is linked to the repo rate, expect a higher instalment or a longer tenure. Mint worked out that on a 50 lakh rupee loan with 18 years left, the full hike would add about 3.24 lakh rupees in interest. Bank of Baroda, PNB and SBI still advertise starting rates of 7.40, 7.45 and 7.50 percent.\n\nIf you hold sovereign gold bonds from the 2021-22 Series III, today is the premature redemption date. Mint says gains are up to 163 percent, on top of the 2.5 percent yearly interest. Gold itself steadied ahead of the Fed. The Finance Minister noted gold has fallen about 35 percent since January, and said gold-loan borrowers should get time to reclaim pledged gold.\n\nTwo tax rulings for your files. The Mumbai bench of the Income Tax Appellate Tribunal struck down an 11.28 lakh rupee addition on a student whose bitcoin profit was under 49,000 rupees, holding the reassessment invalid. And the Delhi bench set aside a 34 lakh rupee Section 54F disallowance, ruling the assessing officer went beyond a limited scrutiny without approval.\n\nA few new rules. HDFC Bank and ICICI Bank will stop SMS alerts for transactions of 500 rupees or less from January, though email alerts continue. The Employees\u0027 State Insurance Corporation has extended its amnesty scheme to the thirty-first of December. And Edelweiss has reopened six international funds for lump sums of up to 25,000 rupees a day, while SIP curbs continue in 35 funds.\n\nSo, what to watch today. The Mehta Hitech IPO opens, and gold bond redemptions are due. Tomorrow brings the Adani debenture issue and Nvidia\u0027s delayed filing. Later this week, the Fed decides, Modi meets Carney, and Oyo\u0027s IPO opens on Friday. For the Nifty, 25,800 is the floor analysts are watching. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "These 9 banks made loans costlier after RBI\u0027s repo rate hike",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-lending-rates-rise-after-rbi-repo-rate-hike-check-revised-rates-of-bank-of-baroda-icici-bank-and-others-11796656729996.html"
+                                         },
+                                         {
+                                             "title":  "₹50 lakh home loan: How RBI\u0027s 50 bps rate hike could increase your EMI and add ₹3.24 lakh to interest costs",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/50-lakh-home-loan-how-rbis-50-bps-rate-hike-could-increase-your-emi-and-add-3-24-lakh-to-interest-costs-11796644899674.html"
+                                         },
+                                         {
+                                             "title":  "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/home-loans-get-costlier-after-rbi-repo-rate-hike-which-banks-offer-the-lowest-interest-rates-11796649127576.html"
+                                         },
+                                         {
+                                             "title":  "Sovereign Gold Bonds: RBI sets 8 December for premature redemption of SGB 2021-22 Series III",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sovereign-gold-bonds-rbi-sets-8-december-for-premature-redemption-of-sgb-2021-22-series-iii-163-gains-for-investors-11796689902679.html"
+                                         },
+                                         {
+                                             "title":  "Falling gold prices no concern for economy; borrowers should get time to reclaim pledged gold: Sitharaman",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/commodities/gold/falling-gold-prices-no-concern-for-economy-borrowers-should-get-time-to-reclaim-pledged-gold-sitharaman-14096779.html"
+                                         },
+                                         {
+                                             "title":  "Gold Steadies as Focus Turns to Federal Reserve\u0027s Rate-Hike Path",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path-11796688442235.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin tax case: Student faces ₹11.28 lakh income tax addition on ₹48,594 profit; what ITAT ruled in his favour",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bitcoin-tax-case-student-faces-11-28-lakh-income-tax-addition-on-48-594-profit-what-itat-ruled-in-his-favour-11796664718968.html"
+                                         },
+                                         {
+                                             "title":  "Income tax scrutiny: Can an officer disallow deductions beyond the notice? ITAT sets aside ₹34 lakh tax demand",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/income-tax-scrutiny-can-an-officer-disallow-deductions-beyond-the-notice-itat-sets-aside-34-lakh-tax-demand-11796662164238.html"
+                                         },
+                                         {
+                                             "title":  "HDFC Bank, ICICI to stop SMS alerts for payments up to ₹500 from January 2027",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/hdfc-bank-icici-to-stop-sms-alerts-for-payments-up-to-rs-500-from-january-2027-what-customers-need-to-know-11796666015139.html"
+                                         },
+                                         {
+                                             "title":  "ESIC extends Amnesty Scheme deadline to December 31",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/esic-extends-amnesty-scheme-deadline-to-december-31-how-employers-can-get-relief-in-pending-cases-11796643683063.html"
+                                         },
+                                         {
+                                             "title":  "International Mutual Funds: Edelweiss, HSBC reopen select schemes; SIP curbs continue in 35 funds",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/international-mutual-funds-edelweiss-hsbc-reopen-select-schemes-sip-curbs-continue-in-35-funds-11796660981314.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
