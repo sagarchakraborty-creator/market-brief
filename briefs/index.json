@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-09",
+                       "edition":  "Morning",
+                       "headline":  "Fed decision day as InCred and Veritas IPOs open; Modi\u0027s trade trip nears"
+                   },
+                   {
                        "date":  "2026-12-08",
                        "edition":  "Morning",
                        "headline":  "Rate-hike debate rages as inflation seen at 6.3 percent; Oyo IPO on Friday"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-21",
                        "edition":  "Morning",
                        "headline":  "India shrugs off Wall Street\u0027s AI rout as Bank Nifty hits a record"
-                   },
-                   {
-                       "date":  "2026-11-20",
-                       "edition":  "Morning",
-                       "headline":  "Nifty at nine-month high meets a global AI sell-off; gap-down open signalled"
                    }
                ]
 }
