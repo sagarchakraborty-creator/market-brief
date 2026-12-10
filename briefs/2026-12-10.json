@@ -1,0 +1,294 @@
+{
+    "date":  "2026-12-10",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-10T09:58:00+05:30",
+    "headline":  "Fed hikes again, EU trade pact cleared, SAIL stake sale in focus",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Thursday, the tenth of December, and this is your Market Brief.\n\nThree things matter this morning. First, the US Federal Reserve raised interest rates overnight by a quarter of a percentage point, its second hike this year, and signalled more to come in 2027. Second, India\u0027s free trade agreement with the European Union has cleared a key hurdle in Brussels, and the Prime Minister is due to sign it on the sixteenth. And third, the government is selling part of its stake in Steel Authority of India, while a large block deal in Mphasis puts IT stocks in the spotlight.\n\nLet\u0027s take them one by one.",
+                         "stories":  [
+                                         {
+                                             "title":  "US Fed hikes interest rates by 25 bps to 4-4.25% despite Trump\u0027s calls for cuts; signals more hikes in 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-fed-hikes-interest-rates-by-25-bps-to-4-4-25-despite-trump-s-calls-for-cuts-signals-more-hikes-in-2027-14100215.html"
+                                         },
+                                         {
+                                             "title":  "India-EU \u0027mother of all deals\u0027 clears key hurdle; 90% of tariffs set for cuts",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed. On Wednesday, the Sensex and Nifty ended slightly higher but stayed stuck in a range, with the Nifty settling near 25,900. More shares fell than rose. On flows, the picture was mixed. Moneycontrol\u0027s figures showed foreign institutional investors as net buyers in the cash market and domestic institutions as net sellers, while the Economic Times described domestic buying cushioning foreign outflows.\n\nThis morning, GIFT Nifty pointed to a weak start, trading about 150 points lower. But the indices shrugged off their opening losses. In early trade, the Sensex was up around 240 points at 84,754, and the Nifty up 27 points at 25,990. The IT index was the drag, down more than one percent, while realty, consumer durables, power, telecom and autos gained between half a percent and one percent.\n\nNow the levels analysts are watching. Moneycontrol\u0027s trading plan puts immediate Nifty support at 25,800, with 25,600 to 25,500 as the crucial zone below that. On the upside, a decisive move above 26,150 could open the way to the record high zone of 26,350 to 26,400. For Bank Nifty, the level to hold is around 63,700. One reminder from Livemint: the last time the Fed hiked, in September, the Nifty fell six percent. This time, though, analysts quoted by Livemint say the hike was largely priced in.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sensex Today | Stock Market LIVE Updates: Sensex up 270 pts, Nifty nears 26,000; IT stocks tumble, realty shines",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-10-12-2026-alpha-liveblog-14100240.html"
+                                         },
+                                         {
+                                             "title":  "Live: Fed Hikes Rates by 25 bps | Brent falls below $90| Nifty to open lower | Opening Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-fed-hikes-rates-by-25-bps-brent-falls-below-90-nifty-to-open-lower-opening-bell-14100314.html"
+                                         },
+                                         {
+                                             "title":  "Market Trading Guide: Eternal, Aether Industries among 4 stocks to buy on Thursday for healthy returns",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-eternal-aether-among-4-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136598585.cms"
+                                         },
+                                         {
+                                             "title":  "Trading Plan: Can Nifty 50 hold 25,800 support, Bank Nifty sustain above 63,700 amid consolidation after Fed outcome?",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trading-plan-can-nifty-50-hold-25-800-support-bank-nifty-sustain-above-63-700-amid-consolidation-after-fed-outcome-14100257.html"
+                                         },
+                                         {
+                                             "title":  "GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below $90",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gift-nifty-signals-weak-start-for-sensex-nifty-after-us-fed-rate-hike-asian-markets-rally-brent-below-90-14100282.html"
+                                         },
+                                         {
+                                             "title":  "Nifty 50 fell 6% the last time US Fed hiked rates by 25 bps; will Dalal Street see a repeat in December?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nifty-50-fell-6-the-last-time-us-fed-hiked-rates-by-25-bps-will-dalal-street-see-a-repeat-in-december-11796838278467.html"
+                                         },
+                                         {
+                                             "title":  "US Fed meeting: What FOMC rate outcome means for Sensex, Nifty, gold, silver rates in India? Check targets, stop-loss",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-fed-meeting-what-fomc-rate-outcome-means-for-sensex-nifty-gold-silver-rates-in-india-check-targets-stoploss-11796837085359.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to IPOs and deals. The big one today is Steel Authority of India. CNBC-TV18 reported that the government plans to sell a stake worth up to 4,279 crore rupees, about 462 million dollars, through an offer for sale, with a floor price of 148 rupees a share.\n\nIn IT, an 11.8 percent stake in Mphasis changed hands in a block deal worth 5,545 crore rupees, amid reports that Blackstone was the seller. The stock fell nearly three percent. In Paytm, early backers SAIF and Elevation Capital together cashed out around 2,000 crore rupees in another round of stake trimming.\n\nOn the debt side, Adani Enterprises\u0027 latest retail bond issue was oversubscribed on its very first day, a sign that savers are looking beyond bank deposits for higher returns.\n\nOn the IPO front, Oyo\u0027s long road to listing has a new number. The issue planned at 8,430 crore rupees back in 2021 is now down to 3,350 crore. And Social Worth\u0027s IPO is drawing scrutiny, with Moneycontrol Research weighing its strong growth against high credit costs.\n\nTwo more items. HFCL, up 163 percent this year, will split into two companies, with a new firm called HFCL Connectivity Systems to list separately. The share swap ratio is out, and the record date will follow. And from the thirtieth of December, the National Stock Exchange will start futures and options trading in seven more stocks, including Cupid, Groww and Lenskart.",
+                         "stories":  [
+                                         {
+                                             "title":  "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
+                                         },
+                                         {
+                                             "title":  "Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/mphasis-shares-fall-3-as-11-8-stake-changes-hands-in-rs-5-545-crore-block-deal-14100370.html"
+                                         },
+                                         {
+                                             "title":  "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/saif-elevation-cash-out-rs-2000-cr-from-paytm-in-another-round-of-stake-trimming/articleshow/136598153.cms"
+                                         },
+                                         {
+                                             "title":  "Investors pile into Adani\u0027s latest retail bond sale on first day",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms"
+                                         },
+                                         {
+                                             "title":  "Oyo\u0027s five-year IPO journey: From Rs 8,430 crore issue in 2021 to Rs 3,350 crore",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/oyos-five-year-ipo-journey-from-rs-8430-crore-issue-in-2021-to-rs-3350-crore/slideshow/136588388.cms"
+                                         },
+                                         {
+                                             "title":  "Social Worth IPO: Worth a penny or a fortune?",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/moneycontrol-research/social-worth-ipo-worth-a-penny-or-a-fortune-14100345.html"
+                                         },
+                                         {
+                                             "title":  "HFCL demerger: Multibagger return of 163% in 2026! Company to split into two firms; check share swap ratio",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/hfcl-demerger-multibagger-return-of-163-in-2026-company-to-split-into-two-firms-check-share-swap-ratio-11796874187427.html"
+                                         },
+                                         {
+                                             "title":  "NSE to introduce F\u0026O contracts in Cupid, Groww, Lenskart and 4 other stocks",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nse-to-introduce-f-o-contracts-in-cupid-groww-lenskart-and-4-other-stocks-14100153.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy and policy. November\u0027s inflation numbers are due soon, and economists expect them to be uncomfortable. A Reuters poll sees retail inflation rising to 6.3 percent in November, from 6.09 percent in October, driven by milk, eggs and other food. All fifteen economists in a Moneycontrol poll expect it to stay above the Reserve Bank\u0027s upper limit of six percent. Wholesale inflation is expected to ease slightly, to around twelve percent, but one report says it is likely to stay in double digits this financial year.\n\nOn growth, Moody\u0027s projects the economy to grow seven percent this year and next. But it flagged rising household debt, and a likely deterioration in banks\u0027 asset quality over the next twelve to eighteen months. The rating agency ICRA sees farm growth at an eleven-year low of 1.2 percent this year, with rural demand under pressure.\n\nOn trade, the big news is Europe. The Council of the European Union has authorised the signing of the free trade agreement with India, which will cut more than 90 percent of tariffs. Prime Minister Modi is set to sign it in Brussels on the sixteenth, during his European tour. Two-way trade already stands at about 180 billion euros a year. Separately, Finance Minister Nirmala Sitharaman meets the UK Chancellor today, and the row over tariffs on bulk Scotch whisky is likely to come up.\n\nThe Cabinet cleared schemes and projects worth 44,324 crore rupees. That includes Sagarmala 2.0, with 8,872 crore rupees over ten years for ports and coastal shipping. There\u0027s 30,000 crore rupees over five years for the Northeast, a 5,451 crore rupee rail project between Jharkhand and West Bengal with a new bridge over the Ganga, and a plan to draw private money into 500 heritage sites. The Cabinet also raised the support price for copra.\n\nThe rupee opened slightly weaker this morning, at 92.56 to the dollar.\n\nTwo items for tax and policy watchers. Moneycontrol reports that next year\u0027s Budget may clarify the general anti-avoidance rules, to reduce disputes with foreign investors. And Uday Kotak said the Reserve Bank\u0027s debt market measures, announced on the fourth of December, could attract global capital. In market regulation, Sebi gave merchant bankers until June 2027 to set up separate business units, and the Securities Appellate Tribunal ordered Sebi to share more documents with Jane Street.",
+                         "stories":  [
+                                         {
+                                             "title":  "India\u0027s inflation likely rose in November on elevated food prices: Reuters poll",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/indicators/indias-inflation-likely-rose-in-november-on-elevated-food-prices-reuters-poll/articleshow/136582358.cms"
+                                         },
+                                         {
+                                             "title":  "Retail inflation likely to rise to 6.3% in November, remain above RBI\u0027s tolerance limit: Moneycontrol poll",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/retail-inflation-likely-to-rise-to-6-3-in-november-remain-above-rbi-s-tolerance-limit-moneycontrol-poll-14099985.html"
+                                         },
+                                         {
+                                             "title":  "Wholesale inflation likely to remain in double digits in FY27 despite Nov moderation: Report",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/indicators/wholesale-inflation-likely-to-remain-in-double-digits-in-fy27-despite-nov-moderation-report/articleshow/136580635.cms"
+                                         },
+                                         {
+                                             "title":  "Moody\u0027s projects India\u0027s GDP growth at 7% in FY27 and FY28, flags rising household debt",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/moody-s-projects-india-s-gdp-growth-at-7-in-fy27-and-fy28-flags-rising-household-debt-14099728.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s farm sector growth seen at 11-year low of 1.2% in FY27; rural demand under pressure, says ICRA",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-farm-sector-growth-seen-at-11-year-low-of-1-2-in-fy27-rural-demand-under-pressure-says-icra-14099689.html"
+                                         },
+                                         {
+                                             "title":  "India-EU \u0027mother of all deals\u0027 clears key hurdle; 90% of tariffs set for cuts",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/mother-of-all-deals-cleared-for-takeoff-eu-council-authorises-landmark-india-eu-fta-ahead-of-pm-modis-visit/articleshow/136609394.cms"
+                                         },
+                                         {
+                                             "title":  "Scotch whisky tariff row likely to figure in Sitharaman-UK Chancellor meeting on December 10; India moves to ease import curbs",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/scotch-whisky-tariff-row-likely-to-figure-in-sitharaman-uk-chancellor-meeting-on-december-10-india-moves-to-ease-import-curbs-14099949.html"
+                                         },
+                                         {
+                                             "title":  "Cabinet clears Rs 44,324 crore in schemes and projects, eyes Rs 10,000 crore private investment in heritage tourism",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/cabinet-clears-rs-44-324-crore-in-schemes-and-projects-eyes-rs-10-000-crore-private-investment-in-heritage-tourism-14100013.html"
+                                         },
+                                         {
+                                             "title":  "Cabinet approves Sagarmala 2.0 scheme with Rs 8,872 crore outlay over 10 years",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/cabinet-approves-sagarmala-2-0-scheme-with-rs-8-872-crore-outlay-over-10-years-14099923.html"
+                                         },
+                                         {
+                                             "title":  "Cabinet raises copra MSP to Rs 12,428 for milling, Rs 12,917 for ball variety",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/cabinet-raises-copra-msp-to-rs-12-428-for-milling-rs-12-917-for-ball-variety-14099957.html"
+                                         },
+                                         {
+                                             "title":  "Currency Check | Rupee opens marginally lower at 92.56 per dollar; Asian peers trade mixed",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/currency-check-rupee-opens-marginally-lower-at-92-56-per-dollar-asian-peers-trade-mixed-14100106.html"
+                                         },
+                                         {
+                                             "title":  "Budget 2027: Govt may clarify anti-avoidance rules to ease tax uncertainty for foreign investors",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/budget-2027-govt-may-clarify-anti-avoidance-rules-to-ease-tax-uncertainty-for-foreign-investors-14099821.html"
+                                         },
+                                         {
+                                             "title":  "RBI\u0027s debt market liberalisation could attract global capital, signals shift in India\u0027s financial sector: Uday Kotak",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/rbi-s-debt-market-liberalisation-could-attract-global-capital-signals-shift-in-india-s-financial-sector-uday-kotak-14100142.html"
+                                         },
+                                         {
+                                             "title":  "Sebi extends deadline to Jun 2027 for merchant bankers to implement SBU framework",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-deadline-to-jun-2027-for-merchant-bankers-to-implement-sbu-framework/articleshow/136598063.cms"
+                                         },
+                                         {
+                                             "title":  "SAT orders Sebi to share additional documents with Jane Street",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, the Fed is the story. The US central bank raised rates unanimously by 25 basis points, to a range of 4 to 4.25 percent, despite President Trump\u0027s demands for cuts. Its projections point to at least two more hikes in 2027. Chair Kevin Warsh said bringing inflation under control remains the top priority. He defended the Fed\u0027s independence, and signalled that the dot plot, the chart of members\u0027 rate forecasts, may be replaced next year.\n\nWall Street fell after the decision but recovered as bond yields eased, though Nasdaq futures slipped almost one percent this morning. Asian markets staged a relief rally. The dollar edged back towards a 21-month high.\n\nOn commodities, Brent crude slipped below 90 dollars a barrel after a larger than expected build in US crude stocks. Gold has been choppy. It bounced back above 3,800 dollars an ounce overseas, while on the Indian commodity exchange it slipped about 400 rupees per ten grams this morning, and silver fell about 1,200 rupees a kilo.\n\nTwo other things to note. Nvidia filed its delayed quarterly report, revealing US investigations into export controls, customer dealings and internal controls, and warning of possibly material penalties over chip deliveries to China. The stock is down 39 percent since October, which helps explain the pressure on IT stocks. And in China, the worst credit stress in years has investors worried about contagion, as doubts grow over whether local governments will rescue ailing state-backed firms. Bitcoin, meanwhile, climbed back above 50,000 dollars.",
+                         "stories":  [
+                                         {
+                                             "title":  "US Fed\u0027s Warsh asserts independence amid Trump\u0027s rate cut demands, signals replacement of dot plot in 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-fed-s-warsh-asserts-independence-amid-trump-s-rate-cut-demands-signals-replacement-of-dot-plot-in-2027-14100219.html"
+                                         },
+                                         {
+                                             "title":  "US stocks erase Fed-fueled losses as bond yields fall",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-decline-after-fed-rate-decision-kevin-warsh-s-comment-14100220.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks climb, US Treasuries hold gains as Fed\u0027s Warsh eases fears of aggressive rate hikes",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-climb-us-treasuries-hold-gains-as-fed-s-warsh-eases-fears-of-aggressive-rate-hikes-14100245.html"
+                                         },
+                                         {
+                                             "title":  "Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html"
+                                         },
+                                         {
+                                             "title":  "Oil falls on larger-than-expected build in US crude stockpiles",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/oil-falls-on-larger-than-expected-build-in-us-crude-stockpiles-11796842053832.html"
+                                         },
+                                         {
+                                             "title":  "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms"
+                                         },
+                                         {
+                                             "title":  "Nvidia stock after delayed 10-Q filing: Shares down 39% since October; will shares bounce back or slide further?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nvidia-stock-after-delayed-10-q-filing-shares-down-39-since-october-will-shares-bounce-back-or-slide-further-11796871240246.html"
+                                         },
+                                         {
+                                             "title":  "China\u0027s Biggest Credit Selloff in Years Sparks Contagion Fears",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/chinas-biggest-credit-selloff-in-years-sparks-contagion-fears-11796858529408.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin price reclaims $50,000 ahead of the US Fed meeting outcome; here\u0027s why",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/cryptocurrency/bitcoin-price-reclaims-50-000-ahead-of-the-us-fed-meeting-outcome-heres-why-11796842112140.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Now to your money. If you have a floating rate loan, the Reserve Bank has proposed tighter disclosure rules. From the first of April 2027, banks may have to spell out the benchmark, the spread and how often the rate resets, and publish current and quarterly rates across their loan products.\n\nFixed deposit rates are moving up after the Reserve Bank\u0027s repo rate hike. ICICI Bank, Bank of Maharashtra, CSB Bank and UCO Bank have all revised rates this month. CSB is offering senior citizens up to 7.75 percent on select tenures, and Bank of Maharashtra up to 7.6 percent.\n\nA change to your phone alerts. Under new Reserve Bank guidelines, HDFC Bank, ICICI Bank and Canara Bank will phase out some text alerts for electronic payments of 500 rupees or less from January 2027. So it\u0027s worth checking your banking app, email and statements more often.\n\nOn tax, the Central Board of Direct Taxes has allowed income tax data of Public Provident Fund and Sukanya Samriddhi account holders to be shared with the Department of Economic Affairs.\n\nFor gold bond holders, today is the premature redemption date for the 2019-20 Series Seven sovereign gold bond. According to Livemint, investors stand to gain up to 244 percent, on top of the 2.5 percent annual interest. Separately, the gold to silver ratio has climbed to around 82, after a sharp fall in silver.\n\nTwo consumer rulings worth knowing. A Raipur consumer commission ordered the post office to pay a woman 6.04 lakh rupees over unauthorised withdrawals from her account. And in Kota, a bank was ordered to pay a retiree 36,500 rupees, after a five-day delay in a foreign remittance cost the retiree 6,500 rupees.\n\nAnd a word of caution from a World Economic Forum study: Indian investors rank fifth in the world for overconfidence, despite low financial literacy.\n\nThat\u0027s your brief for today. Watch how the market digests the Fed hike and whether the Nifty holds 25,800, the response to the Steel Authority offer for sale, and the Sitharaman meeting with the UK Chancellor. Over the coming days, look out for November\u0027s inflation number and the Prime Minister\u0027s European tour, with the EU trade pact due to be signed on the sixteenth. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI proposes tighter loan rate disclosure rules: What banks may have to tell borrowers from April 2027",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/rbi-proposes-tighter-loan-rate-disclosure-rules-what-banks-may-have-to-tell-borrowers-from-april-2027-11796829859448.html"
+                                         },
+                                         {
+                                             "title":  "FD interest up to 7.75%: Banks revise rates after RBI repo rate hike; check latest slabs for senior citizens",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/fd-interest-up-to-7-75-banks-revise-rates-after-rbi-repo-rate-hike-check-latest-slabs-for-senior-citizens-11796823200906.html"
+                                         },
+                                         {
+                                             "title":  "HDFC, ICICI, Canara Bank to cut SMS alerts on small payments from January 2027: How to keep up with all transactions",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/hdfc-icici-canara-bank-to-cut-sms-alerts-on-small-payments-from-january-2027-how-to-keep-up-with-all-transactions-11796813778345.html"
+                                         },
+                                         {
+                                             "title":  "CBDT to share income-tax data of PPF, Sukanya Samriddhi holders with DEA: Will interest rates or tax benefits change?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/cbdt-to-share-income-tax-data-of-ppf-sukanya-samriddhi-holders-with-dea-will-interest-rates-or-tax-benefits-change-11796817947381.html"
+                                         },
+                                         {
+                                             "title":  "SGB 2019-20 Series VII gold bond: RBI fixes 10 December premature redemption date; investors to earn up to 244% returns",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sgb-2019-20-series-vii-gold-bond-rbi-fixes-10-december-premature-redemption-date-investors-to-earn-up-to-244-returns-11796869081856.html"
+                                         },
+                                         {
+                                             "title":  "Gold-silver ratio hits 82: Why silver looks undervalued now and how equities stack up against the yellow metal",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/goldsilver-ratio-hits-82-why-silver-looks-undervalued-now-and-how-equities-stack-up-against-the-yellow-metal-11796828504573.html"
+                                         },
+                                         {
+                                             "title":  "Raipur consumer commission orders post office to pay woman ₹6.04 lakh over unauthorized account withdrawals; here\u0027s why",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/raipur-consumer-commission-orders-post-office-to-pay-woman-6-04-lakh-over-unauthorised-account-withdrawals-heres-why-11796838738682.html"
+                                         },
+                                         {
+                                             "title":  "Bank\u0027s 5-day forex delay costs Kota retiree ₹6,500—consumer panel orders lender to pay ₹36,500",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/banks-5-day-forex-delay-costs-kota-retiree-6-500-consumer-panel-orders-lender-to-pay-36500-11796834340055.html"
+                                         },
+                                         {
+                                             "title":  "India ranks fifth in overconfidence among investors despite low financial literacy: WEF study",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/india-ranks-fifth-in-overconfidence-among-investors-despite-low-financial-literacy-wef-study-14100132.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
