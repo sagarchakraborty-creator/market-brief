@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-09T08:58:00+05:30",
+    "updatedAt":  "2026-12-11T09:25:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. US negotiators then held three days of talks in New Delhi. On the sixth of December, Piyush Goyal said a good first tranche will be finalised soon, and on the eighth he said India wants a lower tariff than its rivals. Prime Minister Modi starts an eight-day, four-nation visit on the tenth, and deals with the US, Canada and the European Union are expected between the eleventh and the sixteenth.",
-    "watch":  "Watch the Prime Minister\u0027s trip, which starts on the tenth of December, and the G20 meeting on the fourteenth and fifteenth, where a US trade adviser expects some form of announcement, possibly a short statement declaring talks concluded. The price on the table is 17 percent with a deal, up to 25 percent without. Also watch for the final tariff India gets compared with its rivals, and for the separate trade deal with Canada.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. US negotiators then held three days of talks in New Delhi, and Piyush Goyal has since said a good first tranche will be finalised soon. On the tenth of December, Prime Minister Modi began his eight-day, four-nation tour, the two countries launched an energy security partnership, and the Chief Economic Adviser said a deal could come in the near term.",
+    "watch":  "Watch the Prime Minister\u0027s stops in Canada on the eleventh and twelfth, the US leg and the G20 meeting on the fourteenth and fifteenth, where a US trade adviser expects some form of announcement, and the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without. Also watch the final tariff India gets compared with its rivals.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -573,6 +573,33 @@
                                              "title":  "India\u0027s trade deals with US, EU and Canada: What each pact is expected to deliver",
                                              "source":  "Moneycontrol",
                                              "link":  "https://www.moneycontrol.com/news/trade/india-us/india-s-trade-deals-with-us-eu-and-canada-what-each-pact-is-expected-to-deliver-14098694.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-10",
+                         "title":  "Modi tour begins; energy pact launched",
+                         "text":  "On Thursday, the tenth of December, Prime Minister Modi set off on his eight-day tour of the Czech Republic, Canada, the US and Belgium, with the G20 Summit on the agenda. The same day, India and the US launched an Energy Security Partnership covering oil and gas, power, new fuels and critical minerals. Chief Economic Adviser V Anantha Nageswaran said he is optimistic that the trade deal could happen in the near term. The European Union also cleared the signing of its own trade deal with India in Brussels on the sixteenth.",
+                         "sources":  [
+                                         {
+                                             "title":  "CEA Nageswaran optimistic about India-US trade deal, says agreement could happen in near term",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/cea-nageswaran-optimistic-about-india-us-trade-deal-says-agreement-could-happen-in-near-term-14101218.html"
+                                         },
+                                         {
+                                             "title":  "Critical minerals in focus as India, US launch energy security alliance",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html"
+                                         },
+                                         {
+                                             "title":  "PM Modi begins 4-nation tour; landmark EU FTA signing headlines agenda",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/pm-modi-begins-4-nation-tour-landmark-eu-fta-signing-headlines-agenda-14100500.html"
+                                         },
+                                         {
+                                             "title":  "EU Council clears India-EU FTA signing ahead of Modi\u0027s visit to Brussels",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-eu-free-trade-agreement-council-approval-december-16-signing-modi-brussels-visit-126121000583_1.html"
                                          }
                                      ]
                      }
