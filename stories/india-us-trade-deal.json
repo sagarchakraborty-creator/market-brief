@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-11T09:25:00+05:30",
+    "updatedAt":  "2026-12-13T14:30:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. US negotiators then held three days of talks in New Delhi, and Piyush Goyal has since said a good first tranche will be finalised soon. On the tenth of December, Prime Minister Modi began his eight-day, four-nation tour, the two countries launched an energy security partnership, and the Chief Economic Adviser said a deal could come in the near term.",
-    "watch":  "Watch the Prime Minister\u0027s stops in Canada on the eleventh and twelfth, the US leg and the G20 meeting on the fourteenth and fifteenth, where a US trade adviser expects some form of announcement, and the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without. Also watch the final tariff India gets compared with its rivals.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. After a three-day round of talks in New Delhi, Piyush Goyal said a good first tranche will be finalised soon. Prime Minister Modi began a four-nation tour on the tenth of December, and on the twelfth, as India and Canada concluded their own trade pact, a senior US official said substantial completion of the India deal could be announced at the G20 in Miami.",
+    "watch":  "Watch the G20 meeting in Miami on the fourteenth and fifteenth, where a senior US official sees a good chance of announcing substantial completion of the deal, and whether Modi and Trump hold a bilateral meeting. Then the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -600,6 +600,28 @@
                                              "title":  "EU Council clears India-EU FTA signing ahead of Modi\u0027s visit to Brussels",
                                              "source":  "Business Standard",
                                              "link":  "https://www.business-standard.com/economy/news/india-eu-free-trade-agreement-council-approval-december-16-signing-modi-brussels-visit-126121000583_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-12",
+                         "title":  "US eyes substantial completion at G20 in Miami",
+                         "text":  "On Saturday, the twelfth of December, a senior US official said there is a good chance India and the US could announce substantial completion of the trade deal on the sidelines of the G20 meeting in Miami next week. The official said Washington feels pretty positive, but talks would continue over the next couple of days. The US ambassador, Sergio Gor, said the deal is as close as it has ever been. The same day, India and Canada concluded talks on their own trade pact in Ottawa.",
+                         "sources":  [
+                                         {
+                                             "title":  "India-US trade deal may see \u0027substantial completion\u0027 at G20: US official",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-trade-deal-may-see-substantial-completion-at-g20-us-official-126121200993_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal \u0027as close as it\u0027s ever been\u0027, says US Ambassador Sergio Gor",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/substantial-conclusion-of-india-us-trade-deal-possible-on-sidelines-of-g20-summit-say-us-officials-14102446.html"
+                                         },
+                                         {
+                                             "title":  "PM Modi eyes key trade deals in global trip as US talks drag on",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms"
                                          }
                                      ]
                      }
