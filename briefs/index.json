@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-13",
+                       "edition":  "Evening",
+                       "headline":  "India and Canada seal trade pact talks; US deal eyed at G20 in Miami"
+                   },
+                   {
                        "date":  "2026-12-11",
                        "edition":  "Morning",
                        "headline":  "AI rout and a hawkish Fed point to a weak Friday open"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-25",
                        "edition":  "Morning",
                        "headline":  "Markets eye a rebound as rate-hike talk builds before the RBI meet"
-                   },
-                   {
-                       "date":  "2026-11-23",
-                       "edition":  "Morning",
-                       "headline":  "India shrugs off Wall Street\u0027s AI rout; Tata Steel\u0027s big APL Apollo deal"
                    }
                ]
 }
