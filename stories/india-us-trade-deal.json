@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-13T14:30:00+05:30",
+    "updatedAt":  "2026-12-14T08:55:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. After a three-day round of talks in New Delhi, Piyush Goyal said a good first tranche will be finalised soon. Prime Minister Modi began a four-nation tour on the tenth of December, and on the twelfth, as India and Canada concluded their own trade pact, a senior US official said substantial completion of the India deal could be announced at the G20 in Miami.",
-    "watch":  "Watch the G20 meeting in Miami on the fourteenth and fifteenth, where a senior US official sees a good chance of announcing substantial completion of the deal, and whether Modi and Trump hold a bilateral meeting. Then the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. Prime Minister Modi began a four-nation tour on the tenth of December. On the twelfth, a senior US official said substantial completion could be announced at the G20 in Miami. On the thirteenth, Modi landed in Miami with Commerce Minister Piyush Goyal at his side, and President Trump signalled progress.",
+    "watch":  "Watch the G20 meeting in Miami on the fourteenth and fifteenth, where a senior US official sees a good chance of announcing substantial completion of the first phase, and whether Modi and Trump hold a bilateral meeting. Then the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -622,6 +622,23 @@
                                              "title":  "PM Modi eyes key trade deals in global trip as US talks drag on",
                                              "source":  "Economic Times",
                                              "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-13",
+                         "title":  "Goyal joins Modi as he lands in Miami",
+                         "text":  "On Sunday, the thirteenth of December, Commerce Minister Piyush Goyal travelled with Prime Minister Modi to the US, as the two sides worked to finalise the first phase of the trade pact. Modi arrived in Miami for the G20 Leaders\u0027 Summit, with President Trump signalling progress on the deal. A possible announcement at the summit is now in focus.",
+                         "sources":  [
+                                         {
+                                             "title":  "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html"
+                                         },
+                                         {
+                                             "title":  "Live: Gift Nifty Indicates positive opening | Brent Oil close to $85 | Opening Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-gift-nifty-indicates-positive-opening-brent-oil-close-to-85-opening-bell-14102896.html"
                                          }
                                      ]
                      }
