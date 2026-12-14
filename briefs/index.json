@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-14",
+                       "edition":  "Morning",
+                       "headline":  "Inflation day, a Canada pact sealed, and a trade push in Miami"
+                   },
+                   {
                        "date":  "2026-12-13",
                        "edition":  "Evening",
                        "headline":  "India and Canada seal trade pact talks; US deal eyed at G20 in Miami"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-26",
                        "edition":  "Morning",
                        "headline":  "US proposes up to 25 percent tariff on India as markets extend rally"
-                   },
-                   {
-                       "date":  "2026-11-25",
-                       "edition":  "Morning",
-                       "headline":  "Markets eye a rebound as rate-hike talk builds before the RBI meet"
                    }
                ]
 }

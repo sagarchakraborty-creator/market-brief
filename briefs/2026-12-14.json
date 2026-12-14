@@ -1,0 +1,320 @@
+{
+    "date":  "2026-12-14",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-14T09:00:00+05:30",
+    "headline":  "Inflation day, a Canada pact sealed, and a trade push in Miami",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning, and welcome to your Market Brief for Monday, the fourteenth of December. Pour the tea, and let\u0027s begin.\n\nThree things matter most today. First, November\u0027s consumer inflation number lands later today. A CNBC-TV18 poll expects it at 6.3 percent, up from 6.09 percent in October, and that will shape how the market reads the Reserve Bank\u0027s next move.\n\nSecond, India and Canada have concluded negotiations on their trade pact. Canada will drop tariffs on more than 97 percent of Indian goods, and India has secured an investment commitment that officials call significantly larger than the 100 billion dollars pledged by the European Free Trade Association.\n\nThird, Prime Minister Modi has landed in Miami for the G20 Leaders\u0027 Summit, with Commerce Minister Piyush Goyal beside him. American officials say the first phase of the India-US trade deal could be announced there. And in the background, Brent crude has slipped to its lowest level since August.",
+                         "stories":  [
+                                         {
+                                             "title":  "Live: Gift Nifty Indicates positive opening | Brent Oil close to $85 | Opening Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-gift-nifty-indicates-positive-opening-brent-oil-close-to-85-opening-bell-14102896.html"
+                                         },
+                                         {
+                                             "title":  "India secures Canada FDI commitment significantly above EFTA\u0027s $100 billion",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html"
+                                         },
+                                         {
+                                             "title":  "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to the markets. The Nifty ended last week at 25,921.80, a weekly gain of about 0.9 percent, helped by falling crude prices and short covering. Friday brought a recovery after a shaky stretch.\n\nThe money flows were mixed. On Friday the eleventh, foreign institutional investors snapped a two-day buying streak and sold a net 444 crore rupees. Domestic institutional investors bought for a second straight session, to the tune of 3,944 crore rupees. The bigger picture is kinder. Foreign investors have put around 17.3 billion dollars into Indian shares since the first of November, as some global money turns away from crowded artificial intelligence trades. The Nifty is now within about 1.5 percent of wiping out its losses for 2026.\n\nThe levels to watch are tight. Analysts across the board point to 26,000 as the hurdle. Above it, 26,150 comes next, and then the 26,300 to 26,400 zone. On the downside, 25,700 is the first support, and the 25,450 to 25,550 band is seen as crucial. Sudeep Shah of SBI Securities says the Nifty seems to be waiting for a fresh trigger before it clears 26,000. Hitesh Rathi of Angel One says a sustained move above that mark would be the first sign of buyers taking control.\n\nThis morning, GIFT Nifty points to a firm start. Asia is up, with Japan\u0027s Nikkei and Korea\u0027s Kospi each gaining at least 2 percent.\n\nA few stocks in the spotlight. Maruti Suzuki has flagged a possible disruption to production at its Haryana plants after a fire at a supplier\u0027s premises. Black Box has won a 500 million dollar order for a data centre project in the US. Patanjali Foods\u0027 board meets on Wednesday, the sixteenth, to consider a share buyback. And NIIT Learning Systems has announced its first buyback since its demerger, worth 181 crore rupees at 220 rupees a share.",
+                         "stories":  [
+                                         {
+                                             "title":  "Moneycontrol Pro Market Outlook | A new high in sight? Nifty faces a crucial week ahead",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/moneycontrol-pro-market-outlook-a-new-high-in-sight-nifty-faces-a-crucial-week-ahead-14102793.html"
+                                         },
+                                         {
+                                             "title":  "First Tick: Top global cues to watch in today\u0027s trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/first-tick-top-global-cues-to-watch-in-today-s-trade-55-14101838.html"
+                                         },
+                                         {
+                                             "title":  "Indian stocks stage $814 billion comeback as global investors turn away from AI, Nifty eyes historic winning streak",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/indian-stocks-stage-814-billion-comeback-as-global-investors-turn-away-from-ai-nifty-eyes-historic-winning-streak-14102494.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 14: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-14-top-15-things-to-know-before-the-opening-bell-14102784.html"
+                                         },
+                                         {
+                                             "title":  "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms"
+                                         },
+                                         {
+                                             "title":  "Chartist Talk: Nifty could hit a fresh record high next week if it clears this hurdle, says SBI Securities",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/chartist-talk-nifty-could-hit-a-fresh-record-high-next-week-if-it-clears-this-hurdle-says-sbi-securities-14102477.html"
+                                         },
+                                         {
+                                             "title":  "Nifty remains range bound, as tug-of-war for control persists: Angel One",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/stock-market-outlook-nifty-remains-range-bound-as-tug-of-war-for-control-persists-angel-one-126121400091_1.html"
+                                         },
+                                         {
+                                             "title":  "Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti \u0026 Black Box",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/stocks-to-watch-december-14-sun-pharma-bhel-ntpc-green-energy-maruti-black-box-126121400094_1.html"
+                                         },
+                                         {
+                                             "title":  "Black Box shares in focus after bagging $500 million order for US data centre project",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/black-box-shares-in-focus-after-bagging-500-million-order-for-us-data-centre-project-14102919.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods share buyback: Board to consider buyback proposal on December 16 — What should investors know",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/patanjali-foods-share-buyback-board-to-consider-buyback-proposal-on-december-16-what-should-investors-know-11797215941899.html"
+                                         },
+                                         {
+                                             "title":  "Buyback after demerger: Company announces first-ever share repurchase of ₹181 crore at ₹220 apiece",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/buyback-after-demerger-company-announces-first-ever-share-repurchase-of-rs-181-crore-at-rs-220-apiece-11797216088548.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "The primary market shows no sign of slowing. Around a dozen issues, worth over 9,000 crore rupees, open this week, and 16 companies are due to list. December has already seen about two dozen launches, against just seven in all of November.\n\nThe headliner is Carlsberg India. Its 3,673 crore rupee issue opens on Thursday, the seventeenth, at a price band of 404 to 425 rupees a share. It is purely an offer for sale. The promoter, South Asian Breweries, is selling 8.64 crore shares, or 15 percent of the company.\n\nAlso in the queue is Svatantra Microfin, led by Ananya Birla, who says she will keep a 51 percent stake after listing. Ujin Pharma opens the same day as Carlsberg, with a fresh issue of 1.18 crore shares plus a sale by its promoters. The NDR InvIT Trust, APPL Containers, Silverton Industries, Anjali Labtech and Hotel Polo Towers round out the list.\n\nOne to keep an eye on: Oyo\u0027s parent, PRISM, is heading for a 3,350 crore rupee IPO. Founder Ritesh Agarwal says the company generated around 2,500 crore rupees of operating cash flow last year, but paid nearly 1,400 crore rupees in finance costs. Most of the IPO money will go to repaying debt, and he says the focus will be organic growth rather than buyouts.\n\nAnd further out, the Maharashtra power distributor MSEDCL is planning a 10,000 crore rupee IPO. A Power Ministry report says at least 19 state-owned power utilities across 12 states are exploring listings.\n\nIn deals, South Korea\u0027s HD KSOE plans a 4 billion dollar shipyard in Tamil Nadu, according to Shipping Minister Sarbananda Sonowal.",
+                         "stories":  [
+                                         {
+                                             "title":  "IPO Rush Continues: 12 public issues worth over Rs 9,000 crore to hit Dalal Street next week, 16 companies set to list",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/ipo-rush-continues-12-public-issues-worth-over-rs-9-000-crore-to-hit-dalal-street-next-week-16-companies-set-to-list-14102741.html"
+                                         },
+                                         {
+                                             "title":  "Eight IPOs, including Carlsberg, Svatantra Microfin, to open next week",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/eight-ipos-including-carlsberg-svatantra-microfin-to-open-next-week-126121300415_1.html"
+                                         },
+                                         {
+                                             "title":  "Carlsberg India sets price band at Rs 404-425 per share; Rs 3,673-crore IPO to open on Dec 17",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/carlsberg-india-sets-price-band-at-rs-404-425-per-share-rs-3-673-crore-ipo-to-open-on-dec-17-14102884.html"
+                                         },
+                                         {
+                                             "title":  "Ananya Birla\u0027s Svatantra IPO: A new chapter, with Birla roots intact",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/ananya-birla-svatantra-microfinance-ipo-11797134796220.html"
+                                         },
+                                         {
+                                             "title":  "Ujin Pharma taps capital markets for fundraising; IPO to open on December 17 with fresh issue, OFS",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/ujin-pharma-taps-capital-markets-for-fundraising-ipo-to-open-on-december-17-with-fresh-issue-ofs-14102593.html"
+                                         },
+                                         {
+                                             "title":  "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal-126121300223_1.html"
+                                         },
+                                         {
+                                             "title":  "MSEDCL\u0027s IPO could pave way for more state power utility listings: Experts",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/msedcl-s-ipo-could-pave-way-for-more-state-power-utility-listings-experts-126121300233_1.html"
+                                         },
+                                         {
+                                             "title":  "South Korea\u0027s HD KSOE plans $4 billion shipyard in Tamil Nadu as global investors eye India: Sonowal",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/south-korea-s-hd-ksoe-plans-4-billion-shipyard-in-tamil-nadu-as-global-investors-eye-india-sonowal-14101817.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, starting with interest rates. After the Reserve Bank\u0027s larger-than-expected rate hike this month, traders in the swaps market are betting it may be the last of this cycle. The gap between one-year and five-year swaps has already turned negative, though policymakers have left the door open to more increases.\n\nOn the rupee, India\u0027s foreign exchange reserves dipped by 802 million dollars to 698.59 billion dollars. Mint notes the rupee went from one of Asia\u0027s worst performers to its best in November, but says oil prices and the central bank\u0027s need to rebuild reserves will test it in 2027.\n\nThe big trade story is Canada. After talks between Prime Minister Modi and Prime Minister Mark Carney in Ottawa, the two sides signed 21 agreements, including customs cooperation pacts, and agreed to hold annual summits. The trade pact itself is due to be signed and rolled out in 2027. Canada will remove duties on about 97.77 percent of tariff lines for Indian goods, while key farm products stay outside the deal. India, for its part, has offered to scrap duties on some Canadian auto parts, including engines. Potash supplies and wider access for UPI are also on the table.\n\nOn the other side, the Global Trade Research Initiative cautions that gains may be limited. Canada\u0027s average import tariff is already just 3.7 percent. Apparel, where Canadian duties average 16.5 percent, stands to benefit most.\n\nWith the United Kingdom, a government official says the bulk Scotch whisky dispute will be resolved very soon. Finance Minister Nirmala Sitharaman has assured that detained consignments and importers\u0027 bank guarantees will be returned.\n\nA few more. The commerce ministry has sought one lakh crore rupees over five years for the RoDTEP export scheme. The shipping ministry has monetised assets worth 30,850 crore rupees so far this financial year, about 55 percent of its target. The government is worried about the slow pace of duty-free raw sugar imports. And the retailers\u0027 body FRAI warns that 15 to 20 lakh kirana stores could be displaced by quick commerce, with footfall already down 20 to 30 percent.",
+                         "stories":  [
+                                         {
+                                             "title":  "India Rate Swaps Signal Traders See End to RBI\u0027s Hiking Cycle",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle-11797213313944.html"
+                                         },
+                                         {
+                                             "title":  "Traders see RBI nearing end of rate hikes despite inflation concerns",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s forex reserves drops by $802 million to $698.59 billion",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/currency/forex-kitty-drops-by-usd-802-mn-to-usd-698-59-bn-14101995.html"
+                                         },
+                                         {
+                                             "title":  "RBI\u0027s forex reserve needs, oil prices loom over rupee in 2027 after remarkable turnaround",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/rbi-forex-reserve-needs-oil-prices-rupee-2027-remarkable-turnaround-11796894776017.html"
+                                         },
+                                         {
+                                             "title":  "India-Canada CEPA: Tech to trade, 21 pacts to anchor strategic reset sealed",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-canada-agree-on-annual-summits-sign-pacts-for-cepa-implementation-126121300752_1.html"
+                                         },
+                                         {
+                                             "title":  "India-Canada CEPA to open ₹4.65 trillion market for Indian MSMEs: CTI",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-canada-cepa-to-open-4-65-trillion-market-for-indian-msmes-cti-126121300206_1.html"
+                                         },
+                                         {
+                                             "title":  "India offers to scrap tariffs on some Canadian auto parts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/india/india-offers-to-scrap-tariffs-on-some-canadian-auto-parts-14101185.html"
+                                         },
+                                         {
+                                             "title":  "India-Canada CEPA: Potash supplies, UPI access and pension funds in focus",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/trade/india-canada-cepa-potash-supplies-upi-access-and-pension-funds-in-focus-14102506.html"
+                                         },
+                                         {
+                                             "title":  "India-Canada CEPA may offer limited export gains; textiles to benefit: GTRI",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-canada-cepa-may-offer-limited-export-gains-textiles-to-benefit-gtri-126121300456_1.html"
+                                         },
+                                         {
+                                             "title":  "India-UK bulk scotch import dispute to be \u0027resolved very soon\u0027: Govt official",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/india/india-uk-bulk-scotch-import-dispute-to-be-resolved-very-soon-govt-official-14100730.html"
+                                         },
+                                         {
+                                             "title":  "Commerce ministry seeks Rs 1 lakh crore for RoDTEP over 5 years as India expands FTA network",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/trade/commerce-ministry-seeks-rs-1-lakh-crore-for-rodtep-over-5-years-as-india-expands-fta-network-14101566.html"
+                                         },
+                                         {
+                                             "title":  "Ports and Shipping Ministry achieves Rs 30,850-crore asset monetisation in FY27 so far; on course to meet annual target",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/ports-and-shipping-ministry-achieves-rs-30-850-crore-asset-monetisation-in-fy27-so-far-on-course-to-meet-annual-target-14101949.html"
+                                         },
+                                         {
+                                             "title":  "Government to act on delayed sugar imports",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/government-to-act-on-delayed-sugar-imports/articleshow/136709455.cms"
+                                         },
+                                         {
+                                             "title":  "FRAI warns of 15-20 lakh kirana store displacement, seeks govt intervention against quick commerce",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/companies/frai-warns-of-15-20-lakh-kirana-store-displacement-seeks-govt-intervention-against-quick-commerce-14102068.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, oil is the story. Brent crude fell 6 percent on Friday to settle at 84.77 dollars a barrel, its lowest since August, as the US and Israel signalled a possible easing of the conflict with Iran. This morning it has bounced about 0.8 percent to around 85.40 dollars, on fears of more Houthi attacks.\n\nIn the US, the Senate has passed a funding bill to avert a government shutdown, and ten-year Treasury yields have eased below 4.90 percent. Wall Street ended mixed, with chip and artificial intelligence names like Broadcom, Micron and Meta recovering after Thursday\u0027s steep sell-off. This week brings earnings from Oracle and Micron, US producer prices and retail sales, and testimony on chip export controls from Commerce Secretary Howard Lutnick on Thursday. The Bank of England, the European Central Bank and the Bank of Japan all decide on rates too.\n\nGold is steady at around 3,726 dollars an ounce, but it is heading for its worst year since 2013, down around 14 percent. Bitcoin has fallen 45 percent this year. And wheat is hovering near ten-month lows on ample supply.",
+                         "stories":  [
+                                         {
+                                             "title":  "Oil prices slump 6% to lowest since August on easing Iran war concerns",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices rebound from four-month lows on fear of more Houthi attack",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-rebound-from-four-month-lows-on-fear-of-more-houthi-attack-126121400081_1.html"
+                                         },
+                                         {
+                                             "title":  "Asian markets bounce after Wall Street rebound eases AI-led sell-off fears",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html"
+                                         },
+                                         {
+                                             "title":  "Hawkish Fed clouds commodity recovery as BoJ decision and Iran risks loom next week",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/opinion/hawkish-fed-clouds-commodity-recovery-as-boj-decision-and-iran-risks-loom-next-week-14102489.html"
+                                         },
+                                         {
+                                             "title":  "Commodity Corner: Oil edges higher, gold steady ahead of US inflation data",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/commodity-corner-oil-edges-higher-gold-steady-ahead-of-us-inflation-data-14102144.html"
+                                         },
+                                         {
+                                             "title":  "Gold faces its worst annual performance since 2013 as Bitcoin crashes 45%: What does this mean for your investments?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-faces-its-worst-annual-performance-since-2013-as-bitcoin-crashes-45-what-does-this-mean-for-your-investments-11797162093982.html"
+                                         },
+                                         {
+                                             "title":  "Wheat hovers around 10-month lows as ample supply fuels fund selling",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/wheat-hovers-around-10-month-lows-as-ample-supply-fuels-fund-selling-11797212205127.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. On Sunday, Commerce Minister Piyush Goyal flew with Prime Minister Modi to the US as the two sides work to finalise the first phase of the pact. Modi has arrived in Miami for the G20 summit, and President Trump has signalled progress, so an announcement there is now firmly in view.",
+                         "stories":  [
+                                         {
+                                             "title":  "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal \u0027as close as it\u0027s ever been\u0027, says US Ambassador Sergio Gor",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/substantial-conclusion-of-india-us-trade-deal-possible-on-sidelines-of-g20-summit-say-us-officials-14102446.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money. One date for your calendar: the third advance tax instalment is due tomorrow, the fifteenth of December. Belated income tax returns and annual GST filings are due by the thirty-first.\n\nA useful ruling from the Delhi bench of the Income Tax Appellate Tribunal. It deleted a penalty of 4.17 lakh rupees under section 270A, after accepting that a technical e-filing error caused 6.75 lakh rupees of interest income to be left out of a return. And on insolvency, the appellate tribunal NCLAT has held that liberty granted by the Supreme Court to go back to it cannot stretch the statutory limit for an IBC appeal. That limit is 30 days, plus at most 15 more.\n\nNow to gold loans. Falling gold prices are squeezing India\u0027s 23.3 lakh crore rupee gold loan market. Lenders have begun auctioning pledged jewellery as some borrowers struggle to repay. If you or your family have a gold loan, the advice in Mint is to contact the lender early, check the dues and auction dates, and ask about part payment or a revised plan.\n\nOn borrowing more broadly, the Reserve Bank has proposed a 50 lakh rupee threshold in its wilful defaulter rules, and missing EMIs because of a job loss or medical emergency would not by itself make someone a wilful defaulter. With home loan rates rising, Mint also points out that stretching your tenure instead of raising your EMI could cost up to 15 lakh rupees more over the life of a loan.\n\nTwo quick ones. Shriram Finance is raising fixed deposit rates by 0.15 to 0.25 percent from tomorrow. And HDFC Bank customers received duplicate November transaction alerts. If you blocked a card because of them, check whether the block is temporary or permanent.\n\nThat\u0027s your brief. What to watch today: the November inflation number this evening, whether the Nifty can finally close above 26,000, and any word from Miami on the India-US deal. Later in the week, the European Union signing in Brussels and Patanjali Foods\u0027 buyback meeting on Wednesday, and the Carlsberg India IPO on Thursday. Have a good Monday.",
+                         "stories":  [
+                                         {
+                                             "title":  "Don\u0027t wait for 31 March 2027: December 2026 checklist for belated ITR, advance tax, loan checks and FD renewals",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/dont-wait-for-31-march-2027-december-2026-checklist-for-belated-itr-advance-tax-loan-checks-and-fd-renewals-11797157995063.html"
+                                         },
+                                         {
+                                             "title":  "ITAT Delhi deletes ₹4.17 lakh Section 270A penalty after taxpayer cites e-filing error behind omitted interest income",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/itat-delhi-deletes-4-17-lakh-section-270a-penalty-after-taxpayer-cites-e-filing-error-behind-omitted-interest-income-11797138584214.html"
+                                         },
+                                         {
+                                             "title":  "Liberty granted by Supreme Court to reapproach NCLAT cannot extend IBC appeal limitation period",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/liberty-granted-by-supreme-court-to-reapproach-nclat-cannot-extend-ibc-appeal-limitation-period/articleshow/136695568.cms"
+                                         },
+                                         {
+                                             "title":  "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers\u0027 family jewellery at risk",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html"
+                                         },
+                                         {
+                                             "title":  "Gold loan repayment trouble? How borrowers can save jewellery from auction: Part-payment, settlement among 7 ways",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/gold-loan-repayment-trouble-how-borrowers-can-save-jewellery-from-auction-part-payment-settlement-among-7-ways-11797168251553.html"
+                                         },
+                                         {
+                                             "title":  "Missed EMIs after a job loss? Why RBI\u0027s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/missed-emis-after-a-job-loss-why-rbi-s-proposed-50-lakh-wilful-defaulter-rule-could-change-everything-for-borrowers-11797169461503.html"
+                                         },
+                                         {
+                                             "title":  "Home loan rate hike: Extending tenure instead of increasing EMI could cost borrowers ₹15 lakh extra",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/home-loan-rate-hike-extending-tenure-instead-of-increasing-emi-could-cost-borrowers-rs-15-lakh-extra-11797173757068.html"
+                                         },
+                                         {
+                                             "title":  "Shriram Finance hikes FD rates by 0.25%: Compare fixed deposit interest rates for senior citizens, women across tenures",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/shriram-finance-hikes-fd-rates-by-0-25-compare-fixed-deposit-interest-rates-for-senior-citizens-women-across-tenures-11797152482529.html"
+                                         },
+                                         {
+                                             "title":  "HDFC Bank customers receive duplicate November transaction alerts: What happened and what should you do?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/hdfc-bank-customers-receive-duplicate-november-transaction-alerts-what-happened-and-what-should-you-do-11797173706277.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
