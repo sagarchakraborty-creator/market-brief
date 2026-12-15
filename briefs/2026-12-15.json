@@ -1,0 +1,395 @@
+{
+    "date":  "2026-12-15",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-15T09:05:00+05:30",
+    "headline":  "India and US seal interim trade deal; inflation at a 25-month high",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Tuesday, the fifteenth of December, and this is your Market Brief.\n\nThree things matter most today. First, India and the United States have announced the substantial conclusion of an interim trade deal, overnight on the sidelines of the G20 summit in Miami. Eligible Indian goods are set to face a 17 percent American tariff, and the two countries are aiming for 500 billion dollars of trade by 2030.\n\nSecond, retail inflation rose to 6.17 percent in November. That\u0027s a twenty-five-month high, and the second straight month above the Reserve Bank\u0027s upper limit of 6 percent.\n\nAnd third, India\u0027s trade deficit hit a record of nearly 50 billion dollars in November, as imports jumped 45 percent.",
+                         "stories":  [
+                                         {
+                                             "title":  "India, US sign interim trade pact statement, target $500 bn trade by 2030",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-sign-interim-trade-pact-statement-target-500-bn-trade-by-2030-126121500101_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US interim trade deal targets $500 billion, gives India 17% US tariff",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-interim-trade-deal-targets-500-billion-gives-india-17-us-tariff/videoshow/136743985.cms"
+                                         },
+                                         {
+                                             "title":  "Retail inflation stays above RBI\u0027s 6% ceiling for 2nd month at 6.17% in Nov",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html"
+                                         },
+                                         {
+                                             "title":  "Record $91.7 bn import bill lifts November trade gap to a $50 bn peak",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-s-trade-deficit-balloons-to-record-49-6-billion-as-imports-surge-126121401381_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed. On Monday, the Sensex ended marginally lower, and the Nifty again stayed below the 26,000 mark. Thirteen stocks in the BSE 500 touched fresh fifty-two-week lows, among them India Cements, Inox Wind, Kaynes Technology and PI Industries.\n\nUnder the surface there was plenty of action. Public sector banks slid, with the Nifty PSU Bank index down over 2 percent and Punjab National Bank down 4 percent. SBI Securities linked the selling to a Supreme Court ruling on pension revision, which could raise banks\u0027 liabilities. Two-wheeler makers skidded too. Hero MotoCorp and TVS Motor fell as much as 7 percent, after reports that the road transport ministry has proposed making anti-lock brakes compulsory on two-wheelers from April 2028. The same ministry wants every new two-wheeler sold with two helmets, and that sent helmet maker Studds up 16 percent.\n\nOn the other side, capital market stocks such as Angel One and BSE rose up to 7 percent on buzz that the long-term capital gains tax could be removed. Patanjali Foods jumped 8 percent on a share buyback plan, with its board meeting tomorrow. Black Box rose 8 percent on a 5,000 crore rupee data centre order, and Endurance Technologies climbed 11 percent, close to a record high. GMR Airports slipped 4 percent on heavy volumes, after GQG Partners sold shares worth about 1,095 crore rupees.\n\nThis morning, GIFT Nifty points to a gap-up start, trading around 26,058, about 124 points above the previous Nifty futures close. Exporters, especially textile and marine stocks, are expected to be in focus, along with UltraTech Cement, which has announced a 13,779 crore rupee plan to add 30 million tonnes a year of capacity.\n\nAs for levels, analysts quoted by Moneycontrol say the Nifty needs a decisive close above 26,000 to aim for its November high near 26,150, and then the 26,350 to 26,400 zone. Support sits at 25,800, then 25,500. For Bank Nifty, 64,800 is the hurdle to watch.",
+                         "stories":  [
+                                         {
+                                             "title":  "PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/pi-industries-among-13-stocks-that-hit-52-week-low-and-slipped-up-to-22-in-a-month/slideshow/136728836.cms"
+                                         },
+                                         {
+                                             "title":  "Nifty PSU Bank index slides over 2%, PNB down 4%: What\u0027s behind the fall?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html"
+                                         },
+                                         {
+                                             "title":  "Hero MotoCorp, TVS Motor skid up to 7%; why are two-wheeler stocks down?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/hero-motocorp-tvs-motor-skid-up-to-7-why-are-two-wheeler-stocks-down-126121400573_1.html"
+                                         },
+                                         {
+                                             "title":  "Studds shares surge 16% as govt proposes two helmets with every two-wheeler",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/studds-shares-surge-16-as-govt-proposes-two-helmets-with-every-two-wheeler-126121400600_1.html"
+                                         },
+                                         {
+                                             "title":  "Angel One, BSE: Capital market stks rise up to 7% on LTCG tax removal buzz",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/angel-one-bse-capital-market-stks-rise-up-to-6-on-ltcg-tax-removal-buzz-126121400565_1.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods soars 8% on share buyback plan; board to meet on Dec 16",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/patanjali-foods-soars-8-on-share-buyback-plan-board-to-meet-on-dec-16-126121400475_1.html"
+                                         },
+                                         {
+                                             "title":  "Multibagger stock Black Box surges 8% on ₹5,000-crore data centre order",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/multibagger-stock-black-box-share-price-surges-8-on-5-000-crore-data-centre-order-126121400275_1.html"
+                                         },
+                                         {
+                                             "title":  "Endurance soars 11%, nears record high; what\u0027s driving auto parts stock?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/endurance-soars-11-nears-record-high-what-s-driving-auto-parts-stock-126121400252_1.html"
+                                         },
+                                         {
+                                             "title":  "GMR Airports slips 4% on huge volume; down 6% in 3 days",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/gmr-airports-slips-4-on-huge-volume-down-6-in-3-days-126121400721_1.html"
+                                         },
+                                         {
+                                             "title":  "Stock market outlook today, 15 Dec: Sensex, Nifty prediction",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-15-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-11797295300686.html"
+                                         },
+                                         {
+                                             "title":  "Stocks to watch: Textile stocks, Vodafone Idea, Petronet LNG, UltraTech",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/stocks-to-watch-december-15-textile-stocks-vodafone-idea-petronet-lng-ultratech-126121500131_1.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 15: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-15-top-15-things-to-know-before-the-opening-bell-14103763.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Nifty 50 needs sustained move above 26,000 to regain momentum; 64,800 key hurdle for Bank Nifty",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-nifty-50-needs-sustained-move-above-26-000-to-regain-momentum-64-800-key-hurdle-for-bank-nifty-14103439.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to IPOs and deals. It\u0027s a busy week, with twelve issues lined up. Among the biggest, Ananya Birla\u0027s microlender Svatantra Microfin has set a price band of 104 to 110 rupees for its 2,115 crore rupee issue. The minimum bid is 136 shares, or 14,960 rupees at the top end. Carlsberg India is preparing a 3,673 crore rupee IPO, betting on younger beer drinkers and premium brands.\n\nTwo more open on Friday, the eighteenth. Anjali Labtech will raise 1,100 crore rupees at 512 to 539 rupees a share, with 925 crore of fresh shares and up to 175 crore sold by promoters. And NDR InvIT Trust opens a 750 crore rupee issue as it converts from a private to a public infrastructure trust, with listing planned for the thirty-first. Further out, Sagar Defence could launch a 3,400 crore rupee IPO as early as next week.\n\nOn issues already in the market, OYO\u0027s IPO was over 80 percent subscribed by day two, with the retail portion fully booked. Fibe closed with about 2.8 times subscription, though its retail portion stayed undersubscribed. Lalbaba Engineering\u0027s 967 crore rupee issue was subscribed nearly 63 times. Its allotment is due today, and both Fibe and Lalbaba are set to list on Thursday, the seventeenth. SEBI has also cleared IPO papers for Tablespace Technologies and TC Terrytex.\n\nThe bigger picture is a record year. Indian IPOs have raised an all-time high of 1.93 lakh crore rupees in 2026 so far, the third record year in a row, with fresh capital up 47 percent.\n\nIn block deals, Nexus Ventures trimmed its stake in Delhivery by 0.71 percent, Mayank Poddar sold Poonawalla Fincorp shares worth about 252 crore rupees, and the promoters of Tips Music sold a 7.63 percent stake.",
+                         "stories":  [
+                                         {
+                                             "title":  "12 IPOs to track this week. Check price bands, issue sizes before subscription",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms"
+                                         },
+                                         {
+                                             "title":  "Svatantra Microfin IPO: Ananya Birla\u0027s microlender sets ₹104– ₹110 price band for ₹2,115 crore issue",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html"
+                                         },
+                                         {
+                                             "title":  "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html"
+                                         },
+                                         {
+                                             "title":  "Anjali Labtech to open Rs 1,100-crore IPO on December 18, sets price band at Rs 512-539 per share",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/anjali-labtech-to-open-rs-1-100-crore-ipo-on-december-18-sets-price-band-at-rs-512-539-per-share-14103899.html"
+                                         },
+                                         {
+                                             "title":  "NDR InvIT Trust taps capital markets to convert from private to public InvIT, to open Rs 750-crore IPO on December 18",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/ndr-invit-trust-taps-capital-markets-to-convert-from-private-to-public-invit-to-open-rs-750-crore-ipo-on-december-18-14103563.html"
+                                         },
+                                         {
+                                             "title":  "Sagar Defence prepares to launch ₹3,400 crore IPO as early as next week",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/companies/news/sagar-defence-prepares-to-launch-3-400-crore-ipo-as-early-as-next-week-126121400357_1.html"
+                                         },
+                                         {
+                                             "title":  "OYO IPO Day 2 Live Updates: OYO IPO gets subscribed over 80% on day 2; retail quota fully booked",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-live-updates-oravel-stays-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136715386.cms"
+                                         },
+                                         {
+                                             "title":  "Fibe IPO draws 2.8x subscription on final day of bidding; retail portion remains undersubscribed",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/fibe-ipo-draws-nearly-3x-subscription-on-final-day-of-bidding-retail-portion-remains-undersubscribed-14103453.html"
+                                         },
+                                         {
+                                             "title":  "Lalbaba Engineering\u0027s ₹967-cr IPO has its allotment on 15 Dec",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/lalbaba-engineering-s-967-cr-ipo-has-its-allotment-on-dec-15-check-listing-date-fy26-revenue-profit-key-detai-11797270817455.html"
+                                         },
+                                         {
+                                             "title":  "SEBI clears IPO papers of Tablespace Technologies, TC Terrytex",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/sebi-clears-ipo-papers-of-tablespace-technologies-tc-terrytex-14103518.html"
+                                         },
+                                         {
+                                             "title":  "IPO fundraising hits a new peak in 2026; fresh capital jumps 47%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/ipo-fundraising-hits-a-new-peak-in-2026-fresh-capital-jumps-47-14103639.html"
+                                         },
+                                         {
+                                             "title":  "GQG Partners sells Rs 1,095 crore worth of GMR Airports shares; Nexus Ventures pares 0.71% stake in Delhivery",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gqg-partners-sells-rs-1-095-crore-worth-of-gmr-airports-shares-nexus-ventures-pares-0-71-stake-in-delhivery-14103742.html"
+                                         },
+                                         {
+                                             "title":  "Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63% stake",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/mayank-poddar-offloads-rs-252-5-crore-worth-of-poonawalla-fincorp-shares-tips-music-promoters-sell-7-63-stake-14103667.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy and policy. November\u0027s inflation was driven by food. Food inflation reached 9.04 percent, with onion prices up nearly 118 percent from a year ago and garlic up about 66 percent. Prices rose in ten of the twelve consumer price categories, though the headline figure did come in below poll estimates. Wholesale inflation, meanwhile, eased to 11.92 percent from 12.29 percent in October, as fuel, food and manufactured goods moderated. Remember, the Reserve Bank recently raised its repo rate by half a percentage point to 6 percent, its second hike.\n\nOn trade, November imports hit a record 91.7 billion dollars, driven by petroleum products, gold and silver. Exports grew 11.2 percent from a year ago to 42.1 billion dollars, leaving a deficit of 49.6 billion dollars, about double the 25 billion of a year earlier. Gem and jewellery exports fell 11 percent, which the export council put down to Diwali shutdowns and early shipments in October.\n\nBack to the American deal. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement, but it does not set out the tariffs. Those depend on an American investigation into excess industrial capacity, which an official said could take another two to three months. Goyal named textiles, apparel, leather, footwear, gems and jewellery, pharmaceuticals and machinery among the winners, while farm and dairy stay protected. About 1.8 billion dollars of farm exports are set to get preferential duty, and Business Standard reports that generic medicines keep duty-free access. A Business Standard analysis cautions, though, that textile exporters may still struggle on costs against Vietnam and Bangladesh.\n\nThat comes right after India and Canada closed their own comprehensive economic partnership agreement. Canada will remove duties on nearly 98 percent of its tariff lines, covering almost all of India\u0027s exports there, and the two countries are targeting 50 billion dollars of trade by 2030. Next up is the signing of the India-European Union trade deal in Brussels this week.\n\nAt SEBI, the regulator is expected to drop its extra disclosure rules for foreign portfolio investors at its board meeting on the twenty-second, a proposal that has drawn wide support. It is also working on a regulated platform for trading pre-IPO shares, which could replace the grey market in the gap between allotment and listing. Longer market hours are not a priority, sources say. The focus is on cash-market liquidity and a review of securities lending. SEBI will not challenge the appellate tribunal\u0027s order in the Jane Street case, and it will examine the resignation of SpiceJet\u0027s auditor. Separately, the NSE plans to launch bond index futures within seven to ten days.\n\nAnd one fiscal note. Uttar Pradesh\u0027s new 30,000 crore rupee welfare scheme for women could push the state\u0027s fiscal deficit to 3.7 percent, according to a Moneycontrol analysis.",
+                         "stories":  [
+                                         {
+                                             "title":  "Retail inflation rises to 6.17% in November as food inflation hits 9.04%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html"
+                                         },
+                                         {
+                                             "title":  "Wholesale inflation eases to 11.92% in Nov as food, fuel prices moderate",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s imports jump 45% to $91.7 bn in Nov, driven by higher oil imports",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s gem, jewellery exports fall 11% to $2.25 bn in Nov: GJEPC",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-s-gem-jewellery-exports-fall-11-to-2-25-bn-in-nov-gjepc-126121401045_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal explained: Terms, tariffs, timeline, and implementation",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-trade-deal-explained-terms-tariffs-timeline-and-implementation-126121500077_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Piyush Goyal sees export boost for textiles, pharma, smartphones; $1.8 billion farm exports to get preferential duty",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-deal-piyush-goyal-sees-export-boost-for-textiles-pharma-smartphones-1-8-billion-farm-exports-to-get-preferential-duty-14103878.html"
+                                         },
+                                         {
+                                             "title":  "India secures 17% US tariff, protects sensitive farm and dairy sectors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s textile exporters face cost test despite US tariff advantage",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/industry/news/india-textile-exporters-tariff-gains-vietnam-bangladesh-retain-cost-edge-126121500147_1.html"
+                                         },
+                                         {
+                                             "title":  "India-Canada trade deal: What gets cheaper, which sectors stand to benefit",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-canada-trade-deal-cepa-what-gets-cheaper-sectors-benefits-zero-duty-126121400459_1.html"
+                                         },
+                                         {
+                                             "title":  "PM Modi pitches India-Canada trade pact, backs $50 billion trade goal by 2030",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/pm-modi-pitches-india-canada-cepa-targets-50-billion-bilateral-trade-by-2030-at-toronto-diaspora-event-14102215.html"
+                                         },
+                                         {
+                                             "title":  "Sebi likely to drop additional disclosure rules for foreign investors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-likely-to-drop-additional-disclosure-rules-for-foreign-investors-126121400473_1.html"
+                                         },
+                                         {
+                                             "title":  "Sebi explores pre-IPO trading framework to safeguard public listings",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-explores-pre-ipo-trading-framework-to-safeguard-public-listings-126121400742_1.html"
+                                         },
+                                         {
+                                             "title":  "Longer equity market hours not a priority for Sebi, focus is on deepening cash market liquidity",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/longer-equity-market-hours-not-a-priority-for-sebi-focus-is-on-deepening-cash-market-liquidity-14103703.html"
+                                         },
+                                         {
+                                             "title":  "Sebi not to challenge SAT order on document disclosure in Jane Street case",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-not-to-challenge-sat-order-on-document-disclosure-in-jane-street-case-126121400551_1.html"
+                                         },
+                                         {
+                                             "title":  "SEBI to examine SpiceJet auditor resignation",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/economy-2/sebi-to-examine-spicejet-auditor-resignation-14103687.html"
+                                         },
+                                         {
+                                             "title":  "NSE to launch bond index futures in 7-10 days",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/nse-to-launch-bond-index-futures-in-7-10-days-14103409.html"
+                                         },
+                                         {
+                                             "title":  "UP\u0027s Rs 30,000-crore women\u0027s welfare scheme could push fiscal deficit to 3.7%, halve revenue surplus",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/up-s-rs-30-000-crore-women-s-welfare-scheme-could-push-fiscal-deficit-to-3-7-halve-revenue-surplus-14103387.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, Wall Street ended lower overnight, as worries over spending on artificial intelligence infrastructure and expectations of further US rate hikes weighed on tech and bank stocks. Oracle failed to ease those concerns, and Asian markets are trading lower this morning. Expectations that the Federal Reserve will keep raising rates have strengthened the dollar and pushed most emerging-market currencies down.\n\nOil is near a four-month low. Brent fell about 0.8 percent to around 84 dollars a barrel, as expectations of a global supply surplus outweighed Saudi production cuts and continued attacks around the Strait of Hormuz. Analysts quoted by Moneycontrol see Brent easing to 80 to 85 dollars next year, and possibly ending 2027 near 70 dollars.\n\nGold slipped against the strong dollar. On the MCX, gold fell for a third session, down about 2,000 rupees per ten grams. Base metals have had a tough six months too, with copper down 11 percent, aluminium 15 percent and nickel 14 percent. And Bitcoin weakened as well.",
+                         "stories":  [
+                                         {
+                                             "title":  "Nifty likely to see positive open despite weak global cues | US market slides | Opening Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/videos/business/earnings/nifty-likely-to-see-positive-open-despite-weak-global-cues-us-market-slides-opening-bell-14103939.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks drop as Oracle fails to ease AI woes",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-drop-as-oracle-fails-to-ease-ai-woes-14103893.html"
+                                         },
+                                         {
+                                             "title":  "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/emergingmarket-currencies-slip-as-fed-rate-path-boosts-dollar-11797285491645.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices fall as traders weigh supply surplus against geopolitical risks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-fall-as-traders-weigh-supply-surplus-against-geopolitical-risks-126121500112_1.html"
+                                         },
+                                         {
+                                             "title":  "Oil Trades Near Four-Month Low as Glut Outweighs Hormuz Risks",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks-11797293446467.html"
+                                         },
+                                         {
+                                             "title":  "Crude may slip to $70 by December 2027 as supply recovers: Analysts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/crude-may-slip-to-70-by-december-2027-as-supply-recovers-analysts-14103239.html"
+                                         },
+                                         {
+                                             "title":  "MCX gold prices in India fall for third day, down ₹2,000 per 10 grams",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/mcx-gold-prices-in-india-fall-for-third-day-down-rs-2-000-per-10-grams-is-rs-1-23-lakh-the-next-crucial-support-11797265282980.html"
+                                         },
+                                         {
+                                             "title":  "Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/gold-copper-nickel-why-commodity-prices-dipped-in-2026-and-outlook-2027-126121500111_1.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin Weakens as Macro Headwinds Compound Security Concerns",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/bitcoin-weakens-as-macro-headwinds-compound-security-concerns-11797301360015.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. After nearly two years of talks, tariff swings and a long pause, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase in Miami. Modi called the deal historic, and Trump said his trust in Modi never wavered, calling him a great negotiator. What\u0027s left is the fine print: the exact tariffs, and the legal steps both sides need before signing.",
+                         "stories":  [
+                                         {
+                                             "title":  "Trust in PM Modi never wavered despite prolonged trade talks: Trump",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/trust-in-pm-modi-never-wavered-despite-prolonged-trade-talks-trump-126121500091_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Farmers, fishermen to gain from preferential access to American market; PM Modi calls pact historic",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-deal-farmers-fishermen-to-gain-from-preferential-access-to-american-market-pm-modi-calls-pact-historic-14103870.html"
+                                         },
+                                         {
+                                             "title":  "Jaishankar calls US-India trade deal \u0027momentous,\u0027 highlights safeguards for sensitive sectors",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money. With the repo rate now at 6 percent, borrowing and saving are both getting dearer. Non-banking lenders have raised fixed deposit rates by 35 to 40 basis points, with Bajaj Finance and Shriram Finance offering up to 8.95 percent. On home loans, Livemint calculates that keeping your EMI unchanged and letting the tenure stretch could add up to 15.41 lakh rupees in interest, compared with paying a higher EMI. Car loan rates this month start at 8 percent, at IDBI Bank.\n\nIf you hold an ICICI Bank credit card, check your benefits. From today, complimentary insurance and free INOX movie offers end on select cards, including Rubyx, Sapphiro, Coral and Emeralde.\n\nOn tax, a point for your non-resident Indian clients. A non-resident whose only Indian income is dividends need not file a return here, provided the companies have deducted tax at 20 percent plus surcharge and cess. And a warning on PAN misuse. A senior citizen in Faridabad received an income tax notice over 300 crore rupees of banking activity after unknown people reportedly used his PAN to register a firm in his name, and his pension account was frozen.\n\nA few more rules to note. SEBI has proposed freezing debits on demat accounts left inactive for five years, and closing them after seven. EPFO has launched a portal for employers to answer non-compliance alerts online, explain delays and report payments. And legal experts say a video of someone\u0027s wishes is generally no substitute for a written, signed and witnessed will. The trade deal could also make some imports cheaper, from soybean oil, fruit and nuts to wine and computer chips, according to Livemint.\n\nThat\u0027s the brief. Today, watch how the market greets the trade deal, and whether the Nifty can finally close above 26,000. Lalbaba Engineering\u0027s allotment is due today. Tomorrow brings Patanjali Foods\u0027 buyback board meeting and the India-European Union trade deal signing in Brussels. Fibe and Lalbaba list on Thursday, and Anjali Labtech and NDR InvIT open on Friday. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/nbfcs-hike-fd-rates-after-rbi-repo-rate-increase-bajaj-finance-shriram-finance-offer-up-to-8-95-check-latest-offers-11797243825293.html"
+                                         },
+                                         {
+                                             "title":  "Home loan EMI or longer tenure? How RBI\u0027s rate hike could increase your borrowing cost",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/home-loan-emi-or-longer-tenure-how-rbi-s-rate-hike-could-increase-your-borrowing-cost-11797265224326.html"
+                                         },
+                                         {
+                                             "title":  "Car loan rates in December 2026 start at 8%: Check EMIs and processing fees of 18 lenders",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/car-loan-rates-in-december-2026-start-at-8-check-emis-and-processing-fees-of-18-lenders-11797270047181.html"
+                                         },
+                                         {
+                                             "title":  "ICICI Bank to end free insurance, INOX movie benefits on select credit cards from 15 December",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/icici-bank-to-end-free-insurance-inox-movie-benefits-on-select-credit-cards-from-15-december-check-affected-cards-11797267529972.html"
+                                         },
+                                         {
+                                             "title":  "When does an NRI qualify for exemption from return filing for dividend income?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/when-does-an-nri-qualify-for-exemption-from-return-filing-for-dividend-income-11797223270845.html"
+                                         },
+                                         {
+                                             "title":  "Faridabad senior citizen served IT notice over ₹300 cr banking activity after PAN misuse; pension account frozen",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/faridabad-senior-citizen-served-it-notice-over-rs-300-cr-banking-activity-after-pan-misuse-pension-account-frozen-11797266284318.html"
+                                         },
+                                         {
+                                             "title":  "SEBI proposes debit freeze on demat accounts inactive for five years, closure after seven years",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sebi-proposes-debit-freeze-on-demat-accounts-inactive-for-five-years-closure-after-seven-years-14103788.html"
+                                         },
+                                         {
+                                             "title":  "EPFO launches portal for employers to respond online to non-compliance alerts",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/epfo-launches-portal-employers-respond-online-non-compliance-alerts-unfiled-pf-returns-explain-delays-report-payments-11797157590306.html"
+                                         },
+                                         {
+                                             "title":  "Can a video recording of a person\u0027s wishes serve as a valid will? Legal experts explain the conditions",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/can-a-video-recording-of-a-person-s-wishes-serve-as-a-valid-will-legal-experts-explain-the-conditions-11797279561097.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: From food products and wine to energy, aircraft engines and GPUs, what could get cheaper for you?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/indiaus-trade-deal-from-food-products-and-wine-to-energy-aircraft-engines-and-gpus-what-could-get-cheaper-for-you-11797298303119.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
