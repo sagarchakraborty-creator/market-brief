@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-14T08:55:00+05:30",
+    "updatedAt":  "2026-12-15T08:55:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. Prime Minister Modi began a four-nation tour on the tenth of December. On the twelfth, a senior US official said substantial completion could be announced at the G20 in Miami. On the thirteenth, Modi landed in Miami with Commerce Minister Piyush Goyal at his side, and President Trump signalled progress.",
-    "watch":  "Watch the G20 meeting in Miami on the fourteenth and fifteenth, where a senior US official sees a good chance of announcing substantial completion of the first phase, and whether Modi and Trump hold a bilateral meeting. Then the European Union signing in Brussels on the sixteenth. The price on the table is 17 percent with a deal, up to 25 percent without.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. Then, on the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase, and Piyush Goyal and Jamieson Greer signed a joint statement. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, but the exact tariffs still await the American probe.",
+    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the domestic legal steps both sides need before signing. Also watch how exporters in textiles, gems and pharmaceuticals respond, and the India-European Union deal signing in Brussels on the sixteenth.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -639,6 +639,53 @@
                                              "title":  "Live: Gift Nifty Indicates positive opening | Brent Oil close to $85 | Opening Bell",
                                              "source":  "Moneycontrol",
                                              "link":  "https://www.moneycontrol.com/news/videos/business/earnings/live-gift-nifty-indicates-positive-opening-brent-oil-close-to-85-opening-bell-14102896.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-14",
+                         "title":  "Interim deal substantially concluded in Miami",
+                         "text":  "On Monday, the fourteenth of December, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase of the trade deal, on the sidelines of the G20 summit in Miami. Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement targeting 500 billion dollars of trade by 2030, with eligible Indian goods set to face a 17 percent tariff. The statement itself names no tariffs, which await the American excess-capacity probe, and an official said that could take two to three months. Earlier that day, Commerce Secretary Rajesh Agrawal had said the deal was very close but would not be signed yet. Modi called it historic, Trump said his trust in Modi never wavered, and Goyal named textiles, pharmaceuticals, leather, gems and machinery among the gainers, with farm and dairy protected.",
+                         "sources":  [
+                                         {
+                                             "title":  "India, US sign interim trade pact statement, target $500 bn trade by 2030",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-sign-interim-trade-pact-statement-target-500-bn-trade-by-2030-126121500101_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal explained: Terms, tariffs, timeline, and implementation",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-trade-deal-explained-terms-tariffs-timeline-and-implementation-126121500077_1.html"
+                                         },
+                                         {
+                                             "title":  "India secures 17% US tariff, protects sensitive farm and dairy sectors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html"
+                                         },
+                                         {
+                                             "title":  "Very close to India-US trade deal, but not signing now: Commerce Secretary",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/very-close-to-india-us-trade-deal-but-not-signing-now-commerce-secretary-126121400855_1.html"
+                                         },
+                                         {
+                                             "title":  "Trust in PM Modi never wavered despite prolonged trade talks: Trump",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/trust-in-pm-modi-never-wavered-despite-prolonged-trade-talks-trump-126121500091_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Farmers, fishermen to gain from preferential access to American market; PM Modi calls pact historic",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-deal-farmers-fishermen-to-gain-from-preferential-access-to-american-market-pm-modi-calls-pact-historic-14103870.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Piyush Goyal sees export boost for textiles, pharma, smartphones; $1.8 billion farm exports to get preferential duty",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-us-trade-deal-piyush-goyal-sees-export-boost-for-textiles-pharma-smartphones-1-8-billion-farm-exports-to-get-preferential-duty-14103878.html"
+                                         },
+                                         {
+                                             "title":  "Jaishankar calls US-India trade deal momentous, highlights safeguards for sensitive sectors",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms"
                                          }
                                      ]
                      }
