@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-15T08:55:00+05:30",
+    "updatedAt":  "2026-12-16T09:05:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the twenty-fifth of November, the US proposed a tariff of up to 25 percent on Indian goods, falling to 17 percent with a deal. Then, on the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase, and Piyush Goyal and Jamieson Greer signed a joint statement. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, but the exact tariffs still await the American probe.",
-    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the domestic legal steps both sides need before signing. Also watch how exporters in textiles, gems and pharmaceuticals respond, and the India-European Union deal signing in Brussels on the sixteenth.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, and exact tariffs await the American probe. A day later, Piyush Goyal said the 500 billion dollar buying plan is an intent, not a binding promise, as the rupee touched a nine-month high and export stocks rallied.",
+    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the legal steps both sides need before signing. Also watch whether Washington accepts India\u0027s reading of the 500 billion dollar buying plan, and how exporters in textiles, gems and seafood respond.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -686,6 +686,43 @@
                                              "title":  "Jaishankar calls US-India trade deal momentous, highlights safeguards for sensitive sectors",
                                              "source":  "Economic Times",
                                              "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/jaishankar-calls-us-india-trade-deal-momentous-highlights-safeguards-for-sensitive-sectors/articleshow/136743910.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-15",
+                         "title":  "Goyal says buying plan is intent, not a promise",
+                         "text":  "On Tuesday, the fifteenth of December, Commerce Minister Piyush Goyal said India\u0027s plan to buy 500 billion dollars of American goods over five years is an intent, not a legally binding commitment, and there would be no clawback if purchases fall short. Washington has called it a firm commitment. The rupee opened 19 paise stronger at 92 to the dollar, a nine-month high, and export stocks in gems, textiles, seafood and rice rallied by up to 15 percent. The Opposition sought clarity on farm and digital concessions, while the US Chamber of Commerce welcomed the pact and asked for a fuller agreement.",
+                         "sources":  [
+                                         {
+                                             "title":  "$500 bn US buying plan is intent, not binding commitment: Commerce minister",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/500-billion-us-buying-plan-is-an-intent-not-binding-commitment-goyal-126121500705_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal \u0027protects\u0027 farmers, sows seeds for bigger export gains",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms"
+                                         },
+                                         {
+                                             "title":  "Rupee opens 19 paise stronger against greenback after India-US trade deal",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/rupee-hits-9-month-high-opens-at-92-dollar-after-india-us-trade-deal-126121500205_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Govt, Oppn in war of words over sensitive sectors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/india-news/opposition-questions-india-us-trade-deal-seeks-clarity-on-farm-concessions-126121501405_1.html"
+                                         },
+                                         {
+                                             "title":  "US Chamber, industry bodies hail India trade deal, seek comprehensive pact",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-chamber-industry-bodies-hail-india-trade-deal-seek-comprehensive-pact/articleshow/136745703.cms"
                                          }
                                      ]
                      }
