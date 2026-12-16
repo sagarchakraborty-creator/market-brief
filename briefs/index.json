@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-16",
+                       "edition":  "Morning",
+                       "headline":  "India and the EU sign their trade deal today as a global selloff hits stocks"
+                   },
+                   {
                        "date":  "2026-12-15",
                        "edition":  "Morning",
                        "headline":  "India and US seal interim trade deal; inflation at a 25-month high"
@@ -64,11 +69,6 @@
                        "date":  "2026-11-28",
                        "edition":  "Morning",
                        "headline":  "Rally snaps as oil climbs; GDP and RBI rate call loom next week"
-                   },
-                   {
-                       "date":  "2026-11-27",
-                       "edition":  "Morning",
-                       "headline":  "Tariff threat sharpens deal push as Nifty eyes its best month in six years"
                    }
                ]
 }

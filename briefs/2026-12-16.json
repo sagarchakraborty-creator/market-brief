@@ -1,0 +1,320 @@
+{
+    "date":  "2026-12-16",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-16T09:10:00+05:30",
+    "headline":  "India and the EU sign their trade deal today as a global selloff hits stocks",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Wednesday, the sixteenth of December, and here\u0027s what matters today.\n\nFirst, a weak start is likely on Dalal Street. GIFT Nifty is pointing to a gap-down opening, down somewhere between 100 and 180 points. Wall Street fell sharply overnight, the Dow wiped out all its gains for 2026, and Asian markets are in the red. Investors are worried about another US rate hike and about the rising cost of artificial intelligence.\n\nSecond, a big day for trade. Prime Minister Modi lands in Brussels, where India and the European Union are set to sign their free trade agreement today.\n\nAnd third, it\u0027s a busy week for new issues. Svatantra Microfin\u0027s 2,115 crore rupee IPO opens today, and three more offers follow on Friday.",
+                         "stories":  [
+                                         {
+                                             "title":  "GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns mount",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gift-nifty-down-180-pts-signals-weak-start-for-sensex-nifty-asian-markets-plunge-as-ai-fed-concerns-mount-14104847.html"
+                                         },
+                                         {
+                                             "title":  "Stock Market LIVE: GIFT Nifty drops 100 pts; Asia markets decline on global selloff",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html"
+                                         },
+                                         {
+                                             "title":  "Live: Nifty likely to see gap down | Oil at $83 | Nvidia hits new low | Opening Bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/earnings/live-nifty-likely-to-see-gap-down-oil-at-83-nvidia-hits-new-low-opening-bell-14104861.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how things closed on Tuesday. It was a soft session. The Sensex slipped 143 points amid persistent selling, and the Nifty stayed stuck below 26,000.\n\nThe trade deal did lift the exporters, though. Gems and jewellery stocks rallied, with Vaibhav Global up 15 percent. Textile and seafood names such as Gokaldas Exports, Avanti Feeds and Apex Frozen Foods gained up to 15 percent. Rice and food stocks like KRBL, LT Foods and Tata Consumer rose up to 9 percent.\n\nAmong the large caps, Tech Mahindra, Eicher Motors and Apollo Hospitals all hit record highs. Laurus Labs crossed 1.5 lakh crore rupees in market value, after the stock tripled in nine months. Vodafone Idea jumped 5 percent, snapping a five-day losing run, as it looks to raise 35,000 crore rupees. On the other side, Container Corporation, NLC India, Patanjali Foods, Supreme Industries and Vishal Mega Mart hit fresh 52-week lows.\n\nThe levels to watch. Analysts at Moneycontrol\u0027s trade setup say the Nifty needs to hold 25,800. A break below could bring 25,500 into focus, while 26,000 is the hurdle on the way up, followed by 26,150. Chandan Taparia of Motilal Oswal sees the Nifty swinging between 25,500 and 26,300, with 64,000 as key support for Bank Nifty.",
+                         "stories":  [
+                                         {
+                                             "title":  "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-5-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136756806.cms"
+                                         },
+                                         {
+                                             "title":  "Gems \u0026 jewellery stocks rally on India-US trade deal; Vaibhav Global up 15%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/gems-jewellery-stocks-rally-on-india-us-trade-deal-vaibhav-global-up-15-126121500537_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal impact: Gokaldas, Avanti, Apex Frozen zoom up to 15%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/india-us-trade-deal-impact-gokaldas-avanti-apex-frozen-zoom-up-to-15-126121500225_1.html"
+                                         },
+                                         {
+                                             "title":  "KRBL, LT Foods, TCPL, FMCG-linked stocks gain up to 9% on India-US BTA",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/krbl-lt-foods-tcpl-agri-linked-stocks-gain-up-to-5-on-india-us-bta-126121500311_1.html"
+                                         },
+                                         {
+                                             "title":  "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/nifty-50-stocks-tech-mahindra-eicher-apollo-hospitals-hit-record-highs-on-tuesday-126121500551_1.html"
+                                         },
+                                         {
+                                             "title":  "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/laurus-labs-market-cap-tops-1-5-trn-stock-zooms-200-in-9-months-126121500675_1.html"
+                                         },
+                                         {
+                                             "title":  "Vodafone Idea snaps 5-day losing run, jumps 5%; what\u0027s driving the stock?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/vodafone-idea-share-price-snaps-5-day-losing-run-jumps-5-what-s-driving-the-stock-126121500506_1.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 16: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-16-top-15-things-to-know-before-the-opening-bell-14104774.html"
+                                         },
+                                         {
+                                             "title":  "Ather Energy, Laurus Labs, L\u0026T top stock ideas by Motilal Oswal; here\u0027s why",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/ather-energy-laurus-labs-l-t-top-stock-ideas-by-motilal-oswal-here-s-why-126121600104_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to the primary market. Svatantra Microfin, the microlender founded by Ananya Birla, opens its 2,115 crore rupee IPO today. It closes on Friday, the eighteenth, with a price band of 104 to 110 rupees. On Tuesday it raised 631 crore rupees from 38 anchor investors at the top of the band, including SBI Mutual Fund, ICICI Prudential Mutual Fund, the International Finance Corporation and Norway\u0027s Government Pension Fund Global. Sillverton Industries also opens its 425 crore rupee issue today, after raising over 127 crore rupees from anchors.\n\nOne date for your calendar: Friday, the eighteenth. Anjali Labtech, a lab-grown diamond maker from Surat, opens a 1,100 crore rupee IPO at 512 to 539 rupees a share, valuing it at over 9,000 crore rupees. And NDR InvIT Trust opens a 750 crore rupee issue at 144 to 145 rupees a unit, closing on the twenty-second, with listing on the thirty-first.\n\nOn listings, Mehta Hitech debuted at a 12.5 percent premium after being subscribed nearly 83 times. Milestone Gears listed at just 2 percent above its price after tepid demand. Looking further out, Bloomberg reports that Pernod Ricard India plans an IPO of up to a billion dollars and may file papers this month. And a sign of the year: more than three-quarters of Indian companies that raised at least 100 million dollars through IPOs this year are sitting on double-digit gains, against a 1 percent fall in the Nifty.\n\nOn deals, ixigo will buy up to 62.66 percent of Yatra Online from its promoters at 110 rupees a share, a deal worth about 1,081 crore rupees. BlackRock\u0027s infrastructure fund will put another 1,500 crore rupees into Aditya Birla Renewables, with Grasim adding 600 crore. And Jai Balaji Industries has signed a 10,000 crore rupee agreement with Maharashtra for an integrated steel plant.",
+                         "stories":  [
+                                         {
+                                             "title":  "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html"
+                                         },
+                                         {
+                                             "title":  "Svatantra Microfin\u0027s Rs 2,115 crore IPO opens today for subscription; should you apply? 10 key things to know",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/svatantra-microfin-s-rs-2-115-crore-ipo-opens-today-for-subscription-should-you-apply-10-key-things-to-know-14104311.html"
+                                         },
+                                         {
+                                             "title":  "Sillverton Industries raises over Rs 127 crore via anchor book ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/sillverton-industries-raises-over-rs-127-crore-via-anchor-book-ahead-of-ipo-14104650.html"
+                                         },
+                                         {
+                                             "title":  "Anjali Labtech to launch ₹1,100 cr IPO on Dec 18, valuation at ₹9,000 cr",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/anjali-labtech-to-launch-1-100-cr-ipo-on-dec-18-valuation-at-9-000-cr-126121500231_1.html"
+                                         },
+                                         {
+                                             "title":  "NDR InvIT\u0027s ₹750 crore IPO to open on Dec 18, sets price band at ₹144-145",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/ndr-invit-s-750-crore-ipo-to-open-on-dec-18-sets-price-band-at-144-145-126121500640_1.html"
+                                         },
+                                         {
+                                             "title":  "Mehta Hitech shares make firm start, list at 12.5% premium over IPO price",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/mehta-hitech-shares-make-firm-start-list-at-12-5-premium-over-ipo-price-126121500241_1.html"
+                                         },
+                                         {
+                                             "title":  "Milestone Gears shares debut at 2% premium after tepid demand for IPO",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/milestone-gears-ipo-listing-milestone-gears-shares-debut-at-2-premium-after-tepid-demand-for-ipo-126121500236_1.html"
+                                         },
+                                         {
+                                             "title":  "Pernod Ricard India plans up to $1 billion IPO, may file papers this month",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/pernod-ricard-india-plans-up-to-1-billion-ipo-may-file-papers-this-month-126121500472_1.html"
+                                         },
+                                         {
+                                             "title":  "Indian IPOs outshine market with double-digit gains, boost 2027 outlook",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/indian-ipos-outshine-market-with-double-digit-gains-boost-2027-outlook-126121500250_1.html"
+                                         },
+                                         {
+                                             "title":  "Yatra Online, ixigo shares rise up to 6% on ₹1,081-cr stake purchase deal",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/yatra-online-ixigo-shares-rise-up-to-6-on-1-081-cr-stake-purchase-deal-126121500335_1.html"
+                                         },
+                                         {
+                                             "title":  "BlackRock fund to invest additional $162.7 million in India\u0027s Aditya Birla Renewables",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms"
+                                         },
+                                         {
+                                             "title":  "Stocks to watch: Maruti, Bajaj Healthcare, Juniper Hotels \u0026 Jai Balaji Inds",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/stocks-to-watch-december-16-maruti-bajaj-healthcare-juniper-hotels-jai-balaji-inds-126121600109_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and the trade story moves to Europe. India and the European Union sign their free trade agreement in Brussels today, in the Prime Minister\u0027s presence. Officials say it will give duty-free access to the vast majority of Indian exports, while European luxury cars and wines get cheaper here. It\u0027s expected to come into force in March or April 2027. One snag, though: Reuters reports the two sides failed to agree terms on a separate investment protection pact that Brussels had hoped to close this week.\n\nOn inflation, the pressure is building. Business Standard reports that inflation stayed above the Reserve Bank\u0027s 6 percent upper limit for a second month in November, while the trade deficit hit a record. That has added to expectations of further rate hikes.\n\nOn the brighter side, jobs. The unemployment rate fell to 4.7 percent in November from 4.9 percent, a 12-month low. Urban unemployment eased to 6.3 percent, and labour force participation hit a series high of 56.3 percent, led by women.\n\nOn the rupee, it closed below 92 to the dollar for the first time since March, a nine-month high, after the US trade deal. One analyst told Business Standard the deal\u0027s benefits could show up in capital flows well before they appear in trade numbers.\n\nAnd a few smaller items. India and Canada have concluded financial services talks under their trade pact. Dozens of ships are stranded at Indian ports because edible oil imports have outrun storage, with stocks at 1.36 million tonnes in November. And the road ministry\u0027s Budget pitch includes greenfield economic corridors and high-speed road networks.",
+                         "stories":  [
+                                         {
+                                             "title":  "India-EU \u0027mother of all deals\u0027 set for signing on December 16 in Brussels",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-eu-fta-to-be-signed-on-dec-16-126121500904_1.html"
+                                         },
+                                         {
+                                             "title":  "India and EU fail to conclude investment pact ahead of trade deal signing in Brussels",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-and-eu-fail-to-conclude-investment-pact-ahead-of-trade-deal-signing-in-brussels/articleshow/136760738.cms"
+                                         },
+                                         {
+                                             "title":  "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s unemployment rate eases to 4.7% in November, shows govt data",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-s-unemployment-rate-eases-to-4-7-in-november-shows-govt-data-126121500984_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s unemployment rate falls to 12-month low of 4.7% in November",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-s-unemployment-rate-falls-to-12-month-low-of-4-7-in-november-126121501331_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal could fuel further gains for rupee, says analyst",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/india-us-trade-deal-could-fuel-further-gains-for-rupee-says-analyst-126121500282_1.html"
+                                         },
+                                         {
+                                             "title":  "India and Canada conclude CEPA financial services talks, boost digital payments and bank branch access",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/economy/trade-economy/india-and-canada-conclude-cepa-financial-services-talks-boost-digital-payments-and-bank-branch-access-14104431.html"
+                                         },
+                                         {
+                                             "title":  "India’s rush to avert edible oil shortage leaves ships stranded",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-rush-to-avert-edible-oil-shortage-leaves-ships-stranded/articleshow/136748844.cms"
+                                         },
+                                         {
+                                             "title":  "Greenfield economic corridors, high-speed road networks in road ministry\u0027s Budget pitch",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/greenfield-economic-corridors-high-speed-road-networks-in-road-ministry-s-budget-pitch-14104583.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, it was a rough night for Wall Street. The Dow fell 786 points, or 1.62 percent, to 47,713, slipping just below where it ended 2025 and wiping out its gains for the year. The S\u0026P 500 lost 1.3 percent, with all eleven sectors in the red, and the Nasdaq fell nearly 1 percent. A hotter-than-expected reading on November producer prices fed fears of more hikes, after the Federal Reserve raised rates by a quarter point and signalled two more increases in 2027.\n\nTech was the weak spot. Nvidia has now fallen 50 percent from its all-time high, amid intense scrutiny of chief executive Jensen Huang. Oracle was the exception, jumping on strong earnings and guidance. And JPMorgan cut its S\u0026P 500 target for the end of 2027 to 7,700, now the lowest on the Street.\n\nIn Asia this morning, Korea\u0027s Kospi fell 2.9 percent as chipmakers SK Hynix and Samsung dropped. Bitcoin has slipped back below 45,000 dollars, down more than 20 percent since the second of December.\n\nOn oil, some relief for India. Brent is near 83.6 dollars a barrel, close to a four-month low, as crude keeps flowing through the Strait of Hormuz despite attacks on tankers. Gold is steady as traders weigh lower oil against sticky US inflation. And the G20 summit wrapped up in Miami, where President Trump and China\u0027s President Xi held talks ahead of the tenth of January trade truce deadline.",
+                         "stories":  [
+                                         {
+                                             "title":  "US markets today: Why did Dow Jones fall 800 points and turn negative for 2026? Explained in 3 factors",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-why-dow-jones-fell-800-points-turned-negative-for-2026-explained-with-three-factors-11797387057749.html"
+                                         },
+                                         {
+                                             "title":  "US stocks tumble on rate hike fears; Oracle up on earnings",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-tumble-on-rate-hike-fears-oracle-up-on-earnings-14104819.html"
+                                         },
+                                         {
+                                             "title":  "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms"
+                                         },
+                                         {
+                                             "title":  "Nvidia Plunges 50% From High as Huang Scrutiny Lingers Over Firm",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm-11797376576173.html"
+                                         },
+                                         {
+                                             "title":  "JPMorgan slashes S\u0026P 500 target to street-low 7,700 for 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/markets/global-markets/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027-14104771.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks decline on Fed, AI trade concerns",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-decline-on-fed-ai-trade-concerns-14104831.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin falls back below $45,000 as risk appetite falters",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/bitcoin-falls-back-below-45-000-as-risk-appetite-falters-2-14104863.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices edge higher after unexpected decline  in US stockpiles",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-edge-higher-after-unexpected-decline-in-us-stockpiles-126121600098_1.html"
+                                         },
+                                         {
+                                             "title":  "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient-11797378112348.html"
+                                         },
+                                         {
+                                             "title":  "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation-11797380518240.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. A day after the deal was announced in Miami, Commerce Minister Piyush Goyal said India\u0027s plan to buy 500 billion dollars of American goods is an intent, not a legally binding commitment, with no clawback if purchases fall short. Washington has described it as firm. Meanwhile, the Opposition sought clarity on farm and digital concessions, and President Trump remarked that India had charged America a lot.",
+                         "stories":  [
+                                         {
+                                             "title":  "$500 bn US buying plan is intent, not binding commitment: Commerce minister",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/500-billion-us-buying-plan-is-an-intent-not-binding-commitment-goyal-126121500705_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal \u0027protects\u0027 farmers, sows seeds for bigger export gains",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Govt, Oppn in war of words over sensitive sectors",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/india-news/opposition-questions-india-us-trade-deal-seeks-clarity-on-farm-concessions-126121501405_1.html"
+                                         },
+                                         {
+                                             "title":  "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money. If you have an old demat account you rarely touch, take note. The Securities and Exchange Board of India, Sebi, has proposed aligning demat dormancy rules with trading accounts. An account would turn dormant after 24 months of inactivity instead of 12. After five years, debits would be frozen, though credits would still be allowed, with notice to the investor. Zero-balance demat accounts with no linked trading account could be closed after seven years. Public comments are open until the fourth of January.\n\nA warning on unregistered advisers. Sebi has issued recovery notices for 10.3 crore rupees to Avadhut Sathe and his trading academy over penalties for unregistered investment advice. If they don\u0027t pay within 15 days, Sebi can attach property and bank accounts, and even seek arrest. Separately, a Mumbai special court has taken note of alleged non-compliance with Sebi\u0027s earlier order for refunds of 546 crore rupees.\n\nSebi has also eased pay disclosure for fund houses, replacing individual figures with consolidated data. And Sebi chairman Tuhin Kanta Pandey told Mint the regulator will look closely at mergers structured to avoid minority shareholder votes, and is considering adding more stocks to futures and options.\n\nOn tax, the Central Board of Direct Taxes now requires annual disclosures from foreign companies claiming data centre tax exemptions, and from Indian operators of specified centres, effective from the fourteenth of December. And the insurance platform Bima Sugam has gone live, which pushed PB Fintech shares down 2.5 percent.\n\nThat\u0027s the brief. Today, watch how the market handles a gap-down open and whether the Nifty holds 25,800. Keep an eye on the India-EU signing in Brussels, and on day one subscription for Svatantra Microfin and Sillverton. Have a good Wednesday.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sebi proposes uniform dormancy rules for demat, trading accounts",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms"
+                                         },
+                                         {
+                                             "title":  "Sebi proposes debit freeze on demat accounts dormant for five years",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-proposes-debit-freeze-on-demat-accounts-inactive-for-five-years-126121500237_1.html"
+                                         },
+                                         {
+                                             "title":  "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms"
+                                         },
+                                         {
+                                             "title":  "Sebi eases executive pay disclosure norms for asset management companies",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-eases-executive-pay-disclosure-norms-for-asset-management-companies-126121501021_1.html"
+                                         },
+                                         {
+                                             "title":  "Deals designed to evade minority votes? Sebi is watching",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/sebi-chairman-tuhin-kanta-pandey-interview-tata-steel-apl-apollo-deal-11797248216669.html"
+                                         },
+                                         {
+                                             "title":  "CBDT mandates disclosures for foreign firms seeking data centre tax relief",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/cbdt-mandates-disclosures-for-foreign-firms-seeking-data-centre-tax-relief-126121501133_1.html"
+                                         },
+                                         {
+                                             "title":  "PB Fintech shares fall 2.5% as Bima Sugam goes live: Here\u0027s why",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/pb-fintech-shares-fall-2-5-as-bima-sugam-goes-live-here-s-why-14104545.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
