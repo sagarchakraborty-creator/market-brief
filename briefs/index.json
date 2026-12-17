@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-17",
+                       "edition":  "Morning",
+                       "headline":  "India-EU pact signed as Fed fears drag the Sensex 922 points lower"
+                   },
+                   {
                        "date":  "2026-12-16",
                        "edition":  "Morning",
                        "headline":  "India and the EU sign their trade deal today as a global selloff hits stocks"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-02",
                        "edition":  "Morning",
                        "headline":  "Oil near 95 dollars drags markets as RBI rate hike looms on Friday"
-                   },
-                   {
-                       "date":  "2026-11-28",
-                       "edition":  "Morning",
-                       "headline":  "Rally snaps as oil climbs; GDP and RBI rate call loom next week"
                    }
                ]
 }

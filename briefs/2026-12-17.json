@@ -1,0 +1,290 @@
+{
+    "date":  "2026-12-17",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-17T09:00:00+05:30",
+    "headline":  "India-EU pact signed as Fed fears drag the Sensex 922 points lower",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Thursday, the seventeenth of December, and here is your Market Brief.\n\nThree things matter most today. First, India and the European Union have signed their free trade agreement in Brussels, a deal nearly two decades in the making. More than nine in ten Indian exports to Europe will get duty-free access.\n\nSecond, the mood at home turned sour yesterday. The Sensex fell 922 points as fears of further interest rate hikes in America hit technology shares, and a big farm relief package in Maharashtra hit public sector banks.\n\nAnd third, Wall Street bounced back overnight on a rally in chip stocks, but the early signal for Dalal Street this morning still points lower, with crude oil rising on fresh tanker attacks in West Asia.",
+                         "stories":  [
+                                         {
+                                             "title":  "India, EU sign \u0027mother of all deals\u0027; 93% exports to get duty-free access",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+                                         },
+                                         {
+                                             "title":  "Indices fall as Fed rate-hike fears hit IT, banking sector concerns mount",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/indices-fall-as-fed-rate-hike-fears-hit-it-banking-sector-concerns-mount-126121601057_1.html"
+                                         },
+                                         {
+                                             "title":  "GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets rally",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gift-nifty-falls-100-pts-signals-weak-start-for-sensex-nifty-crude-oil-extends-gains-asian-markets-rally-14105742.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed on Wednesday. It was a rough session. The Sensex lost about 1.1 percent, or 922 points, after falling as much as 1,000 points during the day. The Nifty closed just above its twenty-day average, near 25,605.\n\nTechnology and banking did the most damage. The Nifty IT index fell about two and a half percent, with every stock in the red, as investors worried about more rate hikes from the US Federal Reserve.\n\nPublic sector banks had a particularly bad day. The Nifty PSU Bank index fell nearly 3.8 percent. Maharashtra announced a relief package of 57,557 crore rupees for farmers in drought-hit areas, and Bank of Maharashtra shares plunged 10 percent. Analysts also flagged extra pension costs after the Supreme Court approved a revision in pensions for retired bank employees.\n\nOn the other side, there were bright spots. Sun Pharma hit a new high, taking its market value close to 5 lakh crore rupees. And wire and cable makers like RR Kabel and KEI gained up to 4 percent after the government put an anti-dumping duty on Chinese copper data cables for five years.\n\nThe levels to watch. Analysts see 25,600 as immediate support for the Nifty, then a crucial zone of 25,500 to 25,450. A clear break below that could bring more selling. On the way up, 25,800 to 26,000 is seen as resistance. Options sellers expect the Nifty to trade between 25,300 and 26,000, leaning towards the lower end for now.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sensex tanks 1000 pts intraday, Nifty below 25,650: Top factors behind fall",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sensex-tanks-880-pts-intraday-nifty-below-25-700-top-factors-behind-fall-126121600518_1.html"
+                                         },
+                                         {
+                                             "title":  "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html"
+                                         },
+                                         {
+                                             "title":  "Bank of Maharashtra shares plunge 10% as state announces farmer relief package",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html"
+                                         },
+                                         {
+                                             "title":  "Nifty IT index plunges 2.5%; all stocks in red: What\u0027s weighing on sector?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/nifty-it-index-plunges-2-5-all-stocks-in-red-what-s-weighing-on-sector-126121600362_1.html"
+                                         },
+                                         {
+                                             "title":  "Sun Pharma market cap nears ₹5 trillion; stock hits new high, gains 2%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sun-pharma-market-cap-nears-5-trillion-stock-hits-new-high-gains-2-126121600455_1.html"
+                                         },
+                                         {
+                                             "title":  "RR Kabel, KEI Inds, other wire \u0026 cable stocks gain up to 4%; here\u0027s why",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/rr-kabel-kei-inds-other-wire-cable-stocks-gain-up-to-4-here-s-why-126121600337_1.html"
+                                         },
+                                         {
+                                             "title":  "Nifty prediction for tomorrow, December 17: Experts turn cautious as index tests 20-DEMA; 25,500 make-or-break level",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-tomorrow-december-17-experts-turn-cautious-25-500-make-or-break-level-rsi-below-60-11797426441568.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 17: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/trade-setup-for-december-17-top-15-things-to-know-before-the-opening-bell-14105651.html"
+                                         },
+                                         {
+                                             "title":  "Volatility may persist amid lack of triggers for markets",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nifty-stock-market-volatility-options-trading-nifty-options-foreign-investors-profit-booking-bank-nifty-11797474253924.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to IPOs, and a busy calendar. The big one opens today. Carlsberg India\u0027s 3,673 crore rupee issue is entirely an offer for sale by its promoter, South Asian Breweries. It raised 1,102 crore rupees from 98 anchor investors yesterday, including BlackRock and Franklin Templeton. Ujin Pharma also opens today and closes on the twenty-first, after raising 88 crore rupees from anchors.\n\nOf the issues already open, Ananya Birla\u0027s Svatantra Microfin was subscribed 37 percent, while Sillverton Industries, priced between 68 and 72 rupees, was fully booked.\n\nOne date for your calendar. Sagar Defence Engineering opens its 3,409 crore rupee IPO on Tuesday, the twenty-second, at 93 to 98 rupees a share.\n\nYesterday\u0027s listings were a tale of two lenders. InCred Holdings opened just below its issue price of 130 rupees, but closed about 8.5 percent higher, near 141 rupees. Veritas Finance had a weak start, closing nearly 11 percent below its issue price of 351 rupees. Its issue had been subscribed just 1.06 times.\n\nAnd the regulator, the Securities and Exchange Board of India, has told market entities not to associate, directly or indirectly, with platforms that publish grey market premiums for IPOs.\n\nOn deals, reports say Peak XV and Sequoia are among investors looking to sell about 9.9 percent of Honasa Consumer for around 1,600 crore rupees. Patanjali Foods approved an open-market buyback of up to 965 crore rupees at no more than 400 rupees a share.",
+                         "stories":  [
+                                         {
+                                             "title":  "Carlsberg India raises Rs 1,102 crore from anchor investors ahead of Rs 3,673-crore IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/carlsberg-india-raises-rs-1-102-crore-from-anchor-investors-ahead-of-rs-3-673-crore-ipo-14105649.html"
+                                         },
+                                         {
+                                             "title":  "Ujin Pharma garners Rs 88 crore from anchor investors ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/ujin-pharma-garners-rs-88-crore-from-anchor-investors-ahead-of-ipo-14105692.html"
+                                         },
+                                         {
+                                             "title":  "Sebi updates gold receipt norms; Svatantra Microfin IPO subscribed 37%",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-updates-gold-receipt-norms-svatantra-microfin-ipo-subscribed-37-126121601650_1.html"
+                                         },
+                                         {
+                                             "title":  "Sagar Defence sets price band at Rs 93-98 for Rs 3,409.5-crore IPO; issue to open on December 22",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/sagar-defence-sets-price-band-at-rs-93-98-for-rs-3-409-5-crore-ipo-issue-to-open-on-december-22-14105730.html"
+                                         },
+                                         {
+                                             "title":  "InCred Holdings shares bounce back after tepid debut; end 8.5 pc higher",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/incred-holdings-shares-bounce-back-after-tepid-debut-end-8-5-pc-higher/articleshow/136792336.cms"
+                                         },
+                                         {
+                                             "title":  "Veritas Finance shares drop nearly 11 pc in market debut trade",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/veritas-finance-shares-drop-nearly-11-pc-in-market-debut-trade/articleshow/136792444.cms"
+                                         },
+                                         {
+                                             "title":  "Sebi bars market entities from associating with IPO grey market platforms",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html"
+                                         },
+                                         {
+                                             "title":  "Honasa Consumer block deal: Peak XV, Sequoia among investors likely to sell 10% stake: Report",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/honasa-consumer-block-deal-peak-xv-sequoia-among-investors-likely-to-sell-10-stake-report-11797434390378.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods shares in focus: What investors need to know about the ₹965 crore buyback at ₹400 per share",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-what-investors-need-to-know-about-the-rs-965-crore-buyback-at-rs-400-per-share-11797443288839.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and the trade deal everyone is talking about. India and the European Union signed their free trade agreement in Brussels on Wednesday. The deal will cut more than 90 percent of tariffs on a relationship worth 118 billion euros in goods trade and 67 billion euros in services. About 93 percent of Indian exports get duty-free access, and the pact is likely to take effect in three to four months. Prime Minister Modi said trade between the two sides should double in five years. Industry bodies say exports worth 30 billion euros, in textiles, leather, footwear and gems and jewellery, gain duty-free entry and could rise to 70 to 75 billion euros by 2030.\n\nCommerce Minister Piyush Goyal said India has now sealed three deals in six days, with Canada, America and the European Union, linking it to 30 countries and half of the world\u0027s economy.\n\nOn the data front, business activity grew at a seven-month high in December. The flash composite purchasing managers\u0027 index rose to 58.2 from 56.6, and manufacturing hit a ten-month high. But business confidence slipped to a five-month low, and input costs rose faster.\n\nOn government finances, Morgan Stanley expects the Centre to hold its fiscal deficit target at 4.3 percent of gross domestic product next year, as the Eighth Pay Commission could add costs of 0.3 to 0.5 percent of gross domestic product.\n\nA few more items. A parliamentary panel chief, Bhartruhari Mahtab, said India should not legalise crypto yet; the panel\u0027s report may be tabled in the Winter Session, which begins on the twenty-first. And for the profession, Finance Minister Nirmala Sitharaman called on Indian accounting and audit firms to consolidate and invest in technology so they can compete with global players.",
+                         "stories":  [
+                                         {
+                                             "title":  "India-EU FTA: Who gets what from the \u0027mother of all deals\u0027?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-eu-fta-who-gets-what-from-the-mother-of-all-deals-126121601497_1.html"
+                                         },
+                                         {
+                                             "title":  "India and EU ink \u0027mother of all deals\u0027, unlock $25 trillion market",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-and-eu-ink-mother-of-all-deals-unlock-25-trillion-market-126121601546_1.html"
+                                         },
+                                         {
+                                             "title":  "From Helsinki to Brussels: The long road to India-EU trade pact",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/from-helsinki-to-brussels-the-long-road-to-india-eu-trade-pact/articleshow/136799555.cms"
+                                         },
+                                         {
+                                             "title":  "India-EU opens new golden chapter in ties, will double trade in five years: PM Modi",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-eu-opens-new-golden-chapter-in-ties-will-double-trade-in-five-years-pm-modi-14105607.html"
+                                         },
+                                         {
+                                             "title":  "India-EU FTA to unlock export opportunities, create jobs: Industry bodies",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-eu-fta-bilateral-trade-1-trillion-2040-export-growth-assocham-126121601539_1.html"
+                                         },
+                                         {
+                                             "title":  "India seals 3 trade deals in 6 days, links 30 nations accounting for 50% of global GDP: Piyush Goyal",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-seals-3-trade-deals-in-6-days-links-30-nations-accounting-for-50-of-global-gdp-piyush-goyal/articleshow/136806637.cms"
+                                         },
+                                         {
+                                             "title":  "India\u0027s private sector activity expands at seven-month high in December, manufacturing PMI hits 10-month high",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-private-sector-activity-expands-at-seven-month-high-in-december-manufacturing-pmi-hits-10-month-high-14105069.html"
+                                         },
+                                         {
+                                             "title":  "Salary review may stall efforts to narrow fiscal deficit: Morgan Stanley",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/salary-review-may-stall-efforts-to-narrow-fiscal-deficit-morgan-stanley-126121600295_1.html"
+                                         },
+                                         {
+                                             "title":  "India should not legalise crypto yet, says parliamentary panel chief",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/cryptocurrency/india-should-not-legalise-crypto-yet-says-parliamentary-panel-chief-126121600725_1.html"
+                                         },
+                                         {
+                                             "title":  "FM calls for global expansion of Indian audit firms, flags consolidation",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/fm-calls-for-global-expansion-of-indian-audit-firms-flags-consolidation-126121601376_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world now. Oil is climbing again. Brent crude rose about 0.6 percent to near 86.7 dollars a barrel this morning, as attacks on tankers in West Asia revived supply worries.\n\nThe US dollar index hit a 21-month high after the Federal Reserve\u0027s projections pointed to a tougher stance on rates, and US bond yields are rising. Gold is at a two-week low.\n\nWall Street, though, had a strong night. The S\u0026P 500 rose 1.2 percent and the Nasdaq 100 jumped 2 percent, its best day since late November. Chip stocks led the way. AMD surged over 9 percent, and Micron rose nearly 8 percent after agreeing memory deals worth about 8.5 billion dollars with Apple. Asian markets are following, with South Korea\u0027s Kospi up 2.1 percent.\n\nA Bank of America fund manager survey shows investors wary of an artificial intelligence bubble, with 56 percent expecting a big cloud company to cut spending within six months. Indian technology stocks are heading for their widest lead over Asian peers since 2000, up nearly 19 percent this quarter, and Accenture\u0027s results this week will be an early test of whether client spending can keep that going.",
+                         "stories":  [
+                                         {
+                                             "title":  "Oil prices rise as tanker attacks in West Asia revive supply concerns",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-tanker-attacks-in-west-asia-revive-supply-concerns-126121700090_1.html"
+                                         },
+                                         {
+                                             "title":  "Commodity Corner: Oil extends gains on supply concerns; gold price steadies",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-extends-gains-on-supply-concerns-gold-price-steadies-14105554.html"
+                                         },
+                                         {
+                                             "title":  "US stocks soar as improved AI sentiment boosts tech shares",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-soar-as-improved-ai-sentiment-boosts-tech-shares-14105714.html"
+                                         },
+                                         {
+                                             "title":  "US markets today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise after Wall Street rebound",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks rise as AI optimism builds, oil gains",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-rise-as-ai-optimism-builds-oil-gains-14105716.html"
+                                         },
+                                         {
+                                             "title":  "AI bubble, hyperscaler credit risks top market concerns; 56% expect capex cuts: BofA",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/ai-bubble-hyperscaler-credit-risks-top-market-concerns-56-expect-capex-cuts-bofa/articleshow/136807152.cms"
+                                         },
+                                         {
+                                             "title":  "India investors rank reform concerns above AI, BofA survey says",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/india-investors-rank-reform-concerns-above-ai-bofa-survey-says-14105646.html"
+                                         },
+                                         {
+                                             "title":  "India Tech\u0027s Widest Lead in Asia Since 2000 Faces Accenture Test",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. The announcement has so far failed to lift the market, with investors waiting for details. Exporters of food and seafood welcomed the tariff certainty, but seafood firms want clarity, since rival Ecuador faces a levy of only 12 to 12.5 percent.\n\nAnd on the Jio IPO you\u0027re following, Jio Platforms shares slid to a fresh 52-week low on Wednesday, less than two weeks after Wall Street banks began coverage with buy ratings.",
+                         "stories":  [
+                                         {
+                                             "title":  "US, EU trade deals fail to lift market sentiment as investors await details",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Seafood exporters welcome tariff certainty, seek clarity on advantageous duties",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/trade/india-us/india-us-trade-deal-seafood-exporters-welcome-tariff-certainty-seek-clarity-on-advantageous-duties-14104396.html"
+                                         },
+                                         {
+                                             "title":  "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/ongc-jio-platforms-kaynes-jsw-dulux-25-bse-500-stocks-hit-52-week-lows-on-wednesday-126121600631_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money, and borrowing has become dearer. After the Reserve Bank\u0027s recent repo rate increase, State Bank of India raised its external benchmark and repo-linked lending rates by half a percentage point, and its marginal cost of funds rate by up to 0.15 points, from the fifteenth of December. If you have a floating-rate home or car loan, expect your EMI or your tenure to go up.\n\nThe good news is for savers. Bank of Baroda has raised deposit rates by up to 0.35 points, ICICI Bank by up to 0.45 points, and Bajaj Finance by up to 0.35 points. State Bank has a new 777-day deposit paying 6.75 percent, 7.25 percent for senior citizens, and 7.35 percent for those over eighty.\n\nOn gold, the market regulator has tightened rules for the vaults that hold bullion behind gold and silver exchange traded funds and electronic gold receipts. From the seventh of January, vault managers need full insurance, separate storage and stricter physical checks. Gold exchange traded funds drew 9,077 crore rupees in November, up 161 percent from October, even as prices sit about 30 percent below their peak this year.\n\nA tax ruling worth knowing. The Income Tax Appellate Tribunal gave relief to a woman after the department treated 3.69 crore rupees deposited in her accounts by bangle traders as unexplained income. The ruling says large deposits alone don\u0027t prove undisclosed income, but taxpayers still need to explain the source and keep the paperwork.\n\nThat\u0027s the brief. What to watch today: the early signal points to a weaker open, so watch whether the Nifty holds 25,500. Carlsberg India and Ujin Pharma open for bidding. Keep an eye on crude near 87 dollars, the strong dollar, and Accenture\u0027s results for a read on technology spending. And the Winter Session of Parliament begins on Monday. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "SBI lending rates rise by 50 bps: Check revised EBLR, RLLR and MCLR rates and their impact on loan EMIs",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sbi-lending-rates-rise-by-50-bps-check-revised-eblr-rllr-and-mclr-rates-and-their-impact-on-loan-emis-11797415052301.html"
+                                         },
+                                         {
+                                             "title":  "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html"
+                                         },
+                                         {
+                                             "title":  "Sapta Nidhi-777 FD: ₹20 lakh in SBI\u0027s new fixed deposit scheme may earn over ₹3 lakh in interest; here\u0027s how",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/sapta-nidhi-777-fd-20-lakh-in-sbi-s-new-fixed-deposit-scheme-may-earn-over-3-lakh-in-interest-here-s-how-11797405492743.html"
+                                         },
+                                         {
+                                             "title":  "SEBI tightens vault norms for gold, silver backing ETFs, derivatives and EGRs; mandates full insurance, separate storage",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sebi-tightens-vault-norms-for-gold-silver-backing-etfs-derivatives-and-egrs-mandates-full-insurance-separate-storage-14105659.html"
+                                         },
+                                         {
+                                             "title":  "SEBI tightens rules for gold ETF vaults from January 7: Full insurance, daily valuation, physical checks",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html"
+                                         },
+                                         {
+                                             "title":  "IT Dept called ₹3.69 cr deposited by bangle traders in woman\u0027s accounts \u0027unexplained income\u0027; why ITAT gave relief?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/it-dept-called-rs-3-69-cr-deposited-by-bangle-traders-in-woman-s-accounts-unexplained-income-why-itat-gave-relief-11797432582806.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
