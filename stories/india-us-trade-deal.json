@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-16T09:05:00+05:30",
+    "updatedAt":  "2026-12-17T08:55:00+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, and exact tariffs await the American probe. A day later, Piyush Goyal said the 500 billion dollar buying plan is an intent, not a binding promise, as the rupee touched a nine-month high and export stocks rallied.",
-    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the legal steps both sides need before signing. Also watch whether Washington accepts India\u0027s reading of the 500 billion dollar buying plan, and how exporters in textiles, gems and seafood respond.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, and exact tariffs await the American probe. A day later, Piyush Goyal said the 500 billion dollar buying plan is an intent, not a binding promise. By the sixteenth, the market had shrugged, while exporters of food and seafood counted the gains and asked for clarity.",
+    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the legal steps before signing. Also watch whether Washington accepts India\u0027s reading of the 500 billion dollar buying plan, how seafood duties compare with Ecuador\u0027s, and whether the US Congress takes up H-1B visas early next year, as the US-India Strategic Partnership Forum\u0027s Mukesh Aghi expects.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -723,6 +723,33 @@
                                              "title":  "US Chamber, industry bodies hail India trade deal, seek comprehensive pact",
                                              "source":  "Economic Times",
                                              "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-chamber-industry-bodies-hail-india-trade-deal-seek-comprehensive-pact/articleshow/136745703.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-16",
+                         "title":  "Markets shrug as exporters weigh the gains",
+                         "text":  "On Wednesday, the sixteenth of December, Business Standard reported that the deal had failed to lift the market, with the Nifty flat and the Sensex 0.2 percent lower in the session after the announcement, as investors waited for details. The Trade Promotion Council of India said the deal puts 70 percent of India\u0027s exports in markets served by its trade partners, and should help processed food, seafood and other labour-intensive goods. Seafood exporters welcomed tariff certainty but sought clarity, since their biggest rival, Ecuador, faces a levy of 12 to 12.5 percent. Energy analysts at Kpler said the deal could lift imports of American cooking gas and liquefied natural gas, but would not shift crude buying, which stays driven by price.",
+                         "sources":  [
+                                         {
+                                             "title":  "US, EU trade deals fail to lift market sentiment as investors await details",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/us-eu-trade-deals-fail-to-lift-market-sentiment-as-investors-await-details-126121601100_1.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-to-boost-food-processing-labour-intensive-sector-exports-tpci/articleshow/136783851.cms"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal: Seafood exporters welcome tariff certainty, seek clarity on advantageous duties",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/trade/india-us/india-us-trade-deal-seafood-exporters-welcome-tariff-certainty-seek-clarity-on-advantageous-duties-14104396.html"
+                                         },
+                                         {
+                                             "title":  "India-US trade deal may lift LPG, LNG imports, but not shift crude sourcing",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-us-trade-deal-may-lift-lpg-lng-imports-but-not-shift-crude-sourcing-126121600483_1.html"
                                          }
                                      ]
                      }
