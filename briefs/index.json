@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-19",
+                       "edition":  "Morning",
+                       "headline":  "State banks may open to 49 percent foreign ownership; taxes rise 12 percent"
+                   },
+                   {
                        "date":  "2026-12-18",
                        "edition":  "Morning",
                        "headline":  "Wall Street\u0027s tech surge meets 89-dollar oil; OYO and Atomberg list today"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-05",
                        "edition":  "Morning",
                        "headline":  "Markets shrug off RBI\u0027s half-point hike; AI chip stocks and Bitcoin tumble"
-                   },
-                   {
-                       "date":  "2026-12-04",
-                       "edition":  "Morning",
-                       "headline":  "RBI set to hike again at 10; foreign investors snap buying streak"
                    }
                ]
 }
