@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-20",
+                       "edition":  "Morning",
+                       "headline":  "Rates may hold until the Budget as the Nifty enters a short week range-bound"
+                   },
+                   {
                        "date":  "2026-12-19",
                        "edition":  "Morning",
                        "headline":  "State banks may open to 49 percent foreign ownership; taxes rise 12 percent"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-06",
                        "edition":  "Morning",
                        "headline":  "FM backs growth after rate hike; new expiry rules start Monday"
-                   },
-                   {
-                       "date":  "2026-12-05",
-                       "edition":  "Morning",
-                       "headline":  "Markets shrug off RBI\u0027s half-point hike; AI chip stocks and Bitcoin tumble"
                    }
                ]
 }

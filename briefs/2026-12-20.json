@@ -1,0 +1,294 @@
+{
+    "date":  "2026-12-20",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-20T08:46:37+05:30",
+    "headline":  "Rates may hold until the Budget as the Nifty enters a short week range-bound",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning, and welcome to your Market Brief for Sunday, the twentieth of December.\n\nIt\u0027s a quieter news day, so let\u0027s use it to get ready for the week. Three things matter most. First, interest rates. After this month\u0027s rate hike, State Bank of India\u0027s research team expects the Reserve Bank to sit still until the Union Budget. Second, the government\u0027s pay bill. Morgan Stanley says the Eighth Pay Commission could add as much as one percent of the country\u0027s output to the cost of central salaries and pensions. And third, the market itself. The Nifty has been stuck in a range of about 700 points for seventeen sessions, and it goes into a four-day Christmas week still looking for a way out.\n\nLet\u0027s begin with that.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
+                                         },
+                                         {
+                                             "title":  "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms"
+                                         },
+                                         {
+                                             "title":  "Nifty stuck in 700-point range for 17 sessions: Breakout or breakdown next? Sudeep Shah decodes chart, levels to watch",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nifty-stuck-in-700-point-range-for-17-sessions-breakout-or-breakdown-next-sudeep-shah-decodes-chart-levels-to-watch-11797684736967.html"
+                                         },
+                                         {
+                                             "title":  "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Markets were shut yesterday, so Friday\u0027s close still stands. The Nifty ended the week three quarters of a percent lower, snapping a two-week winning run. Information technology was the weakest corner, with the sector\u0027s index down more than four percent over the week. Public sector banks lost nearly three percent across the week, despite their rally on Friday.\n\nFriday\u0027s star was Sun Pharma, the top gainer in the Sensex, up 4.4 percent. Business Standard says the company is looking for revenue growth and cost savings from its purchase of Organon.\n\nThere\u0027s been a change of places in technology too. Tech Mahindra has overtaken Wipro in market value, closing at 1.88 lakh crore rupees against Wipro\u0027s 1.85 lakh crore.\n\nAnd keep an eye on Vedanta Aluminium. It\u0027s joining a global index run by FTSE Russell, which Livemint says could bring about 320 million dollars of buying from passive funds. The shares are down 33 percent this year. Its board is also due to consider a buyback, though no terms have been announced.\n\nNow to the levels for Monday. The chart watchers broadly agree. Moneycontrol\u0027s technical view sees support at 25,600 and then 25,450, with resistance between 25,800 and 26,000. Sudeep Shah puts the bigger hurdle a little higher, at 26,100 to 26,150.\n\nFor the longer view, forecasts for 2027 are coming in, and they\u0027re hopeful rather than euphoric. Kush Gupta of SKG Investments expects the Nifty to return 9 to 12 percent. The head of Equirus Securities sees a recovery led by earnings, but rules out a bull market that lifts everything.",
+                         "stories":  [
+                                         {
+                                             "title":  "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
+                                         },
+                                         {
+                                             "title":  "Markets snap two-week winning streak; IT, financial stocks drag",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/photos/business/markets/markets-snap-two-week-winning-streak-it-financial-stocks-drag-14107511.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Consolidation likely to continue next week unless Nifty tops 26,000, Bank Nifty clears 65,000; VIX offers comfort",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-consolidation-likely-to-continue-next-week-unless-nifty-tops-26-000-bank-nifty-clears-65-000-vix-offers-comfort-14107136.html"
+                                         },
+                                         {
+                                             "title":  "Chartist Talk: Nifty 50 breakout likely next week? Sudeep Shah flags key levels, shares 9 stock picks",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/chartist-talk-nifty-50-breakout-likely-next-week-sudeep-shah-shares-outlook-on-groww-sun-pharma-graphite-urban-among-9-gainers-14107431.html"
+                                         },
+                                         {
+                                             "title":  "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/can-nifty-50-climb-to-new-peak-amid-santa-claus-rally-2026-buzz-in-indian-stock-market-top-3-factor-10-stocks-to-watch-11797673783558.html"
+                                         },
+                                         {
+                                             "title":  "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+                                         },
+                                         {
+                                             "title":  "Sun Pharma eyes revenue growth, cost synergies after Organon acquisition",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/stock-market-news/markets-stock-market-sun-pharma-share-price-organon-acquisition-revenue-cost-synergies-126122000055_1.html"
+                                         },
+                                         {
+                                             "title":  "Vedanta Aluminium shares down 33% in 2026: Can FTSE inclusion trigger $320 million buying for Anil Agarwal-led stock?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "Now to the new issue pipeline. Battery Smart, backed by Tiger Global, has filed draft papers for an issue of 1,650 crore rupees. Most of that, 1,500 crore, would be new shares. Existing shareholders, including the promoters, would sell the remaining 150 crore.\n\nOne date for your calendar. Transline Technologies opens on the twenty-eighth, with 1.61 crore shares on offer, all of them from existing holders. And three state-owned names are expected to list by March: South Eastern Coalfields, NLC India Renewables, and the infrastructure lender IIFCL.\n\nIn deals, Shalimar Paints has completed a share swap worth about 4,054 crore rupees to take control of Infra.Market. It issued shares to 346 investors, so Ashish Kacholia, Radhika Merchant and the Kamath brothers\u0027 investment firm are now among its shareholders.\n\nThere\u0027s more detail on the Patanjali Foods buyback, too. The company had planned to buy at up to 400 rupees a share, but the stock closed on Friday at about 311. Its buyback committee pointed to the sudden fall in the price, and to the rule that a minimum amount must actually be spent. New terms are awaited.",
+                         "stories":  [
+                                         {
+                                             "title":  "Tiger Global-backed Battery Smart files draft papers for Rs 1,650-crore IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/tiger-global-backed-battery-smart-files-draft-papers-for-rs-1-650-crore-ipo-14107396.html"
+                                         },
+                                         {
+                                             "title":  "Transline Technologies IPO to open on December 28; 1.61 crore shares on offer through OFS",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/transline-technologies-ipo-to-open-on-december-28-1-61-crore-shares-on-offer-through-ofs-14107219.html"
+                                         },
+                                         {
+                                             "title":  "Govt expects IPOs of South Eastern Coalfields, NLC India Renewables and IIFCL in FY27",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/govt-expects-ipos-of-south-eastern-coalfields-nlc-india-renewables-and-iifcl-in-fy27-14107298.html"
+                                         },
+                                         {
+                                             "title":  "Ashish Kacholia, Kamath brothers, Radhika Merchant get stakes in paint stock, shares rally 173% in year - Do you own it?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/ashish-kacholia-kamath-brothers-radhika-merchant-get-stakes-in-paint-stock-shares-rally-173-in-year-do-you-own-it-11797694451079.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods to revisit ₹965 cr share buyback terms after stock decline",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Let\u0027s go deeper on interest rates. The Reserve Bank has now raised its repo rate by three quarters of a percentage point in all, to six percent. October\u0027s increase was a quarter point, and December\u0027s was double that. SBI Research expects a pause until the Budget, with the central bank first shifting its stance from calibrated tightening to neutral. It also forecasts real growth of 7.7 percent this financial year, and 12 percent before adjusting for inflation.\n\nOn the Eighth Pay Commission, the recommendations are due in 2027. They cover about 48 and a half lakh employees and nearly 69 lakh pensioners. Morgan Stanley estimates the combined bill could rise by 10 to 20 percent, mostly through arrears. As for the question every employee is asking, whether the revision will count from the first of January 2026, the government has not confirmed a date.\n\nNow to trade. India\u0027s exports reached a record 863 billion dollars last financial year. But imports are growing too. The combined trade deficit for April to November widened to about 130 billion dollars. Moneycontrol\u0027s analysis suggests the new trade agreements could bring India\u0027s average import tariff down from six percent to five.\n\nThere is one loose end with Britain. The Finance Ministry is looking for a legally sound way to settle a dispute over the duty on bulk Scotch whisky. And ahead of the Budget, it\u0027s reviewing a proposal to double the import duty on solar ribbon, a component used in solar panels, from 5 percent to 10.\n\nOn the other side, there\u0027s the kitchen. Crisil says a home-cooked thali cost 11 percent more in November, with rice, pulses and onions all dearer. Sugar may go the other way. The Food Secretary expects prices to soften in the coming days, with India likely to import 20 to 30 lakh tonnes this season.",
+                         "stories":  [
+                                         {
+                                             "title":  "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/finance/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/articleshow/136871424.cms"
+                                         },
+                                         {
+                                             "title":  "Eighth Pay Commission may raise government salary, pension bill by up to 1% of GDP: Morgan Stanley",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/eighth-pay-commission-may-raise-government-salary-pension-bill-by-up-to-1-of-gdp-morgan-stanley/articleshow/136868833.cms"
+                                         },
+                                         {
+                                             "title":  "8th Pay Commission: Will salaries be revised from 1 January 2026? What should employees know about salary arrears now?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/8th-pay-commission-will-salaries-be-revised-from-1-january-2026-what-should-employees-know-about-salary-arrears-now-11797656297708.html"
+                                         },
+                                         {
+                                             "title":  "India trade wrap 2026: Record exports, rising imports, and tariff changes",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-trade-wrap-2026-record-exports-rising-imports-and-tariff-changes-126121900405_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s trade deals could bring weighted average import tariff down to 5% from 6%",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-trade-deals-could-bring-weighted-average-import-tariff-down-to-5-from-6-14106362.html"
+                                         },
+                                         {
+                                             "title":  "India weighs legal fix to address UK concerns over bulk Scotch whisky tariffs",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-weighs-corrigendum-to-resolve-bulk-scotch-whisky-dispute-with-uk-seeks-legally-tenable-solutions-14107275.html"
+                                         },
+                                         {
+                                             "title":  "Budget 2027: Finmin reviewing higher import duty on solar PV ribbon",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/budget/budget-2027-finmin-reviewing-higher-import-duty-on-solar-pv-ribbon-article-14106944.html"
+                                         },
+                                         {
+                                             "title":  "India likely to import 2-3 million tonnes sugar in 2026-27; prices to soften in coming days, says Food Secy",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/sugar-prices-to-soften-in-coming-days-as-imports-higher-output-boost-supplies-says-food-secy-14106322.html"
+                                         },
+                                         {
+                                             "title":  "Homecooked meals: Veg and non-veg thalis now cost 11% more as price of onions, rice and pulses push food expenses higher",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/homecooked-meals-veg-and-non-veg-thalis-now-cost-11-more-as-price-of-onions-rice-and-pulses-push-food-expenses-higher-11797653567796.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Oil first. A new account of the Strait of Hormuz disruption puts the cost to India at 41 billion dollars. Fuel stayed available, but the government and the state-run oil companies absorbed much of the financial shock. West Asia is still the thing to watch for crude this week. Moneycontrol says prices will depend on whether trouble at sea turns into a lasting loss of supply.\n\nIn America, an inflation reading is due this week, and it matters for gold as well as for shares. Christopher Wood of Jefferies has a warning here. He says investors shouldn\u0027t count on the Federal Reserve to rescue them if markets fall in 2027, because its chair, Kevin Warsh, may keep rates higher to fight stubborn inflation.\n\nWall Street ended last week with a three-day rally, but not everyone has had a good year. Nvidia is down about 24 percent in 2026, with export controls on China among the concerns.\n\nAnd in China, the big banks are trying again. Goldman Sachs, JPMorgan and Morgan Stanley got their 2026 forecasts wrong, and now see gains of up to 32 percent for the main China index next year. Hong Kong\u0027s listing boom, meanwhile, is losing steam, with 600 deals still waiting.",
+                         "stories":  [
+                                         {
+                                             "title":  "India rides out Hormuz oil shock through diplomacy, but pays $41 bn price",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html"
+                                         },
+                                         {
+                                             "title":  "US inflation test and West Asia tensions to drive commodities in Christmas-shortened week",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html"
+                                         },
+                                         {
+                                             "title":  "Greed and Fear: Don\u0027t fight the Fed! Jefferies\u0027 Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html"
+                                         },
+                                         {
+                                             "title":  "Nvidia stock down 24% in 2026: Why Wells Fargo, BOA, others are turning cautious despite seeing 42% upside",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nvidia-stock-down-24-in-2026-why-wells-fargo-boa-others-are-turning-cautious-despite-seeing-42-upside-11797731661540.html"
+                                         },
+                                         {
+                                             "title":  "Goldman Sachs, JPMorgan got Chinese stocks wrong in 2026. Here\u0027s what they predict for 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/goldman-sachs-jpmorgan-got-chinese-stocks-wrong-in-2026-here-s-what-they-predict-for-2027-14107703.html"
+                                         },
+                                         {
+                                             "title":  "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-11797733301597.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Now to your money. Higher rates are good news for savers. After the Reserve Bank\u0027s hikes, Suryoday Small Finance Bank tops Livemint\u0027s list of fixed deposits, at up to 8.25 percent for five years. Bank of Baroda has revised its 555-day deposit, which now pays up to 7.55 percent, though that top rate is for eligible super senior citizens.\n\nGold is near 1 lakh 25,800 rupees for ten grams, roughly 27 percent below its January peak. Kotak Neo remains positive over the long term, and projects a 19 percent gain by December 2027. Silver has been rougher, down around 34 percent this year. A professor at IIT Madras advises small investors to stay away from it, because the market is so much smaller and the swings so much sharper. And if you buy digital gold through a payment app, remember three things. You pay three percent GST, there\u0027s usually a gap between the buying and selling price, and you don\u0027t have the market regulator\u0027s protection.\n\nTwo safety stories. Cybercriminals allegedly took 92 crore rupees from accounts at Bank of Maharashtra belonging to the cricket board and the Maharashtra government. And State Bank of India is warning about fake reward points messages. They carry a link to a harmful app file that can expose your banking details.\n\nOn identity fraud, the Aadhaar authority has deactivated more than three crore numbers belonging to people who have died. And if you still want to update your email on the Aadhaar app for free, you have until the thirty-first of December.\n\nThere\u0027s a useful ruling for home buyers as well. A consumer commission in Kolkata has ordered a builder who missed the delivery date to refund 6 lakh 80 thousand rupees to a couple, return their documentation charges, and pay another 60,000 in compensation and legal costs.\n\nSo, what to watch. It\u0027s a four-day week, with markets closed on Friday for Christmas. On Tuesday, GAIL has the record date for its dividend of five rupees a share, and the first instalment of the C M Kamal Yojana goes out to 1.25 crore women. On Wednesday, it\u0027s Bosch, with a three for one bonus and a five for one split that together turn one share into twenty. Indian Oil\u0027s board will also consider an interim dividend this week. Add American inflation data and any news from West Asia, and there\u0027s enough to test that Nifty range. That\u0027s your Market Brief. Enjoy your Sunday.",
+                         "stories":  [
+                                         {
+                                             "title":  "Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/latest-fd-rates-after-rbi-rate-hike-earn-up-to-8-25-interest-public-private-banks-sfb-fixed-deposit-rates-compared-11797670595667.html"
+                                         },
+                                         {
+                                             "title":  "Bank of Baroda Golden Goal FD rates rise: What ₹5 lakh, ₹10 lakh and ₹20 lakh deposits can earn over 555 days right now",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-of-baroda-golden-goal-fd-rates-rise-what-5-lakh-10-lakh-and-20-lakh-deposits-can-earn-over-555-days-right-now-11797731738786.html"
+                                         },
+                                         {
+                                             "title":  "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-price-forecast-yellow-metal-hovers-at-low-of-1-25-lakh-amid-fed-rate-hike-risks-should-investors-remain-bullish-11797659432822.html"
+                                         },
+                                         {
+                                             "title":  "How falling gold prices could revive India\u0027s jewellery sales after months of weak demand",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/how-falling-gold-prices-could-revive-indias-jewellery-sales-after-months-of-weak-demand-11797663929827.html"
+                                         },
+                                         {
+                                             "title":  "Silver market is 15 times smaller than gold: IIT Madras professor explains why retail investors should avoid silver",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/silver-market-is-15-times-smaller-than-gold-iit-madras-professor-explains-why-retail-investors-should-avoid-silver-11797664878887.html"
+                                         },
+                                         {
+                                             "title":  "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html"
+                                         },
+                                         {
+                                             "title":  "Bank of Maharashtra cyber fraud: BCCI, Maharashtra accounts lose ₹92 crore; key lessons for bank customers explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-of-maharashtra-cyber-fraud-bcci-maharashtra-accounts-lose-92-crore-key-lessons-for-bank-customers-explained-11797711106444.html"
+                                         },
+                                         {
+                                             "title":  "SBI warns customers against fake reward points messages carrying malicious APK links: What you should know",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html"
+                                         },
+                                         {
+                                             "title":  "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals to prevent misuse of welfare, identity fraud",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-individuals-to-prevent-identity-fraud-misuse-welfare-benefits-11797660737650.html"
+                                         },
+                                         {
+                                             "title":  "Builder fails to deliver flat on time: How a Kolkata couple secured refund and compensation through consumer commission",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/builder-fails-to-deliver-flat-on-time-how-a-kolkata-couple-secured-refund-and-compensation-through-consumer-commission-11797732326575.html"
+                                         },
+                                         {
+                                             "title":  "60 lakh users update email IDs for free on Aadhaar App; UIDAI\u0027s ₹75 fee waiver ends on 31 December: Step-by-step guide",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/60-lakh-users-update-email-ids-for-free-on-aadhaar-app-uidais-75-fee-waiver-ends-on-31-december-step-by-step-guide-11797651614843.html"
+                                         },
+                                         {
+                                             "title":  "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html"
+                                         },
+                                         {
+                                             "title":  "Bonus + split: This Auto ancillary stock to turn 1 share into 20 after 168% 3-year return; Check record date and ratio",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/bonus-split-this-auto-ancillary-stock-to-turn-1-share-into-20-after-168-3-year-return-check-record-date-and-ratio-11797664606763.html"
+                                         },
+                                         {
+                                             "title":  "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html"
+                                         },
+                                         {
+                                             "title":  "CM Kamal Yojana: Modi to transfer first instalment of ₹10,000 to 1.25 crore women on December 22",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/cm-kamal-yojana-modi-to-transfer-first-instalment-of-10-000-to-1-25-crore-women-on-december-22-11797684056885.html"
+                                         },
+                                         {
+                                             "title":  "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html"
+                                         },
+                                         {
+                                             "title":  "US inflation test and West Asia tensions to drive commodities in Christmas-shortened week",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
