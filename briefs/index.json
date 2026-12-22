@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-22",
+                       "edition":  "Morning",
+                       "headline":  "Bank stocks slide, Adani block deal, and core growth hits a six-month low"
+                   },
+                   {
                        "date":  "2026-12-21",
                        "edition":  "Morning",
                        "headline":  "Oil above 90 dollars, Parliament reconvenes, and a short week begins"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-08",
                        "edition":  "Morning",
                        "headline":  "Rate-hike debate rages as inflation seen at 6.3 percent; Oyo IPO on Friday"
-                   },
-                   {
-                       "date":  "2026-12-07",
-                       "edition":  "Morning",
-                       "headline":  "Rate hike fallout, a 9,850-crore IPO week and the Fed ahead"
                    }
                ]
 }

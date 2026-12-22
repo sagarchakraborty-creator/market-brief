@@ -1,0 +1,335 @@
+{
+    "date":  "2026-12-22",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-22T08:55:00+05:30",
+    "headline":  "Bank stocks slide, Adani block deal, and core growth hits a six-month low",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Tuesday, the twenty-second of December, and here is your Market Brief.\n\nThree things matter most today. First, bank shares took a beating on Monday. State-run lenders led the fall, on cyber fraud worries and a proposal to let more foreign money into public sector banks. Second, a big sale in Adani Enterprises. GQG Partners and Goldman Sachs sold shares worth around 6,700 crore rupees, and the stock fell five percent. And third, the economy sent a softer signal. Growth in the eight core industries slowed to 4.5 percent in November, a six-month low.\n\nThis morning, the GIFT Nifty points to a mildly positive start, after a fourth straight day of gains on Wall Street.",
+                         "stories":  [
+                                         {
+                                             "title":  "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html"
+                                         },
+                                         {
+                                             "title":  "GQG Partners, Goldman Sachs offload Adani Enterprises shares worth Rs 6,702 crore",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gqg-partners-goldman-sachs-offload-adani-enterprises-shares-worth-rs-6-702-crore-14108668.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s core sector growth falls to six-month low of 4.5% in November",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-core-sector-growth-falls-to-six-month-low-of-4-5-in-november-14108605.html"
+                                         },
+                                         {
+                                             "title":  "Indian shares eye positive start, but caution persists with crude at $90",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/indian-shares-eye-positive-start-but-caution-persists-with-crude-at-90-11797906647642.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed on Monday. The Sensex fell 377 points to 83,277. The Nifty ended at 25,562, as banks and metals saw profit booking.\n\nBanks were the story. The Nifty Bank index dropped about 1.6 percent to 62,906, its steepest daily fall in a month. The public sector bank index fell more than four percent, and all twelve of its members ended in the red. Bank of India, Punjab National Bank, Union Bank and Indian Bank lost up to six percent. Bank of Maharashtra slid six percent after disclosing a cyber fraud of about 92.5 crore rupees from institutional accounts, though it says it sees no material impact. Over the last six sessions, the public sector bank index is down seven percent.\n\nAdani Enterprises closed at 2,265 rupees, down five percent, its lowest close since April. GQG Partners sold a stake worth about one billion dollars. On the other side, SBI Mutual Fund, ICICI Prudential, HDFC Asset Management and BlackRock were among the buyers.\n\nOther big movers. IIFL Finance plunged about twelve percent over a proposed income tax penalty of 9,292 crore rupees, though the Bombay High Court has stayed proceedings until the tribunal rules. Narayana Hrudayalaya fell nearly thirteen percent after Viren Prasad Shetty stepped down as Executive Vice Chairman. Capri Global dropped ten percent after a share sale to institutions. And Patanjali Foods fell five percent as it revisits the terms of its 965 crore rupee buyback.\n\nThere were bright spots. The defence index hit a new high, up fourteen percent in a month. Belrise Industries jumped around fifteen percent after agreeing to buy the Spanish aerostructures maker AE Group for about 900 crore rupees. Affle rose nine percent, and Nazara Technologies gained six percent even as its promoters sold a 2.4 percent stake. Also, the Sensex rejig took effect, with Shriram Finance replacing Trent.\n\nFor today, analysts quoted by Moneycontrol see support for the Nifty at 25,450 to 25,500, then 25,300 and 25,000. On the upside, they watch 25,800 and 26,000. The GIFT Nifty was at 25,625 early this morning.",
+                         "stories":  [
+                                         {
+                                             "title":  "Patanjali Foods among 7 stocks that hit 52-week low and slipped up to 24% in a month",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/patanjali-foods-among-7-stocks-that-hit-52-week-low-and-slipped-up-to-24-in-a-month/slideshow/136921105.cms"
+                                         },
+                                         {
+                                             "title":  "Cyber fears, credit worries drag PSB shares lower; PSU Bank index falls",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+                                         },
+                                         {
+                                             "title":  "Bank of Maharashtra tanks 6% on ₹92-cr cyber fraud; sees no material impact",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/bank-of-maharashtra-share-tanks-6-on-92-cr-cyber-fraud-sees-no-material-impact-126122100386_1.html"
+                                         },
+                                         {
+                                             "title":  "GQG Partners offloads $1 bn stake in Adani Enterprises amid stock decline",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/gqg-partners-offloads-1-bn-stake-in-adani-enterprises-amid-stock-decline-126122100413_1.html"
+                                         },
+                                         {
+                                             "title":  "IIFL Finance shares plunge 12.3% amid ₹9,292 crore tax penalty concerns",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html"
+                                         },
+                                         {
+                                             "title":  "Narayana Hrudayalaya share price tanks 13% on top-level exit",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/narayana-hrudayalaya-share-price-tanks-13-top-level-exit-time-to-buy-the-dip-or-stay-away-check-key-levels-11797848306386.html"
+                                         },
+                                         {
+                                             "title":  "Patanjali Foods shares fall 5% as company revisits ₹965 crore buyback terms",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/patanjali-foods-shares-fall-5-as-company-revisits-965-crore-buyback-terms-126122100360_1.html"
+                                         },
+                                         {
+                                             "title":  "Nifty India Defence index rallies 14% in 1 month, hits new high; here\u0027s why",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html"
+                                         },
+                                         {
+                                             "title":  "This small-cap auto stock surged 210% since listing; aerospace acquisition adds a new growth engine",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/this-small-cap-auto-stock-surged-210-since-listing-aerospace-acquisition-adds-a-new-growth-engine-good-time-to-buy-11797853180418.html"
+                                         },
+                                         {
+                                             "title":  "Nazara Technologies promoters sell 2.42% stake after founder Nitish Mittersain, chairman Vikash Mittersain resign from board",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nazara-technologies-promoters-sell-2-42-stake-after-founder-nitish-mittersain-chairman-vikash-mittersain-resign-from-board-14108733.html"
+                                         },
+                                         {
+                                             "title":  "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html"
+                                         },
+                                         {
+                                             "title":  "Trade Setup for December 22: Top 15 things to know before the opening bell",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-setup-for-december-22-top-15-things-to-know-before-the-opening-bell-14108737.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "To the primary market, where it\u0027s a busy Christmas week. Six issues across the main board and the small and medium enterprise platform open this week, together seeking about 4,089 crore rupees.\n\nThe big one is Sagar Defence. It raised 1,508 crore rupees from anchor investors, with Abakkus and Tata Mutual Fund taking part despite questions over conflicts of interest. The issue combines 1,200 crore rupees of new shares with promoters selling shares worth about 2,210 crore rupees. Livemint notes an order book of 890 crore rupees and a fast-growing unmanned systems market, but flags high valuations and negative cash flows.\n\nSupreet Chemicals opens its 400 crore rupee issue today, closing on the twenty-fourth, after raising 120 crore rupees from anchors. Krishna Buildspace also raised over 40 crore rupees from anchors.\n\nCarlsberg India\u0027s 3,673 crore rupee issue was subscribed nearly 65 times, with institutions bidding 178 times. Allotment is today, and listing is set for the twenty-fourth.\n\nIn the pipeline, the insurer Acko plans an issue with 1,250 crore rupees of new shares, with Lightspeed and Amazon among the sellers. Acko posted a loss of 144 crore rupees in the first half of this financial year. The government expects listings of South Eastern Coalfields, NLC India Renewables and IIFCL by March. And bankers told Livemint that issues could raise more than 2 lakh crore rupees in 2027, led by smaller, profitable companies.\n\nOne more deal. The government\u0027s sale of a 60.72 percent stake in IDBI Bank, a 52,878 crore rupee transaction, now awaits scrutiny of the winning bidder by the Reserve Bank, with no closing date fixed yet.",
+                         "stories":  [
+                                         {
+                                             "title":  "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
+                                         },
+                                         {
+                                             "title":  "Sagar Defence raises Rs 1,508 crore via anchor book; Abakkus, Tata Mutual Fund participate despite conflict-of-interest concerns",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/sagar-defence-raises-rs-1-508-crore-via-anchor-book-abakkus-tata-mutual-fund-participate-despite-conflict-of-interest-concerns-14108778.html"
+                                         },
+                                         {
+                                             "title":  "Sagar Defence IPO: Can its technology justify a premium valuation?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html"
+                                         },
+                                         {
+                                             "title":  "Supreet Chemicals IPO: Company raises Rs 120 crore from anchor investors ahead of Rs 400-crore public issue",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-company-raises-rs-120-crore-from-anchor-investors-ahead-of-rs-400-crore-public-issue-14108782.html"
+                                         },
+                                         {
+                                             "title":  "Krishna Buildspace mobilises over Rs 40 crore from anchor investors ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/krishna-buildspace-mobilises-over-rs-40-crore-from-anchor-investors-ahead-of-ipo-14108690.html"
+                                         },
+                                         {
+                                             "title":  "Carlsberg India\u0027s ₹3,672-crore IPO has its allotment on 22 Dec",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html"
+                                         },
+                                         {
+                                             "title":  "Acko\u0027s IPO to include Rs 1,250 crore fresh issue; Lightspeed, Amazon among sellers",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/technology/acko-s-ipo-to-include-rs-1-250-crore-fresh-issue-varun-dua-lightspeed-amazon-among-sellers-article-14108800.html"
+                                         },
+                                         {
+                                             "title":  "Acko posts Rs 144-crore loss in H1 FY27; general insurance arm stays profitable",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/technology/acko-posts-rs-144-crore-loss-in-h1-fy27-general-insurance-arm-stays-profitable-article-14108818.html"
+                                         },
+                                         {
+                                             "title":  "Govt expects IPOs of South Eastern Coalfields, NLC India Renewables and IIFCL in FY27",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/govt-expects-ipos-of-south-eastern-coalfields-nlc-india-renewables-and-iifcl-in-fy27-14107298.html"
+                                         },
+                                         {
+                                             "title":  "IPO boom may hit ₹2 trillion in 2027, minus mega deals",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/ipo-boom-may-hit-2-trillion-in-2027-minus-mega-deals-11797576855766.html"
+                                         },
+                                         {
+                                             "title":  "IDBI Bank disinvestment awaits RBI scrutiny; closure timeline yet to be firmed up",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/idbi-bank-disinvestment-awaits-rbi-scrutiny-closure-timeline-yet-to-be-firmed-up-14107294.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and a busy day in Parliament.\n\nCore sector growth slowed sharply to 4.5 percent in November, from a revised 11.6 percent in October. Eight of the nine sectors lost momentum. Cement output contracted, and fertiliser production fell by double digits for a third month in a row.\n\nFinance Minister Nirmala Sitharaman tabled the first batch of supplementary demands for this financial year. The government wants approval for gross extra spending of about 1.58 lakh crore rupees, of which around 1.10 lakh crore rupees is net cash outgo. That includes around 21,800 crore rupees for fertilisers, over 30,000 crore rupees for renewable energy schemes and about 13,700 crore rupees for defence.\n\nShe also tabled three bills to amend the Goods and Services Tax law. They follow the October Council meeting, and aim to simplify compliance and cut disputes rather than change rates. Separately, a banking governance bill proposes raising the foreign investment ceiling in public sector banks to 49 percent. It requires a woman independent director, and Reserve Bank approval for anyone buying five percent or more.\n\nOn tax collections, net direct taxes are up twelve percent so far this financial year, at about 19 lakh crore rupees. Advance tax is up over fourteen percent, to 9.01 lakh crore rupees.\n\nThe finance ministry told Parliament that more than forty crude suppliers and forex reserves of 698.6 billion dollars will help cushion the West Asia shock. But oil marketing companies lost 88,153 crore rupees on petrol and diesel between April and November. The government has also set up a panel on the drought in Maharashtra, and has restricted the use of sugar for ethanol to protect food supplies.\n\nOne more worry for exporters. Basmati rice exporters are weighing legal options after new American farm legislation lists basmati as a priority term, which they fear threatens its geographical identity.",
+                         "stories":  [
+                                         {
+                                             "title":  "Core sector growth hits 6-month low of 4.5% in Nov on broad-based slowdown",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/core-sector-growth-rises-to-4-5-in-november-slows-from-october-s-11-6-126122100824_1.html"
+                                         },
+                                         {
+                                             "title":  "Govt seeks Parliamentary nod for additional spending of ₹1.10 trn for FY27",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/govt-seeks-parliamentary-nod-for-additional-spending-of-1-10-trn-for-fy27-126122100599_1.html"
+                                         },
+                                         {
+                                             "title":  "Centre seeks Parliament nod for ₹1.10 trillion additional spending in FY27",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html"
+                                         },
+                                         {
+                                             "title":  "FM Sitharaman tables three GST amendment bills in Lok Sabha to simplify tax compliance",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms"
+                                         },
+                                         {
+                                             "title":  "Winter Session of Parliament: Banking governance reforms bill proposes raising FDI ceiling in PSBs to 49%, mandates woman independent director",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/winter-session-of-parliament-banking-governance-reforms-bill-proposes-raising-fdi-ceiling-in-psbs-to-49-mandates-woman-independent-director-14107382.html"
+                                         },
+                                         {
+                                             "title":  "Net direct tax collection up 12% to Rs 19 lakh crore in FY27 so far",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/net-direct-tax-collection-up-12-to-rs-19-lakh-crore-in-fy27-so-far-14107172.html"
+                                         },
+                                         {
+                                             "title":  "India banks on 40-plus crude suppliers, $698.6 billion forex reserves to cushion West Asia shock: FinMin",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-banks-on-40-plus-crude-suppliers-698-6-billion-forex-reserves-to-cushion-west-asia-shock-finmin-14108617.html"
+                                         },
+                                         {
+                                             "title":  "OMCs suffer Rs 88,153-crore losses on petrol, diesel sales in April-November 2026: Centre tells Rajya Sabha",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/omcs-suffer-rs-88-153-crore-losses-on-petrol-diesel-sales-in-april-november-2026-centre-tells-rajya-sabha-14108598.html"
+                                         },
+                                         {
+                                             "title":  "Govt has set up high-level panel to assess drought situation in Maharashtra; monitoring inflationary pressures: FM informs LS",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/govt-has-set-up-high-level-panel-to-assess-drought-situation-in-maharashtra-monitoring-inflationary-pressures-fm-informs-ls-14108614.html"
+                                         },
+                                         {
+                                             "title":  "Basmati rice industry weighs legal options as US law threatens identity",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/basmati-rice-industry-weighs-legal-options-as-us-law-threatens-identity-126122101054_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, Wall Street extended its rally. The Dow rose 225 points to 49,800. The S and P 500 gained about two-thirds of a percent to 7,349, and the Nasdaq rose half a percent to 25,017. That\u0027s a fourth straight day of gains, as spending plans from tech giants revived the artificial intelligence trade after a December selloff. Alphabet rose nearly four percent and Microsoft over two percent. Anthropic shares bucked the trend, falling as investors booked profits after a 33 percent run ahead of its entry into the Nasdaq 100.\n\nAsia is weaker this morning. The broad index of Asia-Pacific shares outside Japan was down 0.8 percent, as new American curbs on chip exports to China revived worries over the AI trade.\n\nOil is steady but high. Brent is around 90.7 dollars a barrel, as attacks near the Strait of Hormuz are offset by higher Saudi exports. Gold steadied early today after touching a nearly three-week low on Monday, when it fell as much as 1.2 percent to about 3,613 dollars an ounce. Traders are waiting for American inflation data this week for clues on Federal Reserve rates. And Bitcoin is around 45,000 dollars, with sentiment described as extreme fear.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals positive start; US markets gain, Asian markets trade lower",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-22-12-2026-alpha-liveblog-14108814.html"
+                                         },
+                                         {
+                                             "title":  "Markets rally as AI stocks rebound after December selloff; investors shrug off US chip export curbs on China",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/markets-rally-as-ai-stocks-rebound-after-december-selloff-investors-shrug-off-us-chip-export-curbs-on-china-14108745.html"
+                                         },
+                                         {
+                                             "title":  "US markets today: Why did Anthropic stock plunge 4% while Nvidia, Broadcom and other AI stocks rallied? Explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-anthropic-stock-plunge-4-while-nvidia-broadcom-and-other-ai-stocks-rallied-explained-11797905366888.html"
+                                         },
+                                         {
+                                             "title":  "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/anthropic-sinks-as-investors-sell-nasdaq-100-inclusion-rally-11797890203246.html"
+                                         },
+                                         {
+                                             "title":  "Asian shares drift as US chip curbs revive concerns over AI trade",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/asian-shares-drift-as-us-chip-curbs-revive-concerns-over-ai-trade-126122200074_1.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices steady as Hormuz attacks offset by higher Saudi crude exports",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-steady-as-hormuz-attacks-offset-by-higher-saudi-crude-exports-126122200073_1.html"
+                                         },
+                                         {
+                                             "title":  "Gold falls ahead of US inflation data as traders assess Fed\u0027s 2027 rate outlook",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/gold-falls-ahead-of-us-inflation-data-as-traders-assess-fed-s-2027-rate-outlook-14108786.html"
+                                         },
+                                         {
+                                             "title":  "Commodity Corner: Oil prices steady, gold stabilises as investors await US inflation data",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/commodities/commodity-corner-oil-prices-steady-gold-stabilises-as-investors-await-us-inflation-data-14108557.html"
+                                         },
+                                         {
+                                             "title":  "Bitcoin price above $45,000 today: Is there confirmed recovery in crypto markets?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/cryptocurrency/bitcoin-price-above-45-000-level-today-is-there-confirmed-recovery-in-crypto-markets-heres-what-experts-say-11797845104881.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "An update on the India-US trade deal you\u0027re following. On Monday, Commerce Minister Piyush Goyal told the Rajya Sabha that the American, European Union and Canadian agreements together open markets worth more than 60 trillion dollars, nearly half of world output, while protecting vulnerable sectors. He also called for overseas offices and about a thousand people across districts to help businesses actually use the deals.",
+                         "stories":  [
+                                         {
+                                             "title":  "Three trade deals to open access to $60 trillion market: Piyush Goyal",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/three-trade-deals-to-open-access-to-60-trillion-market-piyush-goyal-126122100615_1.html"
+                                         },
+                                         {
+                                             "title":  "Piyush Goyal calls for overseas offices, 1,000 people across districts to push FTA use",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/economy/trade-economy/piyush-goyal-calls-for-overseas-offices-1-000-people-across-districts-to-push-fta-use-14108602.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money.\n\nAn investor warning first. The Securities and Exchange Board of India has cautioned against unregulated fractional real estate platforms. It says they fall outside its rules for real estate investment trusts, so investors would have no access to its grievance system in a dispute. It suggests registered trusts and small and medium trusts instead. In related news, the Central Bureau of Investigation has booked a suspended senior SEBI official and two others over an alleged multi-crore bribe to influence a review of a public issue.\n\nIf you have a gold loan, take note. With gold prices falling, margin calls from state-run banks have jumped two and a half times in six months, with Tamil Nadu, Telangana and Odisha making up 71 percent of the cases. The Finance Minister has urged lenders to give borrowers reasonable time before auctioning pledged jewellery.\n\nOn deposits, Punjab National Bank\u0027s 444-day deposit now pays 6.85 percent, 7.35 percent for senior citizens and 7.45 percent for those over eighty. By comparison, the five-year Post Office time deposit pays 7.5 percent, against 6.05 percent on SBI\u0027s five-year tax-saving deposit.\n\nTwo smaller items. Aditya Birla Sun Life Pension Fund has launched NPS Swasthya, with family health cover of up to 30 lakh rupees. And a consumer court has ordered SBI Life and Bharat Electronics to pay a retiree ten years of pension shortfall, after he was paid 63 rupees a month less than promised.\n\nThat\u0027s the brief. Today, watch whether the Nifty holds 25,450 to 25,500 after Monday\u0027s slide, how bank shares behave after their fall, and the Sagar Defence and Supreet Chemicals issues as they open. Carlsberg India\u0027s allotment is due, and the American inflation data later this week will steer gold and global markets. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "Sebi warns investors against unregulated fractional real estate platforms",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-warns-investors-against-unregulated-fractional-real-estate-platforms-126122100727_1.html"
+                                         },
+                                         {
+                                             "title":  "SEBI cautions investors against unregulated fractional real estate investment platforms",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sebi-cautions-investors-against-unregulated-fractional-real-estate-investment-platforms-14108673.html"
+                                         },
+                                         {
+                                             "title":  "CBI books suspended SEBI official, two others over \u0027multi-crore bribery\u0027",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html"
+                                         },
+                                         {
+                                             "title":  "Gold loan margin calls jump 2.5 times in 6 months as state-run banks seek more collateral",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/commodities/gold/gold-loan-margin-calls-jump-2-5-times-in-6-months-as-state-run-banks-seek-more-collateral-14108528.html"
+                                         },
+                                         {
+                                             "title":  "Gold loan auctions: \u0027Give borrowers reasonable time\u0027, Finance Minister Sitharaman urges lenders amid falling asset price",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/gold-loan-auctions-give-borrowers-reasonable-time-finance-minister-nirmala-sitharaman-urge-lenders-bank-asset-price-fall-11797836471184.html"
+                                         },
+                                         {
+                                             "title":  "PNB\u0027s 444-day FD: Who is eligible? What are withdrawal rules; check interest offered as new rates take effect",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html"
+                                         },
+                                         {
+                                             "title":  "Bank FD vs Post Office TD: Where will your ₹5 lakh investment grow faster? Interest rate comparison",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-fd-vs-post-office-td-where-will-your-rs-5-lakh-investment-grow-faster-interest-rate-comparison-11797849448876.html"
+                                         },
+                                         {
+                                             "title":  "Aditya Birla SL Pension Fund launches NPS Swasthya with ₹30 lakh health cover; eligibility and benefits explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/aditya-birla-sl-pension-fund-launches-nps-swasthya-with-30-lakh-health-cover-eligibility-and-benefits-explained-11797871576054.html"
+                                         },
+                                         {
+                                             "title":  "BEL retiree gets ₹63 less than promised pension; consumer court orders SBI Life, BEL to pay 10 years\u0027 dues",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/bel-retiree-gets-63-less-than-promised-pension-consumer-court-orders-sbi-life-bel-to-pay-10-years-dues-11797848944172.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
