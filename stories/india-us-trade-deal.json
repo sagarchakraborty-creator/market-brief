@@ -2,10 +2,10 @@
     "slug":  "india-us-trade-deal",
     "title":  "The India–US trade deal",
     "started":  "2025-02-13",
-    "updatedAt":  "2026-12-22T08:50:00+05:30",
+    "updatedAt":  "2026-12-23T08:46:04+05:30",
     "status":  "active",
-    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent, including a penalty over Russian oil. In February 2026, the two sides agreed a framework for an interim deal, and Washington cut its tariff to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase. Eligible Indian goods are set to face 17 percent, farm and dairy stay protected, and exact tariffs await the American probe. A day later, Piyush Goyal said the 500 billion dollar buying plan is an intent, not a binding promise. The wider market shrugged at first, and seafood exporters asked for clarity. But on the eighteenth, drug makers rallied as tariff worries eased, and Goyal said India\u0027s interests are fully protected. On the twenty-first, Goyal told the Rajya Sabha that the American, European and Canadian deals together open markets worth more than 60 trillion dollars.",
-    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the legal steps before signing. Also watch whether Washington accepts India\u0027s reading of the 500 billion dollar buying plan, how seafood duties compare with Ecuador\u0027s, and whether the US Congress takes up H-1B visas early next year, as the US-India Strategic Partnership Forum\u0027s Mukesh Aghi expects.",
+    "summary":  "India and the United States began work on a trade agreement in February 2025, aiming to more than double two-way trade to 500 billion dollars by 2030. By August 2025, American tariffs on most Indian goods had reached 50 percent. A framework in February 2026 cut that to 18 percent. Weeks later, the US Supreme Court struck down those tariffs, and a new American probe into excess industrial capacity put the signing on hold.\n\nOn the fourteenth of December at the G20 in Miami, Prime Minister Modi and President Trump announced the substantial conclusion of the first phase. Eligible Indian goods are set to face 17 percent, with farm and dairy protected, but exact tariffs await the American probe. Piyush Goyal says the 500 billion dollar buying plan is an intent, not a binding promise. On the twenty-second, the Global Trade Research Initiative estimated that about 40 percent of India\u0027s exports to the US would escape the extra tariffs, while about 53 percent would face the 17 percent duty.",
+    "watch":  "Watch for the final tariff schedule once the US completes its excess-capacity probe, which an official said could take two to three months, and for the legal steps before signing. It will show whether the think tank\u0027s estimate of 40 percent exempt holds. Also watch how India\u0027s duties compare with those of rival exporters, and whether Washington accepts India\u0027s reading of the 500 billion dollar buying plan.",
     "timeline":  [
                      {
                          "date":  "2025-02-13",
@@ -778,7 +778,7 @@
                      {
                          "date":  "2026-12-21",
                          "title":  "Goyal briefs Parliament on the three deals",
-                         "text":  "On Monday, the twenty-first of December, Commerce Minister Piyush Goyal made a statement in the Rajya Sabha on the American, European Union and Canadian agreements. He said together they open access to markets worth more than 60 trillion dollars, nearly half of world output, while protecting vulnerable sectors. He also called for overseas offices and about a thousand people across districts to help businesses use the deals. In the Lok Sabha, External Affairs Minister S Jaishankar said the pacts have expanded India's political goodwill.",
+                         "text":  "On Monday, the twenty-first of December, Commerce Minister Piyush Goyal made a statement in the Rajya Sabha on the American, European Union and Canadian agreements. He said together they open access to markets worth more than 60 trillion dollars, nearly half of world output, while protecting vulnerable sectors. He also called for overseas offices and about a thousand people across districts to help businesses use the deals. In the Lok Sabha, External Affairs Minister S Jaishankar said the pacts have expanded India\u0027s political goodwill.",
                          "sources":  [
                                          {
                                              "title":  "Three trade deals to open access to $60 trillion market: Piyush Goyal",
@@ -796,9 +796,31 @@
                                              "link":  "https://www.moneycontrol.com/news/economy/trade-economy/piyush-goyal-calls-for-overseas-offices-1-000-people-across-districts-to-push-fta-use-14108602.html"
                                          },
                                          {
-                                             "title":  "FTAs have expanded India's political goodwill, Jaishankar tells Lok Sabha",
+                                             "title":  "FTAs have expanded India\u0027s political goodwill, Jaishankar tells Lok Sabha",
                                              "source":  "Business Standard",
                                              "link":  "https://www.business-standard.com/economy/news/india-trade-deals-eu-us-fta-jaishankar-lok-sabha-parliament-winter-session-126122100566_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "date":  "2026-12-22",
+                         "title":  "Think tank counts the winners and losers",
+                         "text":  "On Tuesday, the twenty-second of December, the Global Trade Research Initiative estimated that about 40 percent of India\u0027s exports to the US would be exempt from the additional tariffs, while about 53 percent would face the 17 percent duty on top of standard tariffs. Another seven percent may face separate security duties. It said India would still face higher tariffs than 52 economies, including competing nations. In the Lok Sabha, Commerce Minister Piyush Goyal said the pacts with the US, the European Union and Canada also aim to secure advanced machinery, energy products and critical minerals.",
+                         "sources":  [
+                                         {
+                                             "title":  "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms"
+                                         },
+                                         {
+                                             "title":  "40% of India\u0027s exports may be exempted from US additional tariffs: GTRI",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/40-of-india-s-exports-may-be-exempted-from-us-additional-tariffs-gtri-126122200613_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s new trade pacts to diversify critical imports, strengthen supply chains: Piyush Goyal in Lok Sabha",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/economy/trade-economy/india-s-new-trade-pacts-to-diversify-critical-imports-strengthen-supply-chains-piyush-goyal-in-lok-sabha-14109474.html"
                                          }
                                      ]
                      }
