@@ -1,0 +1,329 @@
+{
+    "date":  "2026-12-24",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-24T09:47:00+05:30",
+    "headline":  "UPI merchant fee on hold, Franklin wins at tribunal, Carlsberg lists today",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning. It\u0027s Thursday, the twenty-fourth of December, and here is your Market Brief.\n\nThree things matter most today. First, the government has put the planned merchant charge on large UPI payments on hold, and there is no new date. Payment company shares are falling on it this morning. Second, Franklin Templeton has won a big round against the market regulator. The appeals tribunal has set aside an order to refund 512 crore rupees. And third, the mood overseas has turned. Wall Street rallied overnight, and oil fell more than three percent, after President Trump ruled out immediate action against Iran.\n\nEven so, our own market has started lower. The Sensex opened about 220 points down, at 82,745, and the Nifty slipped to around 25,434.",
+                         "stories":  [
+                                         {
+                                             "title":  "Relief for merchants? UPI MDR rollout for transactions above ₹2,000 put on hold; no fresh date announced yet",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/relief-for-merchants-upi-mdr-rollout-for-transactions-above-rs-2-000-put-on-hold-no-fresh-date-announced-yet-11798046480519.html"
+                                         },
+                                         {
+                                             "title":  "SAT sets aside Sebi\u0027s ₹512 cr refund order against Franklin Templeton",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
+                                         },
+                                         {
+                                             "title":  "US stocks rally as Nvidia rebounds, China trade truce extended",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-rally-as-nvidia-rebounds-china-trade-truce-extended-14110474.html"
+                                         },
+                                         {
+                                             "title":  "Sensex Today | Stock Market LIVE Updates: Sensex down 150 pts, Nifty at 25,450; One Mobikwik, Pine Labs drop 4% as MDR decision deferred",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-24-12-2026-alpha-liveblog-14110502.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed on Wednesday. After Tuesday\u0027s sharp swings, it was a calmer day. The Nifty ended at 25,526, up about 60 points. The Sensex finished near 82,965, a gain of a little over 130 points. The broader market was mixed. Wednesday\u0027s figures for foreign and domestic fund flows were not in this morning\u0027s reports, so I\u0027ll leave those out.\n\nThe action was in individual stocks. Electric bus makers had a big day. JBM Auto and Olectra Greentech rose by as much as twenty percent, on news that the Delhi government plans to bring in 6,130 electric buses. Solar shares, which have been battered for months, gained between three and ten percent. The government said the rooftop solar portal will start taking applications again in January. And Vedanta Aluminium rose nearly three percent, after announcing its 3,400 crore rupee buyback.\n\nThis morning, Max Healthcare, Apollo Hospitals and InterGlobe Aviation were among the early gainers. Bharti Airtel, Hindustan Unilever and Trent were among the losers. MobiKwik and Pine Labs were down about four percent, on that UPI decision.\n\nOn levels, analysts quoted by Moneycontrol say the Nifty needs a sustained move above 25,600 to signal a recovery. On the way down, they see Tuesday\u0027s low as the key support.\n\nAnd a step back, as the year ends. The Sensex and Nifty are down about three percent in 2026. Foreign investors have pulled more than 10,000 crore rupees out of each of six sectors, including power, oil and autos. Looking ahead, the brokerage Emkay has a target of 29,500 for the Nifty by December 2027, about fifteen percent higher. Sharekhan is more modest. It expects equity returns of ten to twelve percent next year, driven by earnings.",
+                         "stories":  [
+                                         {
+                                             "title":  "Indian shares may open lower as US inflation data reinforces Fed rate hike bets",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html"
+                                         },
+                                         {
+                                             "title":  "Sensex Today | Stock Market LIVE Updates: Sensex down 150 pts, Nifty at 25,450; One Mobikwik, Pine Labs drop 4% as MDR decision deferred",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-24-12-2026-alpha-liveblog-14110502.html"
+                                         },
+                                         {
+                                             "title":  "Technical Outlook: Nifty needs sustained move above 25,600 to signal near-term recovery, say analysts",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-outlook-nifty-needs-sustained-move-above-25-600-to-signal-near-term-recovery-say-analysts-14110263.html"
+                                         },
+                                         {
+                                             "title":  "Electric bus makers surge: JBM Auto, Olectra Greentech shares rise up to 20% as Delhi govt plans to induct 6,130 units",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/electric-bus-makers-surge-jbm-auto-olectra-greentech-shares-rise-up-to-20-as-delhi-govt-plans-to-induct-6-130-units-14110093.html"
+                                         },
+                                         {
+                                             "title":  "JBM Auto, Olectra shares rally up to 19% in a weak market on high volumes",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/jbm-auto-olectra-shares-rally-up-to-19-in-a-weak-market-on-high-volumes-126122300528_1.html"
+                                         },
+                                         {
+                                             "title":  "IREDA, Waaree to Premier Energies: What led to 3-10% rise in solar stocks?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/ireda-waaree-to-premier-energies-what-led-to-3-10-rise-in-solar-stocks-126122300566_1.html"
+                                         },
+                                         {
+                                             "title":  "Vedanta Aluminium shares surge nearly 3% on ₹3,400-crore buyback bonanza",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/vedanta-aluminium-shares-surge-nearly-3-on-3-400-crore-buyback-bonanza-126122300288_1.html"
+                                         },
+                                         {
+                                             "title":  "Trade Spotlight: How should you trade Urban Company, eClerx Services, Medanta, Aegis Logistics, Jyoti CNC Automation, and others on December 24?",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/trade-spotlight-how-should-you-trade-urban-company-eclerx-services-medanta-aegis-logistics-jyoti-cnc-automation-and-others-on-december-24-14110547.html"
+                                         },
+                                         {
+                                             "title":  "Multibagger stocks: Sensex, Nifty down 3% but these 10 stocks rallied up to 430% in 2026. Do you own any?",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms"
+                                         },
+                                         {
+                                             "title":  "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/fiis-withdraw-over-rs-10000-crore-each-from-6-sectors-in-cy26-power-oil-and-auto-among-them/slideshow/136975039.cms"
+                                         },
+                                         {
+                                             "title":  "Emkay sees 15% upside in Nifty by December 2027, sets target at 29,500",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/emkay-sees-15-upside-in-nifty-by-december-2027-sets-target-at-29-500-126122300467_1.html"
+                                         },
+                                         {
+                                             "title":  "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "To the primary market, where the big name today is Carlsberg India. The brewer makes its stock market debut this morning. Its issue, worth about 398 million dollars, was subscribed nearly 65 times. HDFC Securities has already started coverage with a buy rating, and sees 41 percent upside from the issue price. Business Standard says other liquor makers are preparing to follow it to the market.\n\nWednesday\u0027s debut was much quieter. Svatantra Microfin, the lender founded by Ananya Birla, listed at a premium of just 1.8 percent on the National Stock Exchange. It had raised 2,115 crore rupees, and the issue was subscribed 2.45 times.\n\nAmong the open issues, Krishna Buildspace was subscribed just over once by the end of its second day, with retail investors leading. And a reminder for your calendar. The rice exporter Shriram Food Industry opens its issue on the twenty-eighth. It plans to use most of the new money to repay loans.\n\nIn the bond market, companies are borrowing at a record pace. They have raised 3.1 lakh crore rupees so far this quarter. That puts them on track to beat the December quarter record of 3.3 lakh crore, set in 2024.",
+                         "stories":  [
+                                         {
+                                             "title":  "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/carlsberg-india-set-for-debut-as-liquor-makers-prepare-to-tap-ipo-market-126122400112_1.html"
+                                         },
+                                         {
+                                             "title":  "Carlsberg to list tomorrow: Brokerage sees 41% upside from IPO price; here\u0027s how you should trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/carlsberg-to-list-tomorrow-brokerage-sees-41-upside-from-ipo-price-here-s-how-you-should-trade-14110294.html"
+                                         },
+                                         {
+                                             "title":  "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html"
+                                         },
+                                         {
+                                             "title":  "\u0027The first bank to bet on me was Kotak\u0027: Swatantra\u0027s founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms"
+                                         },
+                                         {
+                                             "title":  "Krishna Buildspace IPO fully subscribed on Day 2; retail investors lead demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/krishna-buildspace-ipo-fully-subscribed-on-day-2-retail-investors-lead-demand-14110295.html"
+                                         },
+                                         {
+                                             "title":  "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/ipo/upcoming-ipo-shriram-food-industry-s-public-issue-launch-date-price-band-shares-listing-and-key-details-11798047549635.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s corporate bond market heads for record December-quarter sales",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/india-s-corporate-bond-market-heads-for-record-december-quarter-sales-126122300310_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to policy, and that Franklin Templeton ruling. It goes back to the six debt schemes the fund house wound up in 2020. By a majority, the Securities Appellate Tribunal found no wrongful gain and no fraud. It set aside the refund order, and lifted the ban on launching new debt schemes. But it was not unanimous. The presiding officer held that the fund house had violated SEBI\u0027s mandate.\n\nSEBI\u0027s chairman, Tuhin Kanta Pandey, says short selling should be easier and fully transparent. The regulator is reviewing its rules on short selling and on lending shares, to deepen the cash market.\n\nIn Parliament, the government says it will send the banking governance reforms bill to a parliamentary panel. The bill proposes raising the foreign investment limit in public sector banks from 20 percent to 49 percent.\n\nThe government has also simplified paperwork for some foreign investors. This is for money routed through overseas entities, where investors from countries that share a land border with India, including China, hold a minority stake. The number of items to report falls from 25 to 17. It applies only to investments that already qualify without prior government approval.\n\nOn trade, two new anti-dumping duties on China. One is 72 dollars per thousand mobile phone covers. The other is up to 1,335 dollars a tonne on refrigerant gases known as HFCs, for five years. And the import authorisation system for laptops, tablets and servers has been extended to December 2027.\n\nThere is better news on exports. Shipments to countries we have free trade agreements with rose 15.7 percent in the first half of this financial year, to 123 billion dollars.\n\nTwo more numbers. The Centre collected 1.24 lakh crore rupees in excise duty on petroleum between April and October. And the rupee opened slightly stronger today, at 92.81 to the dollar.",
+                         "stories":  [
+                                         {
+                                             "title":  "SAT sets aside Sebi\u0027s ₹512 cr refund order against Franklin Templeton",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html"
+                                         },
+                                         {
+                                             "title":  "Short selling should be easier and fully transparent: Sebi chief Pandey",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html"
+                                         },
+                                         {
+                                             "title":  "Govt to refer Banking Corporate Governance Reforms Bill to parliamentary panel, says Kiren Rijiju",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/govt-to-refer-banking-corporate-governance-reforms-bill-to-parliamentary-panel-says-kiren-rijiju-14110214.html"
+                                         },
+                                         {
+                                             "title":  "Govt eases FDI disclosure norms for investors linked to land-border countries",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/govt-eases-fdi-disclosure-norms-for-investors-linked-to-land-border-countries-14110428.html"
+                                         },
+                                         {
+                                             "title":  "Govt eases FDI norms for investors linked to land-border countries",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/govt-eases-fdi-norms-for-investors-linked-to-land-border-countries-126122301326_1.html"
+                                         },
+                                         {
+                                             "title":  "Centre imposes anti-dumping duty of $72 per 1,000 pieces on mobile covers from China",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/centre-imposes-anti-dumping-duty-of-72-per-1-000-pieces-on-mobile-covers-from-china-14110465.html"
+                                         },
+                                         {
+                                             "title":  "India imposes anti-dumping duty of up to $1,335 per tonne on Chinese HFC imports for 5 years",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-imposes-anti-dumping-duty-of-up-to-1-335-per-tonne-on-chinese-hfc-imports-for-5-years-14109586.html"
+                                         },
+                                         {
+                                             "title":  "Govt extends IT hardware import authorisation system till December 2027",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/govt-extends-it-hardware-import-authorisation-system-till-december-2027-126122300819_1.html"
+                                         },
+                                         {
+                                             "title":  "India\u0027s exports to FTA partners surge nearly 89% over nine years: Commerce Ministry",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-to-fta-partners-surge-nearly-89-over-nine-years-commerce-ministry/articleshow/136977309.cms"
+                                         },
+                                         {
+                                             "title":  "Govt collects ₹1.24 trillion in petroleum excise duty in April-October",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html"
+                                         },
+                                         {
+                                             "title":  "Currency Check | Rupee opens marginally higher at 92.81 per dollar; Asian peers gain",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/currency-check-rupee-opens-marginally-higher-at-92-81-per-dollar-asian-peers-gain-14110225.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, Wall Street bounced back in thin holiday trading. The S and P 500 rose 0.8 percent to 7,378. The Dow gained 0.7 percent, to just above 50,100, and the Nasdaq Composite rose 1.1 percent. Technology led the way. Nvidia climbed more than four percent, and Anthropic jumped almost eleven percent, after two days of losses. An extension of the trade truce between the US and China helped too.\n\nTwo worries remain. Congress has approved tighter curbs on exports of artificial intelligence chips to China, and investors are waiting to see whether President Trump signs them. And the latest American inflation data has kept alive expectations that the Federal Reserve will raise rates again. Treasury yields moved up. Not everyone agrees on where that ends. The Japanese bank MUFG predicts the Fed will be forced to cut rates next year.\n\nAsian shares are higher this morning. In Tokyo, Nissan jumped as much as fourteen percent, on reports of merger talks with Honda.\n\nOil gave some relief. Brent crude settled at 90.65 dollars a barrel, down more than three percent, with rising American stockpiles adding to the pressure. That matters for us, because India\u0027s crude has averaged just over 100 dollars a barrel this financial year.",
+                         "stories":  [
+                                         {
+                                             "title":  "US markets today: Nvidia to Meta - How did Magnificent Seven stocks performed amid Santa rally?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-to-meta-how-magnificent-seven-stocks-performed-amid-santa-rally-11798079276784.html"
+                                         },
+                                         {
+                                             "title":  "US markets today: Why Anthropic, Nvidia, Broadcom and other AI stocks rebound amid Santa rally? Explained with 4 factors",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-why-anthropic-nvidia-broadcom-and-other-ai-stocks-rebound-amid-santa-rally-explained-with-4-factors-11798077333035.html"
+                                         },
+                                         {
+                                             "title":  "US stocks rally as Nvidia rebounds, China trade truce extended",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/us-stocks-rally-as-nvidia-rebounds-china-trade-truce-extended-14110474.html"
+                                         },
+                                         {
+                                             "title":  "S\u0026P 500, Nasdaq rise as Nvidia rebounds 3% on easing inflation concerns, consumer spending picks up",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/s-p-500-nasdaq-rise-as-nvidia-rebounds-3-on-easing-inflation-concerns-consumer-spending-picks-up-14110464.html"
+                                         },
+                                         {
+                                             "title":  "US Treasury yields advance as inflation data keeps hike bets intact",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html"
+                                         },
+                                         {
+                                             "title":  "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts-11798058818579.html"
+                                         },
+                                         {
+                                             "title":  "Asian stocks gain on tech rebound, trade truce",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/asian-stocks-gain-on-tech-rebound-trade-truce-14110487.html"
+                                         },
+                                         {
+                                             "title":  "Nissan jumps 14% on reports of Honda merger talk, Toyota engine deal",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nissan-jumps-14-on-reports-of-honda-merger-talk-toyota-engine-deal-14110489.html"
+                                         },
+                                         {
+                                             "title":  "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
+                                         },
+                                         {
+                                             "title":  "Govt collects ₹1.24 trillion in petroleum excise duty in April-October",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money.\n\nLet\u0027s start with that UPI decision. The proposal was to charge merchants a fee on certain payments above 2,000 rupees. That is now deferred. Personal payments were always going to stay exempt, and so were specified small merchants.\n\nFor the tax-minded, two items. In its Budget proposals, the Institute of Chartered Accountants has asked for a higher tax exemption on gratuity for non-government employees. The limit has been 20 lakh rupees since 2018, and the institute wants it linked to inflation.\n\nAnd a tribunal ruling from Pune, on cash deposited during demonetisation. The taxpayer got relief of 5 lakh rupees, but an addition of nearly 36 lakh was upheld as unexplained money, under Section 69A. The lesson is that earlier bank withdrawals, on their own, may not explain a later cash deposit.\n\nNow a warning. SEBI has barred twelve entities and individuals, and ordered 47.59 crore rupees to be impounded. It alleges they sold unregistered stock advice dressed up as algorithmic trading software, with assured returns. The regulator had received 55 complaints.\n\nIf you want rooftop solar, note the fourth of January. Applications under the PM Surya Ghar scheme reopen at four in the afternoon, with subsidies of up to 78,000 rupees. There are new deadlines too. You get seven days to choose a vendor, and thirty days to install.\n\nOn precious metals, it has been a hard stretch. Domestic gold prices fell 15.6 percent between September and December. So gold that could once support a loan of one lakh rupees now supports only about 84,450. Silver is down nearly 38 percent this year, to around 1.44 lakh rupees a kilo.\n\nIn mutual funds, only three categories delivered double-digit returns in 2026. Pharma funds led with about 31.5 percent, followed by innovation funds and small-cap funds.\n\nAnd if you have bank work today, branches are closed in Aizawl, Kohima and Shillong for Christmas Eve.\n\nThat\u0027s the brief. Today, watch how Carlsberg India trades on its first day, and whether the Nifty can climb back towards 25,600. Rail Vikas Nigam\u0027s board also meets to decide on a dividend. Have a good day.",
+                         "stories":  [
+                                         {
+                                             "title":  "Relief for merchants? UPI MDR rollout for transactions above ₹2,000 put on hold; no fresh date announced yet",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/relief-for-merchants-upi-mdr-rollout-for-transactions-above-rs-2-000-put-on-hold-no-fresh-date-announced-yet-11798046480519.html"
+                                         },
+                                         {
+                                             "title":  "ICAI seeks higher gratuity tax exemption in Budget 2027, says ₹20 lakh limit no longer reflects rising salaries and cost",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/icai-seeks-higher-gratuity-tax-exemption-in-budget-2027-says-20-lakh-limit-no-longer-reflects-rising-salaries-and-cost-11798080132339.html"
+                                         },
+                                         {
+                                             "title":  "Demonetisation cash deposits: ITAT Pune grants ₹5 lakh relief but sustains ₹35.96 lakh addition over unexplained funds",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/demonetisation-cash-deposits-itat-pune-grants-5-lakh-relief-but-sustains-35-96-lakh-addition-over-unexplained-funds-11797963945355.html"
+                                         },
+                                         {
+                                             "title":  "Sebi bars 12 entities, orders deposit of ₹47.59 crore over unregistered investment advice",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/sebi-bars-12-entities-orders-deposit-of-47-59-crore-over-unregistered-investment-advice-11798031772951.html"
+                                         },
+                                         {
+                                             "title":  "Sebi bars 12 over alleged stock tips in algo guise, impounds ₹47.59 crore",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-bars-12-over-alleged-stock-tips-in-algo-guise-impounds-47-59-crore-126122300923_1.html"
+                                         },
+                                         {
+                                             "title":  "PM Surya Ghar portal opening date: Fresh applications resume on January 4; check eligibility, subsidy and new rules",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/pm-surya-ghar-portal-opening-date-fresh-applications-resume-on-january-4-check-eligibility-subsidy-and-new-rules-11798026105772.html"
+                                         },
+                                         {
+                                             "title":  "Gold financers\u0027 outlook clouded amid weak bullion; analysts advise caution",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/gold-financers-outlook-clouded-amid-weak-bullion-analysts-advise-caution-126122400080_1.html"
+                                         },
+                                         {
+                                             "title":  "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/silver-prices-crash-37-6-in-2026-should-investors-hold-exit-or-buy-the-dip-11798046263739.html"
+                                         },
+                                         {
+                                             "title":  "Only 3 mutual fund categories delivered double-digit returns in 2026: Check where investors made money; top schemes",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/only-3-mutual-fund-categories-delivered-double-digit-returns-in-2026-check-where-investors-made-money-top-schemes-11798016744612.html"
+                                         },
+                                         {
+                                             "title":  "Bank holiday today, 24 December Thursday: SBI, HDFC branches shut in 3 states for Christmas Eve – Check reopening date",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-holiday-today-24-december-thursday-sbi-hdfc-branches-shut-in-3-states-for-christmas-eve-check-reopening-date-11798073355784.html"
+                                         },
+                                         {
+                                             "title":  "Carlsberg to list tomorrow: Brokerage sees 41% upside from IPO price; here\u0027s how you should trade",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/carlsberg-to-list-tomorrow-brokerage-sees-41-upside-from-ipo-price-here-s-how-you-should-trade-14110294.html"
+                                         },
+                                         {
+                                             "title":  "RVNL dividend 2026: Railway PSU board meeting today to announce amount, fix record date",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-railway-psu-board-meeting-today-to-announce-amount-fix-record-date-11798079817945.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
