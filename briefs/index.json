@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-25",
+                       "edition":  "Morning",
+                       "headline":  "Lok Sabha clears GST relief bills, RBI warns on inflation, markets shut today"
+                   },
+                   {
                        "date":  "2026-12-24",
                        "edition":  "Morning",
                        "headline":  "UPI merchant fee on hold, Franklin wins at tribunal, Carlsberg lists today"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-11",
                        "edition":  "Morning",
                        "headline":  "AI rout and a hawkish Fed point to a weak Friday open"
-                   },
-                   {
-                       "date":  "2026-12-10",
-                       "edition":  "Morning",
-                       "headline":  "Fed hikes again, EU trade pact cleared, SAIL stake sale in focus"
                    }
                ]
 }

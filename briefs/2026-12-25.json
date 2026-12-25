@@ -1,0 +1,320 @@
+{
+    "date":  "2026-12-25",
+    "edition":  "Morning",
+    "generatedAt":  "2026-12-25T07:35:34+05:30",
+    "headline":  "Lok Sabha clears GST relief bills, RBI warns on inflation, markets shut today",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good morning, and Merry Christmas. It\u0027s Friday, the twenty-fifth of December, and here is your Market Brief.\n\nThree things matter most today. First, the Lok Sabha has passed three bills to amend the GST laws. They propose taking away the power of GST officers to arrest, and raising the threshold for prosecution to 5 crore rupees. Second, the Reserve Bank has sharpened its warning on prices. Its December bulletin says inflation pressures are becoming more entrenched and broad-based. And third, there was no Santa rally for us. The Sensex and Nifty fell nearly one percent on Thursday, even as shares rose in much of the world.\n\nOur markets are shut today for Christmas. With the weekend, that makes a three-day break, and trading resumes on Monday, the twenty-eighth.",
+                         "stories":  [
+                                         {
+                                             "title":  "Lok Sabha passes 3 GST amendment bills, proposes major relief for businesses: What is set to change",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/lok-sabha-passes-3-gst-amendment-bills-proposes-major-relief-for-businesses-what-is-set-to-change-14111131.html"
+                                         },
+                                         {
+                                             "title":  "Inflation risks deepen, but Indian economy remains resilient: RBI Bulletin",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+                                         },
+                                         {
+                                             "title":  "Markets fall nearly 2% this week as global cues sour investor sentiment",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html"
+                                         },
+                                         {
+                                             "title":  "Stock market holiday: NSE, BSE to remain closed on December 25 tomorrow for Christmas",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/stock-market-holiday-nse-bse-to-remain-closed-on-december-25-tomorrow-for-christmas-14110751.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "Now to how markets closed on Thursday. It was a weak end to a short week. The Sensex was down as much as 860 points during the day, and both benchmarks finished nearly one percent lower. Over the week, they lost about 1.8 percent. That is a second straight weekly fall.\n\nWhy the gloom? Business Standard points to worries about tighter monetary policy in America, and to swings in the oil price. Mint adds that foreign investors turned net sellers. The exact closing levels and fund flow figures were not in this morning\u0027s reports, so I\u0027ll leave those out.\n\nTechnology shares were hit hard. The Nifty IT index fell as much as 2.5 percent, with Coforge, Tech Mahindra and Persistent Systems among the biggest losers. Autos slipped too, by more than one percent. Bosch dropped eleven percent on heavy volume. But remember, it had rallied 34 percent in a month, and has just gone through a stock split and a bonus issue.\n\nOn the other side, there were some big winners. Yes Bank jumped nearly seven percent, after Japan\u0027s Sumitomo Mitsui Financial Group said it was open to raising its stake of about 25 percent. Jubilant Ingrevia hit its twenty percent upper limit on a deal with a global firm. And Bondada Engineering rose as much as seventeen percent, after winning a BharatNet broadband project in Gujarat worth about 5,600 crore rupees, its largest order ever.\n\nOn levels, Moneycontrol\u0027s technical report says the break below the weekly low may put 25,000 on the Nifty at risk next week. For the Bank Nifty, it sees 63,900 as the level to cross for any upside.\n\nAnd as the year ends, the star of 2026 has been pharma. The Nifty Pharma index is up more than 38 percent.",
+                         "stories":  [
+                                         {
+                                             "title":  "Markets fall nearly 2% this week as global cues sour investor sentiment",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/markets-fall-nearly-2-this-week-as-global-cues-sour-investor-sentiment-126122401462_1.html"
+                                         },
+                                         {
+                                             "title":  "Sensex crashes 860 pts intraday: What\u0027s withholding Santa rally on D-St?",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html"
+                                         },
+                                         {
+                                             "title":  "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/pulse-of-the-street-benchmarks-extend-weekly-losses-as-foreign-investors-turn-sellers-11798116195176.html"
+                                         },
+                                         {
+                                             "title":  "Nifty IT plunges over 2% as Coforge, Tech Mahindra, Persistent slide; IT stocks fall amid global tech rally",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nifty-it-plunges-over-2-as-coforge-tech-mahindra-persistent-slide-it-stocks-fall-amid-global-tech-rally-14110785.html"
+                                         },
+                                         {
+                                             "title":  "Nifty Auto falls over 1%: Bosch plunges 11%, Bharat Forge, M\u0026M, Maruti Suzuki slide amid US fed rate hike fears",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/nifty-auto-falls-over-1-bosch-plunges-11-bharat-forge-m-m-maruti-suzuki-slide-amid-us-fed-rate-hike-fears-14110799.html"
+                                         },
+                                         {
+                                             "title":  "Bosch share price slips 11% on huge volume after 34% rally in one month",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/bosch-share-price-slips-11-on-huge-volume-after-34-rally-in-past-1-month-126122400477_1.html"
+                                         },
+                                         {
+                                             "title":  "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
+                                         },
+                                         {
+                                             "title":  "Jubilant Ingrevia shares hit 20% upper circuit on deal with global firm; eyes over Rs 7,000 crore revenue",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/jubilant-ingrevia-shares-hit-20pc-upper-circuit-on-deal-with-global-firm-eyes-over-rs-7-000-crore-revenue-14110740.html"
+                                         },
+                                         {
+                                             "title":  "Bondada Engineering shares jump 17% on ₹5,600 crore BharatNet project win",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html"
+                                         },
+                                         {
+                                             "title":  "Technical View: Break below weekly low may put Nifty\u0027s 25,000 at risk next week despite VIX hitting 3-month low; 63,900 key for Bank Nifty upside",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/technical-view-break-below-weekly-low-may-put-nifty-s-25-000-at-risk-next-week-despite-vix-hitting-3-month-low-63-900-key-for-bank-nifty-upside-14111023.html"
+                                         },
+                                         {
+                                             "title":  "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "To the primary market, where Carlsberg India had a strong first day. The shares opened at 509 rupees, against an issue price of 425. They closed at about 504, a gain of 18.5 percent, on a day when the wider market fell.\n\nTwo issues closed on Thursday. Supreet Chemicals, a speciality chemicals maker from Gujarat, was subscribed nearly 43 times. Krishna Buildspace was subscribed about six and a half times.\n\nNow, two names for Monday. Oswal Cables opens its 435 crore rupee issue on the twenty-eighth, and it closes on the thirtieth. It has already raised 130.5 crore rupees from investors including Carnelian and Bandhan Mutual Fund. Transline Technologies also opens on Monday, with an issue of about 429 crore rupees. Its anchor investors have put in nearly 129 crore, and the listing is planned for the fourth of January.\n\nFurther out, a big one has joined the queue. Quest Global, backed by True North and Carlyle, has filed papers to raise 10,766 crore rupees. Of that, 4,800 crore is new money for the company, and the rest is existing shareholders selling. SEBI has also cleared the papers of Abakkus Asset Manager and Ekkaa Electronics.",
+                         "stories":  [
+                                         {
+                                             "title":  "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
+                                         },
+                                         {
+                                             "title":  "Supreet Chemicals IPO booked nearly 43x on Day 3; retail portion subscribed 19 times",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/supreet-chemicals-ipo-booked-4-5x-so-far-on-day-3-qibs-lead-demand-with-over-10-times-bids-14110729.html"
+                                         },
+                                         {
+                                             "title":  "Krishna Buildspace IPO subscribed 6.5x on last day of bidding; NIIs lead demand",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/krishna-buildspace-ipo-subscribed-2x-so-far-on-day-3-retail-investors-lead-demand-14110789.html"
+                                         },
+                                         {
+                                             "title":  "Vikas Khemani-backed Carnelian invests Rs 35 crore in Oswal Cables ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/vikas-khemani-backed-carnelian-invests-rs-35-crore-in-oswal-cables-ahead-of-ipo-14110772.html"
+                                         },
+                                         {
+                                             "title":  "Oswal Cables raises Rs 130.5 crore from Carnelian, Bandhan MF, Aditya Birla Sun Life AMC ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/oswal-cables-raises-rs-130-5-crore-from-carnelian-bandhan-mf-aditya-birla-sun-life-amc-ahead-of-ipo-14111136.html"
+                                         },
+                                         {
+                                             "title":  "Transline Tech IPO: Rs 429 crore issue to open on Monday - Check price band, issue size, other key details",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/transline-tech-ipo-rs-429-crore-issue-to-open-on-monday-check-price-band-issue-size-other-key-details-14110834.html"
+                                         },
+                                         {
+                                             "title":  "Transline Technologies raises Rs 129 crore from anchor investors ahead of IPO",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/transline-technologies-raises-rs-129-crore-from-anchor-investors-ahead-of-ipo-14111133.html"
+                                         },
+                                         {
+                                             "title":  "True North, Carlyle-backed Quest Global files IPO papers to raise Rs 10,766 crore",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/true-north-carlyle-backed-quest-global-files-ipo-papers-to-raise-rs-10-766-crore-14111113.html"
+                                         },
+                                         {
+                                             "title":  "SEBI clears IPO papers of Sunil Singhania\u0027s Abakkus Asset Manager, Ekkaa Electronics",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/sebi-clears-ipo-papers-of-sunil-singhania-s-abakkus-asset-manager-ekkaa-electronics-14111037.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Results roundup",
+                         "script":  "On company results, it is a quiet stretch before the next season begins. Swara Baby Products reported a 35 percent rise in September quarter profit, to about 22 crore rupees, with revenue up 46 percent to 407 crore.\n\nCyient DLM was more cautious. It now expects revenue to grow 20 to 25 percent this financial year, down from 25 to 30 percent. It also cut its margin guidance, blaming raw material shortages and supply chain trouble.\n\nAnd looking ahead to the December quarter, Motilal Oswal expects a stable but mixed set of numbers from the IT companies. It says weak discretionary spending and a stronger rupee will weigh on margins.",
+                         "stories":  [
+                                         {
+                                             "title":  "Swara Baby Products shares rally nearly 10% after Q2 profit rises 35% YoY",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/swara-baby-products-shares-rally-nearly-10-after-q2-profit-rises-35-yoy-126122400277_1.html"
+                                         },
+                                         {
+                                             "title":  "Swara Baby shares extend gains, hit upper circuit after Q2 results",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/swara-baby-shares-extend-gains-hit-upper-circuit-after-q2-results-14110768.html"
+                                         },
+                                         {
+                                             "title":  "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/cyient-dlm-shares-up-124-in-2026-firm-cuts-fy27-growth-outlook-lowers-margin-guidance-what-s-behind-cautious-stance-11798118419706.html"
+                                         },
+                                         {
+                                             "title":  "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to policy, and those GST bills. Beyond arrests and prosecution, they aim to make compliance easier for small businesses, and to speed up refunds. There is something else here that matters to every buyer. Finance Minister Nirmala Sitharaman says a committee of officers will suggest ways to protect buyers\u0027 tax credit. Its recommendations should go to the next GST Council meeting, likely in January.\n\nIn the same house, the banking governance bill has been introduced and sent to the standing committee on finance. It would raise the foreign investment limit in public sector banks from 20 percent to 49 percent.\n\nNext, the Reserve Bank. Inflation is above its six percent upper limit, and it raised the policy rate by half a percentage point earlier this month. The bulletin says the economy is still resilient, and that growth momentum has carried on into the December quarter.\n\nThe central bank\u0027s own numbers also show how hard it worked to defend the rupee. It sold a net 48.79 billion dollars in October, which is a record. Help came from Indians abroad. Deposits from non-residents brought in a net 126.3 billion dollars between April and October, after the Reserve Bank opened a concessional swap window.\n\nOn the government\u0027s books, the Centre\u0027s fiscal deficit widened in the first half of the year as subsidy spending rose. The states did better. And fuel is a sore spot. Oil marketing companies lost about 88,000 crore rupees on petrol and diesel between April and November. Their shortfall on cooking gas has crossed 74,000 crore.\n\nFinally, one for anyone who works with listed companies. SEBI wants to widen the automatic trading freeze on designated persons and their immediate relatives. Today it is built around quarterly results. The proposal would extend it to all unpublished price-sensitive information, including mergers, dividends and fundraising. The rollout would be phased, starting in April 2027.",
+                         "stories":  [
+                                         {
+                                             "title":  "Lok Sabha passes 3 GST amendment bills, proposes major relief for businesses: What is set to change",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/lok-sabha-passes-3-gst-amendment-bills-proposes-major-relief-for-businesses-what-is-set-to-change-14111131.html"
+                                         },
+                                         {
+                                             "title":  "Panel to suggest ways to protect buyers\u0027 tax credit: Nirmala Sitharaman",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/panel-to-suggest-ways-to-protect-buyers-tax-credit-nirmala-sitharaman-126122401394_1.html"
+                                         },
+                                         {
+                                             "title":  "Banking Corporate Governance Reforms Bill introduced in Lok Sabha, referred to Standing Committee on Finance",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/banking-corporate-governance-reforms-bill-introduced-in-lok-sabha-referred-to-standing-committee-on-finance-14110825.html"
+                                         },
+                                         {
+                                             "title":  "Inflation risks deepen, but Indian economy remains resilient: RBI Bulletin",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html"
+                                         },
+                                         {
+                                             "title":  "RBI net sold record $48.79 bn in October as rupee faces pressure",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/rbi-net-sold-record-48-79-bn-in-october-as-rupee-faces-pressure-126122401409_1.html"
+                                         },
+                                         {
+                                             "title":  "NRI deposits attract $126.3 bn in net inflows during April-October FY27",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/nri-deposits-attract-126-3-bn-in-net-inflows-during-april-october-fy27-126122401249_1.html"
+                                         },
+                                         {
+                                             "title":  "Centre\u0027s fiscal deficit widens in H1 FY27 as subsidy spending rises; states fare better: RBI",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/centre-s-fiscal-deficit-widens-in-h1-fy27-as-subsidy-spending-rises-states-fare-better-rbi-14111079.html"
+                                         },
+                                         {
+                                             "title":  "OMCs incur ₹88,153 cr loss on petrol, diesel sales in April-November",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/economy/news/omcs-incur-88-153-cr-loss-on-petrol-diesel-sales-in-april-november-126122401235_1.html"
+                                         },
+                                         {
+                                             "title":  "OMCs\u0027 LPG under-recoveries cross Rs 74,000 crore as of November 30",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/omcs-lpg-under-recoveries-cross-rs-74-000-crore-as-of-november-30-14110878.html"
+                                         },
+                                         {
+                                             "title":  "Sebi proposes extending automated trading restrictions to all UPSI events",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+                                         },
+                                         {
+                                             "title":  "Sebi proposes tighter curbs on insider trading across all UPSI events",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Around the world, the mood was brighter. The US and China have extended their trade truce by six months, to the tenth of July. In a shortened session on Christmas Eve, the S and P 500 rose 0.7 percent, and booked a second weekly gain in a row. The Nasdaq 100 added half a percent. American markets are closed today.\n\nBut the truce has not settled everything. NBC reports that President Trump will sign a new bill tightening export controls, and chip stocks gave up some of their gains on that news.\n\nAmerican inflation is still sticky, and investors expect more rate increases from the Federal Reserve. That has put the dollar on course for its best year since 2022.\n\nOil was steady. Iran is still attacking merchant ships, but crude keeps flowing through the Strait of Hormuz.\n\nAnd here is an odd one for Christmas morning. Paper is back in fashion. Fears of cyberattacks powered by artificial intelligence have companies thinking about printed records again. Xerox shares have jumped 172 percent in six sessions, though Mint notes that heavy bets against the stock may have amplified the move.",
+                         "stories":  [
+                                         {
+                                             "title":  "Asian shares rise on US-China trade truce extension, rally by US stocks",
+                                             "source":  "Business Standard",
+                                             "link":  "https://www.business-standard.com/markets/news/asian-shares-rise-on-us-china-trade-truce-extension-rally-by-us-stocks-126122400314_1.html"
+                                         },
+                                         {
+                                             "title":  "S\u0026P 500 notches back-to-back weekly gains as China truce extends",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/s-p-500-notches-back-to-back-weekly-gains-as-china-truce-extends-14111189.html"
+                                         },
+                                         {
+                                             "title":  "US stocks rise in their final, abbreviated day of trading for week",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/markets/global-markets/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-week-14111130.html"
+                                         },
+                                         {
+                                             "title":  "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/dollar-heads-for-best-year-since-2022-on-fed-rate-outlook-yuan-gains-11798138609750.html"
+                                         },
+                                         {
+                                             "title":  "Oil Steadies With Little Sign of Harm to Hormuz Flows",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/oil-steadies-with-little-sign-of-harm-to-hormuz-flows-11798142325891.html"
+                                         },
+                                         {
+                                             "title":  "US Markets: Xerox shares jump 172% in 6 sessions! What\u0027s behind this explosive rally in Nasdaq stock? Explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-xerox-shares-pop-172-in-6-sessions-whats-behind-this-explosive-rally-in-nasdaq-listed-stock-explained-11798125384343.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money, and first a deadline. If you, or a client, missed reporting a foreign bank account, overseas shares or employee stock options in a tax return, there is a one-time disclosure window, called FAST-DS 2026. It offers relief from penalties, and it closes on the thirty-first of December. That is six days away, so check eligibility and the amount payable soon.\n\nOn loans, higher rates are now showing up in monthly budgets. Knight Frank estimates that on a home loan of one crore rupees over twenty years, the monthly instalment has gone up by at least 4,800 rupees, to about 91,600. And it may not be over. The repo rate is at six percent, and Axis Mutual Fund thinks it could reach 6.25 to 6.5 percent in 2027.\n\nGold has had a rough year. It is down 24 percent in rupee terms in 2026, and is heading for a third weekly fall. Julius Baer is more hopeful, and expects 4,600 dollars an ounce within twelve months. A caution for jewellery buyers too. The Bureau of Indian Standards says it has not approved GoldSense, a gadget that uses artificial intelligence to test gold purity. Its maker says it never claimed that approval.\n\nOn your provident fund, some changes are approved but still waiting for formal notification. They include withdrawing up to 90 percent of the balance, and a systematic withdrawal option for retirees. So don\u0027t plan around them just yet.\n\nThere is a handy new tool as well. The depository CDSL has expanded its consolidated statement. You can now see bank deposits, shares, mutual funds and your National Pension System holdings in one place.\n\nAnd if you have branch work, banks across the country are closed from today until Monday.\n\nThat\u0027s the brief. Markets are shut today, so check that foreign asset deadline. Then on Monday, watch whether the Nifty can hold above 25,000, and how the Oswal Cables and Transline issues open. Have a lovely Christmas.",
+                         "stories":  [
+                                         {
+                                             "title":  "Missed foreign assets in ITR? FAST-DS 2026 offers one-time disclosure relief before the 31 December deadline",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/missed-foreign-assets-in-itr-fast-ds-2026-offers-one-time-disclosure-relief-before-the-31-december-deadline-11798126521297.html"
+                                         },
+                                         {
+                                             "title":  "Mumbai vs Delhi vs Bengaluru: How much of your salary goes towards home loan EMIs as interest rates rise?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/mumbai-vs-delhi-vs-bengaluru-how-much-of-your-salary-goes-towards-home-loan-emis-as-interest-rates-rise-11798113725998.html"
+                                         },
+                                         {
+                                             "title":  "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-repo-rate-to-rise-to-6-5-in-2027-axis-mf-shares-how-mutual-fund-investors-should-position-their-debt-portfolios-11798105714672.html"
+                                         },
+                                         {
+                                             "title":  "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-prices-crashed-24-in-2026-should-investors-expect-rate-recovery-in-2027-3-factors-can-add-glitter-to-metal-11798112917462.html"
+                                         },
+                                         {
+                                             "title":  "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/gold-prices-face-fresh-pressure-as-fed-rate-hike-bets-rise-should-indian-investors-buy-hold-or-wait-11798123336735.html"
+                                         },
+                                         {
+                                             "title":  "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/commodities/bis-denies-certifying-ai-gold-testing-device-goldsense-for-purity-checks-maker-issues-clarification-11798129503345.html"
+                                         },
+                                         {
+                                             "title":  "EPFO changes 2026-27: Higher wage ceiling, easier PF withdrawals and proposed SWP facility explained",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/epfo-changes-2026-27-higher-wage-ceiling-easier-pf-withdrawals-and-proposed-swp-facility-explained-11798133743305.html"
+                                         },
+                                         {
+                                             "title":  "Bank FDs, shares and mutual funds in one statement: How to check all your investments online with CDSL’s new facility",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/bank-fds-shares-and-mutual-funds-in-one-statement-how-to-check-all-your-investments-online-with-cdsl-s-new-facility-11798114195937.html"
+                                         },
+                                         {
+                                             "title":  "Bank holiday tomorrow, 25 December: SBI, HDFC Bank, ICICI branches shut across India; check when banks will reopen",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/bank-holiday-tomorrow-25-december-sbi-hdfc-bank-icici-branches-shut-across-india-check-when-banks-will-reopen-11798116627852.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}
