@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2026-12-27",
+                       "edition":  "Morning",
+                       "headline":  "Nifty\u0027s worst week in two months, gold loans under strain, five IPOs ahead"
+                   },
+                   {
                        "date":  "2026-12-26",
                        "edition":  "Morning",
                        "headline":  "Bank cyberattacks spread, Trump orders offshoring review, IPO pipeline swells"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-14",
                        "edition":  "Morning",
                        "headline":  "Inflation day, a Canada pact sealed, and a trade push in Miami"
-                   },
-                   {
-                       "date":  "2026-12-13",
-                       "edition":  "Evening",
-                       "headline":  "India and Canada seal trade pact talks; US deal eyed at G20 in Miami"
                    }
                ]
 }
