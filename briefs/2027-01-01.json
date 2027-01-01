@@ -1,0 +1,241 @@
+{
+    "date":  "2027-01-01",
+    "edition":  "Evening",
+    "generatedAt":  "2027-01-01T15:49:32+05:30",
+    "headline":  "Oil tops 90 dollars, GST jumps 24 percent, arrest powers scrapped",
+    "segments":  [
+                     {
+                         "title":  "The big picture",
+                         "script":  "Good evening, and a happy new year. It\u0027s Friday, the first of January 2027, and here is your Market Brief.\n\nThree things matter most today. First, oil is back above 90 dollars a barrel, after reports that Washington is weighing new strikes on Iran. That took the shine off the first trading day of the year. Second, tax collections are running hot. Goods and services tax brought in 2.16 lakh crore rupees in December, up 24 percent. And third, one for the accountant in you. The new GST amendments are now law, and tax officers are set to lose their power to arrest.\n\nLet\u0027s take them one by one.",
+                         "stories":  [
+                                         {
+                                             "title":  "Indian shares to open lower as Mideast worries push oil above $90",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html"
+                                         },
+                                         {
+                                             "title":  "GST collections surge 24% to Rs 2.16 lakh crore in December",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/gst-collections-surge-24-to-rs-2-16-lakh-crore-in-december-14114957.html"
+                                         },
+                                         {
+                                             "title":  "GST legislation gets presidential assent, scraps arrest powers of tax officers",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers-14114958.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "How markets closed",
+                         "script":  "The market had a choppy start to 2027. At its low this morning, the Sensex was down more than 460 points. Buyers stepped in and pulled it into the green by late morning, but the gains didn\u0027t hold. The Economic Times reports that the Sensex ended only marginally lower, with the Nifty near 25,300. That is almost exactly where it finished on Thursday, at 25,310.\n\nThursday also closed the book on 2026, and it was not a happy one. The Nifty fell 3.1 percent over the year and the Sensex 3.5 percent. It was their first annual loss in eleven years. The broader market did better. The total value of companies on the National Stock Exchange still rose about six percent, to 501 lakh crore rupees.\n\nNow to the flows. On Thursday, foreign institutional investors were net buyers, of about 1,490 crore rupees. Domestic institutions bought about 1,280 crore. Today\u0027s figures were not out when this bulletin was prepared.\n\nAmong sectors, auto shares stood out. Eicher Motors rose about four percent, after Royal Enfield sold 1.51 lakh motorcycles in December, up 46 percent. On the other side, public sector banks were weak, and so were companies hurt by costly oil.\n\nPetronet LNG fell about four percent. It has renewed its force majeure notice to GAIL, Indian Oil and Bharat Petroleum, because cargoes from Qatar are still disrupted.\n\nLogistics had a rough day too. Delhivery and Shadowfax each dropped more than four percent in morning trade. Kotak Institutional Equities warned that Meesho is moving more of its deliveries in-house. Kotak cut its rating on Shadowfax, but stayed positive on Delhivery.\n\nAs for the levels to watch, Anand James of Geojit Investments sees firm support for the Nifty around 25,030. On the upside, he says gains could be limited to 25,500.",
+                         "stories":  [
+                                         {
+                                             "title":  "Stock Market Live Updates | Closing Bell: Sensex ends marginally lower, Nifty near 25,300 on 2027\u0027s 1st day; Adani Ports, SBI Life drop up to 3%",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms"
+                                         },
+                                         {
+                                             "title":  "Sensex rises 500 pts from day’s low, Nifty reclaims 25,300: 3 key reasons behind markets turning green",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sensex-rises-350-pts-from-day-s-low-nifty-near-25-250-3-key-reasons-behind-market-paring-losses-14114888.html"
+                                         },
+                                         {
+                                             "title":  "Sensex falls 250 pts from day\u0027s high, Nifty below 25,250: Rising crude oil prices among key factors behind market decline",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/sensex-falls-350-pts-nifty-below-25-200-rising-crude-oil-prices-among-key-factors-behind-market-decline-14114852.html"
+                                         },
+                                         {
+                                             "title":  "Indian shares to open lower as Mideast worries push oil above $90",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html"
+                                         },
+                                         {
+                                             "title":  "Auto stocks: Eicher Motors jumps 4%, M\u0026M gains on strong December sales; HSBC flags slower growth in 2027",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/auto-stocks-eicher-motors-jumps-4-m-m-gains-on-strong-december-sales-hsbc-flags-slower-growth-in-2027-14114951.html"
+                                         },
+                                         {
+                                             "title":  "Petronet LNG shares fall 4% on renewing force majeure for supplies to IOCL, BPCL and GAIL",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/petronet-lng-shares-fall-4-on-renewing-force-majeure-for-supplies-to-iocl-bpcl-and-gail-14114944.html"
+                                         },
+                                         {
+                                             "title":  "Delhivery, Shadowfax shares fall over 4% as Meesho\u0027s logistics insourcing raises growth concerns; check ratings",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/delhivery-shadowfax-shares-fall-over-4-as-meesho-s-logistics-insourcing-raises-growth-concerns-check-ratings-14114918.html"
+                                         },
+                                         {
+                                             "title":  "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here\u0027s why",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html"
+                                         },
+                                         {
+                                             "title":  "NSE market cap rises by 6% to ₹501 lakh crore in 2026 despite Nifty\u0027s 3% fall: Key highlights",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "IPOs and deals",
+                         "script":  "To the primary market, where the big story is Zepto. The quick delivery company has raised about 444 crore rupees from ten investors, ahead of its planned public issue. Glade Brook put in more than half. Rival Swiggy fell as much as eight percent, and was still down about five percent in the afternoon, on worries about tougher competition.\n\nNext, new rules. The market regulator, SEBI, has notified a major overhaul of the IPO framework. For small company issues, the minimum application is halved, from two lakh rupees to one lakh. The minimum number of allottees goes up from 200 to 500. And size now decides where a company lists. Those valued at up to 1,000 crore rupees must use the small company platform. Those above 4,000 crore must go to the mainboard. In between, they can choose. Most of the small company changes take effect after 90 days.\n\nIt was a record year for new issues. In 2026, 135 IPOs raised 1.93 lakh crore rupees, and 84 of them now trade above their issue price.\n\nAnd one date for your calendar. Conceptia Technologies lists on Monday, the fourth of January. Its tiny 21 crore rupee issue was subscribed more than a thousand times.",
+                         "stories":  [
+                                         {
+                                             "title":  "Swiggy shares tumble 8% as Zepto raises Rs 444 crore in pre-IPO round: Here\u0027s why",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html"
+                                         },
+                                         {
+                                             "title":  "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms"
+                                         },
+                                         {
+                                             "title":  "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms"
+                                         },
+                                         {
+                                             "title":  "Conceptia Technologies shares to list on January 4 after over 1,000x subscription; here\u0027s how to check allotment status",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/ipo/conceptia-technologies-shares-to-list-on-january-4-after-over-1-000x-subscription-here-s-how-to-check-allotment-status-14114861.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Results roundup",
+                         "script":  "Results season hasn\u0027t started yet, but an early update is in from Cupid. The company expects its highest ever quarterly revenue, above 281 crore rupees, for the December quarter. The stock has been on a wild ride. It fell 48 percent in two sessions before rebounding sharply today.\n\nAnd then there is SpiceJet. The airline has again delayed its June quarter results, this time to the thirtieth of January, while a new auditor reviews the numbers. The previous auditor resigned in December, saying it could not get enough audit evidence. Scheduled flights are suspended until the twenty-first of January.",
+                         "stories":  [
+                                         {
+                                             "title":  "SpiceJet delays overdue June-quarter results amid funding crisis",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
+                                         },
+                                         {
+                                             "title":  "Q3 business update impact: Cupid shares hit 15% upper circuit after falling 48% in two sessions",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/massive-recovery-cupid-shares-rise-23-from-day-s-low-after-strong-q3-business-update-14114869.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Economy and policy",
+                         "script":  "Now to the economy, and let\u0027s start with those GST numbers. Gross collections in December were 2.16 lakh crore rupees. Imports did a lot of the work, with collections there up 38 percent. Domestic collections rose about 18 percent. After refunds, the net figure was 1.75 lakh crore, up almost 20 percent.\n\nOn the law itself, the President has given her assent to three GST amendment bills. They scrap the arrest powers of tax officers, and raise the threshold for prosecution to five crore rupees. No show cause notice can be issued for less than 10,000 rupees. The general penalty drops from 25,000 rupees to 10,000. And input tax credit opens up on free samples, and on goods destroyed or written off after expiry. The central GST changes apply from the first of April. The changes to the integrated GST law apply from today.\n\nThe government\u0027s finances look steady. The fiscal deficit reached 10.7 lakh crore rupees by November, or about 63 percent of the full-year target. Capital spending is ahead of last year\u0027s pace.\n\nBut the Reserve Bank has a worry. In its Financial Stability Report, it says household debt has risen to nearly 46 percent of the economy. More than three-quarters of non-housing loans are funding consumption.\n\nThe rupee ended slightly weaker, at about 93 rupees 55 paise to the dollar. And UPI set another record in December, with 25.9 billion transactions.",
+                         "stories":  [
+                                         {
+                                             "title":  "GST collections surge 24% to Rs 2.16 lakh crore in December",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/gst-collections-surge-24-to-rs-2-16-lakh-crore-in-december-14114957.html"
+                                         },
+                                         {
+                                             "title":  "GST legislation gets presidential assent, scraps arrest powers of tax officers",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers-14114958.html"
+                                         },
+                                         {
+                                             "title":  "Centre\u0027s fiscal deficit hits 63.2% of FY27 target in November; capex gathers pace",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/centre-s-fiscal-deficit-hits-63-2-of-fy27-target-in-november-capex-gathers-pace-14114729.html"
+                                         },
+                                         {
+                                             "title":  "RBI flags concerns over rising household debt",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/rbi-flags-concerns-over-rising-household-debt-14114303.html"
+                                         },
+                                         {
+                                             "title":  "Stock Market Live Updates | Closing Bell: Sensex ends marginally lower, Nifty near 25,300 on 2027\u0027s 1st day; Adani Ports, SBI Life drop up to 3%",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms"
+                                         },
+                                         {
+                                             "title":  "UPI transactions hit record 25.9 billion in December, annual volume crosses 281 billion in 2026",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/upi-transactions-hit-record-25-9-billion-in-december-annual-volume-crosses-281-billion-in-2026-14114876.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Around the world",
+                         "script":  "Overseas, oil is the story. Brent crude jumped about seven percent on Thursday, to just over 90 dollars. The New York Times reported that Trump administration officials had met to discuss military options in Iran. Tehran says it is ready for a return to all-out war.\n\nWall Street didn\u0027t like it. The S\u0026P 500, the Dow and the Nasdaq each lost about one percent on the last day of the year. For the S\u0026P, December was a fourth losing month in a row, its longest such run since 2011. All three still finished 2026 higher. American ten-year bond yields climbed above five percent, as investors worry about more rate increases from the Federal Reserve.\n\nThere\u0027s a new trade move as well. From today, the United States charges a 15 percent tariff on refined copper, rising to 30 percent next year.\n\nChina has gone the other way, cutting provisional import duties on 936 product categories. Mint says Indian drug makers and chemical companies could benefit.\n\nAnd closer to home, India\u0027s imports of Russian oil recovered to 1.8 million barrels a day in December, helped by wider discounts. That\u0027s about 36 percent of all our crude imports, according to the data firm Kpler.",
+                         "stories":  [
+                                         {
+                                             "title":  "Markets are closed in Asia, set to reopen next week for new year",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/articleshow/137214959.cms"
+                                         },
+                                         {
+                                             "title":  "US markets today: Why did Nasdaq, Dow Jones, S\u0026P 500 end 2026 in the red? 3 key factors for Wall Street\u0027s sell-off",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/us-markets-today-why-did-nasdaq-dow-jones-and-s-p-500-end-2026-in-red-3-key-factors-behind-wall-streets-selloff-11798771720439.html"
+                                         },
+                                         {
+                                             "title":  "India’s Russian oil imports recover to 1.8 million bpd in December as wider discounts boost competitiveness: Kpler",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/india-s-russian-oil-imports-recover-to-1-8-million-bpd-in-december-as-wider-discounts-boost-competitiveness-kpler-14114471.html"
+                                         },
+                                         {
+                                             "title":  "China’s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Stories you\u0027re following",
+                         "script":  "A short update on the Jio IPO. Jio ended 2026 as the year\u0027s largest issue, and the Economic Times has it about 22.6 percent above its issue price. That\u0027s a little below the 26.7 percent gain it closed with on its first day. The National Stock Exchange did better, and is up about 44 percent on its own issue price.",
+                         "stories":  [
+                                         {
+                                             "title":  "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+                                             "source":  "Economic Times",
+                                             "link":  "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms"
+                                         }
+                                     ]
+                     },
+                     {
+                         "title":  "Your money",
+                         "script":  "Finally, your money. Small savings rates stay where they are for January to March. The Public Provident Fund keeps paying 7.1 percent. The senior citizens\u0027 scheme and Sukanya Samriddhi stay at 8.2 percent.\n\nThere\u0027s a useful tax ruling from the appellate tribunal in Jodhpur. It allowed a taxpayer the 25,000 rupee rebate under section 87A against short-term capital gains on shares, for assessment year 2024-25. Her total income was below seven lakh rupees. The tribunal also said the later amendment, which blocks this rebate, can\u0027t be applied backwards.\n\nNow some January deadlines. Tax deducted at source in December must be deposited by the seventh. Quarterly returns for tax deducted from salaries are due by the thirty-first. And the disclosure scheme for small taxpayers with foreign assets has been extended to that same day.\n\nIf you opened an Atal Pension Yojana account through Paytm Payments Bank, take note. The pension regulator has cancelled the bank\u0027s registration for the scheme. Your savings are not lost, but it hasn\u0027t yet said who will service these accounts.\n\nDrivers, here\u0027s one for you. Draft rules propose a discount of up to two percent on third-party motor insurance for a clean traffic record, and up to two percent extra for repeat offenders.\n\nThe Reserve Bank is also bringing out improved 10, 20 and 100 rupee notes. Your old notes remain valid, so there\u0027s no need to exchange them.\n\nAnd gold bond holders have something to smile about. The fourth series of 2018-19 was redeemed today at 12,354 rupees a gram. It was issued at 3,119.\n\nSo, what should you watch now? American markets are shut today, and most of Asia reopens on Monday. Over the weekend, keep an eye on Iran and the price of oil. Next week brings manufacturing and services surveys from the major economies, euro zone inflation, and American jobless claims. That\u0027s your Market Brief. Have a lovely start to the new year.",
+                         "stories":  [
+                                         {
+                                             "title":  "Small savings rates January-March 2027: PPF stays at 7.1%, SCSS and Sukanya Samriddhi offer 8.2% returns to investors!",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/small-savings-rates-january-march-2027-ppf-stays-at-7-1-scss-and-sukanya-samriddhi-offer-8-2-returns-to-investors-11798785998557.html"
+                                         },
+                                         {
+                                             "title":  "Short-term capital gains tax: Can you claim a ₹25,000 Section 87A rebate? What the latest ITAT ruling says",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html"
+                                         },
+                                         {
+                                             "title":  "January 2027 income tax calendar: Check key deadlines for TDS, TCS payments, tax certificates, FAST-DS scheme and more",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/january-2027-income-tax-calendar-check-key-deadlines-for-tds-tcs-payments-tax-certificates-fast-ds-scheme-and-more-11798787500218.html"
+                                         },
+                                         {
+                                             "title":  "Paytm Payments Bank\u0027s Atal Pension Yojana registration cancelled: What existing subscribers should know",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/paytm-payments-banks-atal-pension-yojana-registration-cancelled-what-existing-subscribers-should-know-11798740543596.html"
+                                         },
+                                         {
+                                             "title":  "Traffic violations may cost you more; govt proposes 1-2% penalty on premium",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/economy/traffic-violations-may-cost-you-more-govt-proposes-1-2-penalty-on-premium-14115007.html"
+                                         },
+                                         {
+                                             "title":  "RBI to issue new ₹10, ₹20 and ₹100 currency notes: Do you need to exchange old notes at banks? Find all details here",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/rbi-to-issue-new-10-20-and-100-currency-notes-do-you-need-to-exchange-old-notes-at-banks-find-all-details-here-11798789723860.html"
+                                         },
+                                         {
+                                             "title":  "SGB 2018-19 Series IV redemption: Investors earn up to 302% returns as RBI fixes final price",
+                                             "source":  "Livemint",
+                                             "link":  "https://www.livemint.com/money/personal-finance/sgb-2018-19-series-iv-redemption-investors-earn-up-to-302-returns-as-rbi-fixes-final-price-11798775965168.html"
+                                         },
+                                         {
+                                             "title":  "Business in the week ahead (January 4–8, 2027)",
+                                             "source":  "Moneycontrol",
+                                             "link":  "https://www.moneycontrol.com/news/business/markets/business-in-the-week-ahead-january-4-8-2027-14114933.html"
+                                         }
+                                     ]
+                     }
+                 ]
+}

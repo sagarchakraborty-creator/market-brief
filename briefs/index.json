@@ -1,6 +1,11 @@
 {
     "briefs":  [
                    {
+                       "date":  "2027-01-01",
+                       "edition":  "Evening",
+                       "headline":  "Oil tops 90 dollars, GST jumps 24 percent, arrest powers scrapped"
+                   },
+                   {
                        "date":  "2026-12-27",
                        "edition":  "Morning",
                        "headline":  "Nifty\u0027s worst week in two months, gold loans under strain, five IPOs ahead"
@@ -64,11 +69,6 @@
                        "date":  "2026-12-15",
                        "edition":  "Morning",
                        "headline":  "India and US seal interim trade deal; inflation at a 25-month high"
-                   },
-                   {
-                       "date":  "2026-12-14",
-                       "edition":  "Morning",
-                       "headline":  "Inflation day, a Canada pact sealed, and a trade push in Miami"
                    }
                ]
 }
